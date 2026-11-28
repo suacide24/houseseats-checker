@@ -824,7 +824,8 @@
       "name": "Atomic Saloon Show",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-12"
+        "2026-09-12",
+        "2026-11-28"
       ]
     },
     "HouseSeats|good terms w/ stateside, worseforwear, pure sport": {
@@ -2376,7 +2377,8 @@
         "2026-11-21",
         "2026-11-22",
         "2026-11-23",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-28"
       ]
     },
     "HouseSeats|the razzle dazzle show": {
@@ -2939,6 +2941,13 @@
     },
     "HouseSeats|battlebots destruct-a-thon": {
       "name": "BattleBots Destruct-A-Thon",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-11-28"
+      ]
+    },
+    "HouseSeats|tell it to my heart - the taylor dayne experience": {
+      "name": "Tell It To My Heart - The Taylor Dayne Experience",
       "source": "HouseSeats",
       "appearances": [
         "2026-11-28"

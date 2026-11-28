@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-28T12:35:30 PT",
-  "last_successful_run": "2026-11-28T12:35:30 PT",
+  "last_updated": "2026-11-28T13:05:28 PT",
+  "last_successful_run": "2026-11-28T13:05:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 13,
+  "count": 15,
   "shows": [
     {
       "source": "HouseSeats",
@@ -67,6 +67,18 @@
       "date_iso": "2026-11-28",
       "weekday": "Sat",
       "first_seen": "2026-11-27T14:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Tell It To My Heart - The Taylor Dayne Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9575",
+      "date": "November 28th",
+      "image": "https://lv.houseseats.com/resources/media/9575.jpg",
+      "rare": true,
+      "date_iso": "2026-11-28",
+      "weekday": "Sat",
+      "first_seen": "2026-11-28T13:05:27 PT",
       "watchlist": false
     },
     {
@@ -139,6 +151,18 @@
       "date_iso": "2026-11-30",
       "weekday": "Mon",
       "first_seen": "2026-11-27T19:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Atomic Saloon Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9397",
+      "date": "December 1st",
+      "image": "https://lv.houseseats.com/resources/media/9397.jpg",
+      "rare": true,
+      "date_iso": "2026-12-01",
+      "weekday": "Tue",
+      "first_seen": "2026-11-28T13:05:27 PT",
       "watchlist": false
     },
     {
