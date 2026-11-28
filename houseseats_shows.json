@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-28T08:35:30 PT",
-  "last_successful_run": "2026-11-28T08:35:30 PT",
+  "last_updated": "2026-11-28T09:05:32 PT",
+  "last_successful_run": "2026-11-28T09:05:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 12,
+  "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "The Spanish Magician - Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
-      "date": "November 28th",
-      "image": "https://lv.houseseats.com/resources/media/9389.jpg",
-      "rare": false,
-      "date_iso": "2026-11-28",
-      "weekday": "Sat",
-      "first_seen": "2026-11-24T12:05:27 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "The Jets 80\u2019s & 90\u2019s Experience at Treasure Island",
