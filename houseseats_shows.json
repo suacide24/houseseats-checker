@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-28T14:05:29 PT",
-  "last_successful_run": "2026-11-28T14:05:29 PT",
+  "last_updated": "2026-11-28T14:35:32 PT",
+  "last_successful_run": "2026-11-28T14:35:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 14,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,30 +19,6 @@
       "date_iso": "2026-11-28",
       "weekday": "Sat",
       "first_seen": "2026-11-24T09:05:44 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Fernando Velasco",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
-      "date": "November 28th",
-      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "rare": false,
-      "date_iso": "2026-11-28",
-      "weekday": "Sat",
-      "first_seen": "2026-11-24T12:05:27 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Ikons of Rock",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9398",
-      "date": "November 28th",
-      "image": "https://lv.houseseats.com/resources/media/9398.jpg",
-      "rare": false,
-      "date_iso": "2026-11-28",
-      "weekday": "Sat",
-      "first_seen": "2026-11-27T14:35:28 PT",
       "watchlist": false
     },
     {
@@ -67,18 +43,6 @@
       "date_iso": "2026-11-28",
       "weekday": "Sat",
       "first_seen": "2026-11-27T14:35:28 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Dreams by Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9540",
-      "date": "November 28th",
-      "image": "https://lv.houseseats.com/resources/media/9540.jpg",
-      "rare": false,
-      "date_iso": "2026-11-28",
-      "weekday": "Sat",
-      "first_seen": "2026-11-27T14:05:42 PT",
       "watchlist": false
     },
     {
@@ -127,6 +91,30 @@
       "date_iso": "2026-11-28",
       "weekday": "Sat",
       "first_seen": "2026-11-28T10:05:29 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Fernando Velasco",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
+      "date": "November 29th",
+      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
+      "rare": false,
+      "date_iso": "2026-11-29",
+      "weekday": "Sun",
+      "first_seen": "2026-11-28T14:35:31 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Ikons of Rock",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9398",
+      "date": "November 29th",
+      "image": "https://lv.houseseats.com/resources/media/9398.jpg",
+      "rare": false,
+      "date_iso": "2026-11-29",
+      "weekday": "Sun",
+      "first_seen": "2026-11-28T14:35:31 PT",
       "watchlist": false
     },
     {
