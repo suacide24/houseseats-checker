@@ -2360,7 +2360,8 @@
         "2026-11-24",
         "2026-11-25",
         "2026-11-26",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-11-28"
       ]
     },
     "HouseSeats|black magic live": {
@@ -2427,7 +2428,8 @@
         "2026-11-21",
         "2026-11-22",
         "2026-11-23",
-        "2026-11-24"
+        "2026-11-24",
+        "2026-11-28"
       ]
     },
     "HouseSeats|spirit of the king: the ultimate elvis show": {
@@ -2923,6 +2925,20 @@
     },
     "HouseSeats|dwayne anderson's funked up - a tribute to james brown & motown": {
       "name": "Dwayne Anderson's Funked Up - A Tribute to James Brown & Motown",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-11-28"
+      ]
+    },
+    "HouseSeats|sammy hagar & tom petty tribute": {
+      "name": "Sammy Hagar & Tom Petty Tribute",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-11-28"
+      ]
+    },
+    "HouseSeats|battlebots destruct-a-thon": {
+      "name": "BattleBots Destruct-A-Thon",
       "source": "HouseSeats",
       "appearances": [
         "2026-11-28"

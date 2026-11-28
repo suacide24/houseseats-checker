@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-28T11:35:35 PT",
-  "last_successful_run": "2026-11-28T11:35:35 PT",
+  "last_updated": "2026-11-28T12:05:38 PT",
+  "last_successful_run": "2026-11-28T12:05:38 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 12,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,6 +43,18 @@
       "date_iso": "2026-11-28",
       "weekday": "Sat",
       "first_seen": "2026-11-27T14:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Sammy Hagar & Tom Petty Tribute",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9574",
+      "date": "November 28th",
+      "image": "https://lv.houseseats.com/resources/media/9574.jpg",
+      "rare": true,
+      "date_iso": "2026-11-28",
+      "weekday": "Sat",
+      "first_seen": "2026-11-28T12:05:37 PT",
       "watchlist": false
     },
     {
