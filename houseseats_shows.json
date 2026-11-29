@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-29T15:05:29 PT",
-  "last_successful_run": "2026-11-29T15:05:29 PT",
+  "last_updated": "2026-11-29T15:35:28 PT",
+  "last_successful_run": "2026-11-29T15:35:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 11,
+  "count": 10,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Blue Man Group",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
-      "date": "November 29th",
-      "image": "https://lv.houseseats.com/resources/media/58.jpg",
-      "rare": false,
-      "date_iso": "2026-11-29",
-      "weekday": "Sun",
-      "first_seen": "2026-11-29T13:05:32 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Steve Falcon's Comedy Hypnosis Hour",
