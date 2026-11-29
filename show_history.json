@@ -94,7 +94,8 @@
         "2026-10-25",
         "2026-10-30",
         "2026-11-05",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-11-29"
       ]
     },
     "HouseSeats|tease: a burlesque revue": {
@@ -1960,7 +1961,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-11-29"
       ]
     },
     "HouseSeats|comedy in the wild - featuring timm michaels": {
@@ -2987,6 +2989,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-11-28"
+      ]
+    },
+    "HouseSeats|film screening: the last day w/ killer films q&a": {
+      "name": "Film Screening: The Last Day w/ Killer Films Q&A",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-11-29"
       ]
     }
   }
