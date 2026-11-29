@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-11-29T11:35:33 PT",
-  "last_successful_run": "2026-11-29T11:35:33 PT",
+  "last_updated": "2026-11-29T12:05:28 PT",
+  "last_successful_run": "2026-11-29T12:05:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 7,
+  "count": 8,
   "shows": [
     {
       "source": "HouseSeats",
@@ -31,6 +31,18 @@
       "date_iso": "2026-11-29",
       "weekday": "Sun",
       "first_seen": "2026-11-28T19:35:31 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "X Country",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
+      "date": "November 29th",
+      "image": "https://lv.houseseats.com/resources/media/3644.jpg",
+      "rare": false,
+      "date_iso": "2026-11-29",
+      "weekday": "Sun",
+      "first_seen": "2026-11-29T12:05:26 PT",
       "watchlist": false
     },
     {
