@@ -511,7 +511,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ]
     },
     "HouseSeats|lewis belt at wiseguys las vegas (town square)": {
@@ -1870,7 +1871,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-11-29"
+        "2026-11-29",
+        "2026-12-01"
       ]
     },
     "HouseSeats|murder mystery speakeasy": {
@@ -2582,7 +2584,8 @@
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-01"
       ]
     },
     "HouseSeats|faaabulous! - the ultimate drag brunch show": {
@@ -2961,7 +2964,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-01"
       ]
     },
     "HouseSeats|scene stealers": {
@@ -3098,6 +3102,13 @@
     },
     "HouseSeats|santa's making a list - of suspects! (a holiday murder mystery)": {
       "name": "Santa's Making a List - of Suspects! (A Holiday Murder Mystery)",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-01"
+      ]
+    },
+    "HouseSeats|donny osmond - nfr pre-show": {
+      "name": "Donny Osmond - NFR Pre-Show",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-01"

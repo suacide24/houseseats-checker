@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-01T12:35:31 PT",
-  "last_successful_run": "2026-12-01T12:35:31 PT",
+  "last_updated": "2026-12-01T13:05:35 PT",
+  "last_successful_run": "2026-12-01T13:05:35 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -91,6 +91,30 @@
       "date_iso": "2026-12-03",
       "weekday": "Thu",
       "first_seen": "2026-11-27T17:05:38 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "The Spanish Magician - Enrique De Leon",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
+      "date": "December 5th",
+      "image": "https://lv.houseseats.com/resources/media/9389.jpg",
+      "rare": false,
+      "date_iso": "2026-12-05",
+      "weekday": "Sat",
+      "first_seen": "2026-12-01T13:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Fernando Velasco",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
+      "date": "December 5th",
+      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
+      "rare": false,
+      "date_iso": "2026-12-05",
+      "weekday": "Sat",
+      "first_seen": "2026-12-01T13:05:34 PT",
       "watchlist": false
     },
     {
