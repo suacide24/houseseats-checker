@@ -3047,6 +3047,13 @@
       "appearances": [
         "2026-11-30"
       ]
+    },
+    "HouseSeats|bellbottoms": {
+      "name": "Bellbottoms",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-11-30"
+      ]
     }
   }
 }
