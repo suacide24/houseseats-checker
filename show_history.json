@@ -3133,6 +3133,20 @@
       "appearances": [
         "2026-12-01"
       ]
+    },
+    "HouseSeats|the rat pack is back": {
+      "name": "The Rat Pack Is Back",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-02"
+      ]
+    },
+    "HouseSeats|queen selena": {
+      "name": "Queen Selena",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-02"
+      ]
     }
   }
 }
