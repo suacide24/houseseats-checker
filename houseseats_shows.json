@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-02T10:35:33 PT",
-  "last_successful_run": "2026-12-02T10:35:33 PT",
+  "last_updated": "2026-12-02T11:05:36 PT",
+  "last_successful_run": "2026-12-02T11:05:36 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -127,6 +127,18 @@
       "date_iso": "2026-12-05",
       "weekday": "Sat",
       "first_seen": "2026-12-01T11:05:31 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "LIVE PRO WRESTLING: Big Valley Wrestling's Unstoppable",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9579",
+      "date": "December 6th",
+      "image": "https://lv.houseseats.com/resources/media/9579.jpg",
+      "rare": true,
+      "date_iso": "2026-12-06",
+      "weekday": "Sun",
+      "first_seen": "2026-12-02T11:05:34 PT",
       "watchlist": false
     }
   ]
