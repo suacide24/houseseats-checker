@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-01T17:05:30 PT",
-  "last_successful_run": "2026-12-01T17:05:30 PT",
+  "last_updated": "2026-12-01T17:35:42 PT",
+  "last_successful_run": "2026-12-01T17:35:42 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Tape Face at MGM Grand",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
-      "date": "December 1st",
-      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
-      "rare": false,
-      "date_iso": "2026-12-01",
-      "weekday": "Tue",
-      "first_seen": "2026-12-01T13:35:27 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Ikons of Rock",
@@ -67,6 +55,18 @@
       "date_iso": "2026-12-02",
       "weekday": "Wed",
       "first_seen": "2026-12-01T15:05:40 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "TONY DESARE at The Smith Center",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9578",
+      "date": "December 3rd",
+      "image": "https://lv.houseseats.com/resources/media/9578.jpg",
+      "rare": true,
+      "date_iso": "2026-12-03",
+      "weekday": "Thu",
+      "first_seen": "2026-12-01T17:35:41 PT",
       "watchlist": false
     },
     {
