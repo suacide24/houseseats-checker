@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-01T16:05:37 PT",
-  "last_successful_run": "2026-12-01T16:05:37 PT",
+  "last_updated": "2026-12-01T16:35:44 PT",
+  "last_successful_run": "2026-12-01T16:35:44 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -19,18 +19,6 @@
       "date_iso": "2026-12-01",
       "weekday": "Tue",
       "first_seen": "2026-12-01T13:35:27 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Beyond featuring Mark Bautista",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
-      "date": "December 1st",
-      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
-      "rare": false,
-      "date_iso": "2026-12-01",
-      "weekday": "Tue",
-      "first_seen": "2026-11-27T19:35:28 PT",
       "watchlist": false
     },
     {
@@ -55,6 +43,18 @@
       "date_iso": "2026-12-02",
       "weekday": "Wed",
       "first_seen": "2026-12-01T15:05:40 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Beyond featuring Mark Bautista",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
+      "date": "December 2nd",
+      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
+      "rare": false,
+      "date_iso": "2026-12-02",
+      "weekday": "Wed",
+      "first_seen": "2026-12-01T16:35:43 PT",
       "watchlist": false
     },
     {
