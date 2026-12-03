@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T10:05:35 PT",
-  "last_successful_run": "2026-12-03T10:05:35 PT",
+  "last_updated": "2026-12-03T10:35:43 PT",
+  "last_successful_run": "2026-12-03T10:35:43 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -47,18 +47,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Aussie Heat",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
-      "date": "December 3rd",
-      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
-      "rare": false,
-      "date_iso": "2026-12-03",
-      "weekday": "Thu",
-      "first_seen": "2026-11-27T17:05:38 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "X Country",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
       "date": "December 3rd",
@@ -67,6 +55,18 @@
       "date_iso": "2026-12-03",
       "weekday": "Thu",
       "first_seen": "2026-12-02T16:05:33 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Aussie Heat",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
+      "date": "December 4th",
+      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
+      "rare": false,
+      "date_iso": "2026-12-04",
+      "weekday": "Fri",
+      "first_seen": "2026-12-03T10:35:42 PT",
       "watchlist": false
     },
     {
