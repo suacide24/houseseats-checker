@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-02T20:05:31 PT",
-  "last_successful_run": "2026-12-02T20:05:31 PT",
+  "last_updated": "2026-12-02T20:35:35 PT",
+  "last_successful_run": "2026-12-02T20:35:35 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 11,
+  "count": 12,
   "shows": [
     {
       "source": "HouseSeats",
@@ -79,6 +79,18 @@
       "date_iso": "2026-12-04",
       "weekday": "Fri",
       "first_seen": "2026-12-02T12:05:36 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Punk Rock Brunch",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9445",
+      "date": "December 5th",
+      "image": "https://lv.houseseats.com/resources/media/9445.jpg",
+      "rare": false,
+      "date_iso": "2026-12-05",
+      "weekday": "Sat",
+      "first_seen": "2026-12-02T20:35:34 PT",
       "watchlist": false
     },
     {
