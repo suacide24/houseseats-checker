@@ -4,7 +4,6 @@
       "name": "ROUGE",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-21",
         "2026-10-28",
@@ -17,7 +16,6 @@
       "name": "X Country",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-05",
         "2026-09-09",
         "2026-09-10",
@@ -40,7 +38,8 @@
         "2026-11-06",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|chippendales at planet hollywood": {
@@ -62,7 +61,8 @@
         "2026-11-11",
         "2026-11-12",
         "2026-11-28",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|the rant!": {
@@ -153,7 +153,6 @@
       "name": "Whisky Mixer - Improv Party Night",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-11-05",
         "2026-11-06"
@@ -163,7 +162,6 @@
       "name": "X ROCKS",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-05",
         "2026-09-07",
         "2026-09-09",
@@ -422,7 +420,6 @@
       "name": "Acoustic Night with Robin Nievera",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-05",
         "2026-09-06",
@@ -433,7 +430,6 @@
       "name": "The Spanish Magician - Enrique De Leon",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-06",
         "2026-09-07",
         "2026-09-08",
@@ -505,7 +501,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|lewis belt at wiseguys las vegas (town square)": {
@@ -597,7 +594,6 @@
       "name": "An Evening with Rita Lim",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-05",
         "2026-09-06",
@@ -630,7 +626,6 @@
       "name": "Velvet Nights with Sina Foley",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-05",
         "2026-09-06",
@@ -647,7 +642,6 @@
       "name": "Tony n\u2019 Tina\u2019s Wedding",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-10",
         "2026-09-16",
         "2026-09-17",
@@ -694,7 +688,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|murder at boca park - a scandal in high society": {
@@ -804,7 +799,6 @@
       "name": "MJ The Evolution",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-11-23"
       ]
     },
@@ -816,25 +810,10 @@
         "2026-11-28"
       ]
     },
-    "HouseSeats|royale lynn w/ hollow pact": {
-      "name": "ROYALE LYNN w/ Hollow Pact",
-      "source": "HouseSeats",
-      "appearances": [
-        "2026-09-03"
-      ]
-    },
-    "HouseSeats|the band perry": {
-      "name": "The Band Perry",
-      "source": "HouseSeats",
-      "appearances": [
-        "2026-09-03"
-      ]
-    },
     "HouseSeats|coco and friends jazz showcase": {
       "name": "Coco and Friends Jazz Showcase",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-29",
         "2026-09-30",
         "2026-10-01"
@@ -844,7 +823,6 @@
       "name": "Got Groove at Cantinetta",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-05"
       ]
@@ -853,7 +831,6 @@
       "name": "Queensryche",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-03",
         "2026-09-04",
         "2026-09-05"
       ]
@@ -1001,7 +978,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|las vegas southern soul & blues iii": {
@@ -1116,7 +1094,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|phantom planet": {
@@ -1441,7 +1420,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|mondays dark": {
@@ -1851,7 +1831,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|murder mystery speakeasy": {
@@ -1943,7 +1924,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|comedy in the wild - featuring timm michaels": {
@@ -2027,7 +2009,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|all shook up": {
@@ -2045,7 +2028,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|happy hour comedy variety show with julio gonzalez": {
@@ -2068,7 +2052,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|motown extreme": {
@@ -2091,7 +2076,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|sinatra live!": {
@@ -2111,7 +2097,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|l.a. comedy club": {
@@ -2134,7 +2121,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|late night magic at the magicians room": {
@@ -2154,7 +2142,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|merle norman cosmetic studio - makeup service (henderson)": {
@@ -2217,7 +2206,8 @@
         "2026-11-28",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|flyover las vegas": {
@@ -2300,7 +2290,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|twist & shout: the beatles tribute show": {
@@ -2323,7 +2314,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|improv ol\u00e9": {
@@ -2355,7 +2347,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|late night lumpia comedy show - come lap wit us!": {
@@ -2371,7 +2364,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|the magic of jen kramer": {
@@ -2414,7 +2408,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|black magic live": {
@@ -2434,7 +2429,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|the razzle dazzle show": {
@@ -2475,7 +2471,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|black girl magic & burlesque": {
@@ -2518,7 +2515,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|players era 8 men's tournament": {
@@ -2602,7 +2600,8 @@
         "2026-11-26",
         "2026-11-27",
         "2026-11-28",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|comedysportz las vegas": {
@@ -2720,7 +2719,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|carrot top": {
@@ -2739,7 +2739,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|house of magic - off strip at silver sevens": {
@@ -2758,7 +2759,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|faith & freedom: the ultimate george michael tribute": {
@@ -2820,7 +2822,8 @@
         "2026-11-28",
         "2026-11-29",
         "2026-11-30",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: john caparulo": {
@@ -2837,7 +2840,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|rich little at laugh factory las vegas": {
@@ -2867,7 +2871,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|willie barcena at laugh factory las vegas": {
@@ -2978,7 +2983,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|scene stealers": {
@@ -3046,7 +3052,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|sammy hagar & tom petty tribute": {
@@ -3079,7 +3086,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|wow - the vegas spectacular": {
@@ -3095,7 +3103,8 @@
       "appearances": [
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|bellbottoms": {
@@ -3117,7 +3126,8 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|santa's making a list - of suspects! (a holiday murder mystery)": {
@@ -3125,7 +3135,8 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|donny osmond - nfr pre-show": {
@@ -3153,14 +3164,16 @@
       "name": "Queen Selena",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|live pro wrestling: big valley wrestling's unstoppable": {
       "name": "LIVE PRO WRESTLING: Big Valley Wrestling's Unstoppable",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     }
   }
