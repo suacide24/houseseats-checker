@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T15:35:36 PT",
-  "last_successful_run": "2026-12-03T15:35:36 PT",
+  "last_updated": "2026-12-03T16:05:36 PT",
+  "last_successful_run": "2026-12-03T16:05:36 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 14,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,18 +43,6 @@
       "date_iso": "2026-12-03",
       "weekday": "Thu",
       "first_seen": "2026-12-03T15:05:30 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Chippendales at Planet Hollywood",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=8958",
-      "date": "December 3rd",
-      "image": "https://lv.houseseats.com/resources/media/8958.jpg",
-      "rare": false,
-      "date_iso": "2026-12-03",
-      "weekday": "Thu",
-      "first_seen": "2026-12-02T20:05:30 PT",
       "watchlist": false
     },
     {
