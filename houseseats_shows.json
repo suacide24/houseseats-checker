@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-04T15:05:32 PT",
-  "last_successful_run": "2026-12-04T15:05:32 PT",
+  "last_updated": "2026-12-04T15:30:26 PT",
+  "last_successful_run": "2026-12-04T15:30:26 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Dreams by Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9540",
-      "date": "December 4th",
-      "image": "https://lv.houseseats.com/resources/media/9540.jpg",
-      "rare": false,
-      "date_iso": "2026-12-04",
-      "weekday": "Fri",
-      "first_seen": "2026-12-03T16:35:47 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Colin Stough",
@@ -95,14 +83,14 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
-      "date": "December 7th",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
-      "rare": true,
-      "date_iso": "2026-12-07",
-      "weekday": "Mon",
-      "first_seen": null,
+      "name": "Dreams by Enrique De Leon",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9540",
+      "date": "December 5th",
+      "image": "https://lv.houseseats.com/resources/media/9540.jpg",
+      "rare": false,
+      "date_iso": "2026-12-05",
+      "weekday": "Sat",
+      "first_seen": "2026-12-04T15:30:25 PT",
       "watchlist": false
     },
     {
