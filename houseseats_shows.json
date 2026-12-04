@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T19:35:30 PT",
-  "last_successful_run": "2026-12-03T19:35:30 PT",
+  "last_updated": "2026-12-03T20:05:40 PT",
+  "last_successful_run": "2026-12-03T20:05:40 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "AMARILLO BY MORNING - The George Strait Tribute",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9581",
-      "date": "December 3rd",
-      "image": "https://lv.houseseats.com/resources/media/9581.jpg",
-      "rare": true,
-      "date_iso": "2026-12-03",
-      "weekday": "Thu",
-      "first_seen": "2026-12-03T16:35:47 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Dreams by Enrique De Leon",
