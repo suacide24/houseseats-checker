@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T17:05:56 PT",
-  "last_successful_run": "2026-12-03T17:05:56 PT",
+  "last_updated": "2026-12-03T17:35:28 PT",
+  "last_successful_run": "2026-12-03T17:35:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 13,
+  "count": 12,
   "shows": [
     {
       "source": "HouseSeats",
@@ -55,18 +55,6 @@
       "date_iso": "2026-12-04",
       "weekday": "Fri",
       "first_seen": "2026-12-03T16:35:47 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Aussie Heat",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
-      "date": "December 4th",
-      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
-      "rare": false,
-      "date_iso": "2026-12-04",
-      "weekday": "Fri",
-      "first_seen": "2026-12-03T10:35:42 PT",
       "watchlist": false
     },
     {
