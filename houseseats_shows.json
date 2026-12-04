@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-04T12:35:32 PT",
-  "last_successful_run": "2026-12-04T12:35:32 PT",
+  "last_updated": "2026-12-04T13:05:31 PT",
+  "last_successful_run": "2026-12-04T13:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -107,6 +107,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 7th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": true,
+      "date_iso": "2026-12-07",
+      "weekday": "Mon",
+      "first_seen": "2026-12-04T13:05:30 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Tony n\u2019 Tina\u2019s Wedding",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9419",
       "date": "December 7th",
@@ -115,6 +127,18 @@
       "date_iso": "2026-12-07",
       "weekday": "Mon",
       "first_seen": "2026-12-03T17:05:55 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Vegas McGraw - A Tribute to Tim McGraw",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9545",
+      "date": "December 10th",
+      "image": "https://lv.houseseats.com/resources/media/9545.jpg",
+      "rare": true,
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": "2026-12-04T13:05:30 PT",
       "watchlist": false
     }
   ]
