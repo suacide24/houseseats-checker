@@ -3074,7 +3074,8 @@
       "appearances": [
         "2026-11-28",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-03"
       ]
     },
     "HouseSeats|tell it to my heart - the taylor dayne experience": {
@@ -3178,6 +3179,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-02",
+        "2026-12-03"
+      ]
+    },
+    "HouseSeats|amarillo by morning - the george strait tribute": {
+      "name": "AMARILLO BY MORNING - The George Strait Tribute",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-03"
       ]
     }

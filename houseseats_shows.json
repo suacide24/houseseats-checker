@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T16:05:36 PT",
-  "last_successful_run": "2026-12-03T16:05:36 PT",
+  "last_updated": "2026-12-03T16:35:48 PT",
+  "last_successful_run": "2026-12-03T16:35:48 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -23,18 +23,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Tape Face at MGM Grand",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
-      "date": "December 3rd",
-      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
-      "rare": false,
-      "date_iso": "2026-12-03",
-      "weekday": "Thu",
-      "first_seen": "2026-12-03T11:05:32 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "Blue Man Group",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
       "date": "December 3rd",
@@ -47,18 +35,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Dreams by Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9540",
-      "date": "December 3rd",
-      "image": "https://lv.houseseats.com/resources/media/9540.jpg",
-      "rare": false,
-      "date_iso": "2026-12-03",
-      "weekday": "Thu",
-      "first_seen": "2026-11-29T13:05:32 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "X Country",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
       "date": "December 3rd",
@@ -67,6 +43,30 @@
       "date_iso": "2026-12-03",
       "weekday": "Thu",
       "first_seen": "2026-12-02T16:05:33 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "AMARILLO BY MORNING - The George Strait Tribute",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9581",
+      "date": "December 3rd",
+      "image": "https://lv.houseseats.com/resources/media/9581.jpg",
+      "rare": true,
+      "date_iso": "2026-12-03",
+      "weekday": "Thu",
+      "first_seen": "2026-12-03T16:35:47 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Dreams by Enrique De Leon",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9540",
+      "date": "December 4th",
+      "image": "https://lv.houseseats.com/resources/media/9540.jpg",
+      "rare": false,
+      "date_iso": "2026-12-04",
+      "weekday": "Fri",
+      "first_seen": "2026-12-03T16:35:47 PT",
       "watchlist": false
     },
     {
