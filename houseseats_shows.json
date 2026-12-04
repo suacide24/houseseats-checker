@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-03T23:26:41 PT",
-  "last_successful_run": "2026-12-03T23:26:41 PT",
+  "last_updated": "2026-12-04T00:05:32 PT",
+  "last_successful_run": "2026-12-04T00:05:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -87,7 +87,7 @@
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9579",
       "date": "December 6th",
       "image": "https://lv.houseseats.com/resources/media/9579.jpg",
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-06",
       "weekday": "Sun",
       "first_seen": "2026-12-02T11:05:34 PT",
