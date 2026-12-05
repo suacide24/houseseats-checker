@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-05T11:05:31 PT",
-  "last_successful_run": "2026-12-05T11:05:31 PT",
+  "last_updated": "2026-12-05T11:35:34 PT",
+  "last_successful_run": "2026-12-05T11:35:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -71,6 +71,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Finding Wonder",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9516",
+      "date": "December 7th",
+      "image": "https://lv.houseseats.com/resources/media/9516.jpg",
+      "rare": false,
+      "date_iso": "2026-12-07",
+      "weekday": "Mon",
+      "first_seen": "2026-12-05T11:35:33 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Tony n\u2019 Tina\u2019s Wedding",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9419",
       "date": "December 7th",
@@ -79,6 +91,18 @@
       "date_iso": "2026-12-07",
       "weekday": "Mon",
       "first_seen": "2026-12-03T17:05:55 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Beyond featuring Mark Bautista",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
+      "date": "December 8th",
+      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
+      "rare": false,
+      "date_iso": "2026-12-08",
+      "weekday": "Tue",
+      "first_seen": "2026-12-05T11:35:33 PT",
       "watchlist": false
     },
     {
