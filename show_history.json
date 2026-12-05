@@ -3254,6 +3254,13 @@
         "2026-12-04",
         "2026-12-05"
       ]
+    },
+    "HouseSeats|wayne: up close & personal": {
+      "name": "Wayne: Up Close & Personal",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-05"
+      ]
     }
   }
 }
