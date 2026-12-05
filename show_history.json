@@ -2424,7 +2424,8 @@
         "2026-12-01",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ]
     },
     "HouseSeats|black magic live": {
@@ -2511,7 +2512,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-05"
       ]
     },
     "HouseSeats|spirit of the king: the ultimate elvis show": {
@@ -2946,7 +2948,8 @@
         "2026-11-23",
         "2026-11-24",
         "2026-11-25",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-05"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: vicki barbolak": {
@@ -3070,7 +3073,8 @@
         "2026-11-27",
         "2026-11-28",
         "2026-11-29",
-        "2026-11-30"
+        "2026-11-30",
+        "2026-12-05"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: bret ernst": {
@@ -3247,7 +3251,8 @@
       "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-05"
       ]
     },
     "HouseSeats|vegas mcgraw - a tribute to tim mcgraw": {
@@ -3260,6 +3265,13 @@
     },
     "HouseSeats|wayne: up close & personal": {
       "name": "Wayne: Up Close & Personal",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-05"
+      ]
+    },
+    "HouseSeats|carlos mencia at jimmy kimmel\u2019s comedy club": {
+      "name": "Carlos Mencia at Jimmy Kimmel\u2019s Comedy Club",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-05"
