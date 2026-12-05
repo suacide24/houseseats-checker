@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-05T14:05:38 PT",
-  "last_successful_run": "2026-12-05T14:05:38 PT",
+  "last_updated": "2026-12-05T14:35:29 PT",
+  "last_successful_run": "2026-12-05T14:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Fernando Velasco",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
-      "date": "December 5th",
-      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "rare": false,
-      "date_iso": "2026-12-05",
-      "weekday": "Sat",
-      "first_seen": "2026-12-01T13:05:34 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Dreams by Enrique De Leon",
@@ -59,6 +47,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Fernando Velasco",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
+      "date": "December 6th",
+      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
+      "rare": false,
+      "date_iso": "2026-12-06",
+      "weekday": "Sun",
+      "first_seen": "2026-12-05T14:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Finding Wonder",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9516",
       "date": "December 7th",
@@ -79,18 +79,6 @@
       "date_iso": "2026-12-07",
       "weekday": "Mon",
       "first_seen": "2026-12-03T17:05:55 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
-      "date": "December 8th",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
-      "rare": true,
-      "date_iso": "2026-12-08",
-      "weekday": "Tue",
-      "first_seen": null,
       "watchlist": false
     },
     {
