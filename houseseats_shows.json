@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-05T18:57:46 PT",
-  "last_successful_run": "2026-12-05T18:57:46 PT",
+  "last_updated": "2026-12-05T19:35:29 PT",
+  "last_successful_run": "2026-12-05T19:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Steve Falcon's Comedy Hypnosis Hour",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9392",
-      "date": "December 5th",
-      "image": "https://lv.houseseats.com/resources/media/9392.jpg",
-      "rare": false,
-      "date_iso": "2026-12-05",
-      "weekday": "Sat",
-      "first_seen": "2026-12-04T17:05:31 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "The Morgan Wallen & Ella Langley Experience - Morgan & Ella Tribute",
@@ -55,6 +43,18 @@
       "date_iso": "2026-12-06",
       "weekday": "Sun",
       "first_seen": "2026-12-05T14:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Steve Falcon's Comedy Hypnosis Hour",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9392",
+      "date": "December 6th",
+      "image": "https://lv.houseseats.com/resources/media/9392.jpg",
+      "rare": false,
+      "date_iso": "2026-12-06",
+      "weekday": "Sun",
+      "first_seen": "2026-12-05T19:35:28 PT",
       "watchlist": false
     },
     {
