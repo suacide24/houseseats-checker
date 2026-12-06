@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-05T15:35:28 PT",
-  "last_successful_run": "2026-12-05T15:35:28 PT",
+  "last_updated": "2026-12-05T16:05:42 PT",
+  "last_successful_run": "2026-12-05T16:05:42 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,6 +19,18 @@
       "date_iso": "2026-12-05",
       "weekday": "Sat",
       "first_seen": "2026-12-04T17:05:31 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "The Morgan Wallen & Ella Langley Experience - Morgan & Ella Tribute",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9584",
+      "date": "December 5th",
+      "image": "https://lv.houseseats.com/resources/media/9584.jpg",
+      "rare": true,
+      "date_iso": "2026-12-05",
+      "weekday": "Sat",
+      "first_seen": "2026-12-05T16:05:41 PT",
       "watchlist": false
     },
     {
@@ -67,6 +79,18 @@
       "date_iso": "2026-12-07",
       "weekday": "Mon",
       "first_seen": "2026-12-03T17:05:55 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 8th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": true,
+      "date_iso": "2026-12-08",
+      "weekday": "Tue",
+      "first_seen": null,
       "watchlist": false
     },
     {

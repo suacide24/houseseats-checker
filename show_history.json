@@ -2893,7 +2893,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-05"
       ]
     },
     "HouseSeats|laugh factory las vegas": {
@@ -2926,7 +2927,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-05"
       ]
     },
     "HouseSeats|eres emo - a night of emo hits and sad corrido": {
@@ -3272,6 +3274,13 @@
     },
     "HouseSeats|carlos mencia at jimmy kimmel\u2019s comedy club": {
       "name": "Carlos Mencia at Jimmy Kimmel\u2019s Comedy Club",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-05"
+      ]
+    },
+    "HouseSeats|the morgan wallen & ella langley experience - morgan & ella tribute": {
+      "name": "The Morgan Wallen & Ella Langley Experience - Morgan & Ella Tribute",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-05"
