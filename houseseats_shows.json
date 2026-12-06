@@ -1,14 +1,26 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-06T14:35:32 PT",
-  "last_successful_run": "2026-12-06T14:35:32 PT",
+  "last_updated": "2026-12-06T15:05:34 PT",
+  "last_successful_run": "2026-12-06T15:05:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 9,
   "shows": [
+    {
+      "source": "HouseSeats",
+      "name": "Tape Face at MGM Grand",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
+      "date": "December 6th",
+      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
+      "rare": false,
+      "date_iso": "2026-12-06",
+      "weekday": "Sun",
+      "first_seen": "2026-12-06T15:05:33 PT",
+      "watchlist": false
+    },
     {
       "source": "HouseSeats",
       "name": "Chippendales at Planet Hollywood",
