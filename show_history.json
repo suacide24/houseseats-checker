@@ -60,7 +60,8 @@
         "2026-11-12",
         "2026-11-28",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-06"
       ]
     },
     "HouseSeats|the rant!": {
@@ -3301,6 +3302,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-05"
+      ]
+    },
+    "HouseSeats|donny osmond": {
+      "name": "Donny Osmond",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-06"
       ]
     }
   }
