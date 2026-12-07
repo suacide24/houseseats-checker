@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-07T14:35:33 PT",
-  "last_successful_run": "2026-12-07T14:35:33 PT",
+  "last_updated": "2026-12-07T15:05:32 PT",
+  "last_successful_run": "2026-12-07T15:05:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -55,6 +55,18 @@
       "date_iso": "2026-12-08",
       "weekday": "Tue",
       "first_seen": "2026-12-05T11:35:33 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 10th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": false,
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": null,
       "watchlist": false
     },
     {
