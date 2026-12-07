@@ -1,14 +1,26 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-07T12:35:29 PT",
-  "last_successful_run": "2026-12-07T12:35:29 PT",
+  "last_updated": "2026-12-07T13:05:31 PT",
+  "last_successful_run": "2026-12-07T13:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 10,
   "shows": [
+    {
+      "source": "HouseSeats",
+      "name": "Jabbawockeez at MGM Grand",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3922",
+      "date": "December 7th",
+      "image": "https://lv.houseseats.com/resources/media/3922.jpg",
+      "rare": true,
+      "date_iso": "2026-12-07",
+      "weekday": "Mon",
+      "first_seen": "2026-12-07T13:05:30 PT",
+      "watchlist": false
+    },
     {
       "source": "HouseSeats",
       "name": "Finding Wonder",
@@ -103,6 +115,18 @@
       "date_iso": "2026-12-10",
       "weekday": "Thu",
       "first_seen": "2026-12-04T13:05:30 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Rock With You - An Interactive Nightlife Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9529",
+      "date": "December 11th",
+      "image": "https://lv.houseseats.com/resources/media/9529.jpg",
+      "rare": false,
+      "date_iso": "2026-12-11",
+      "weekday": "Fri",
+      "first_seen": "2026-12-07T13:05:30 PT",
       "watchlist": false
     }
   ]

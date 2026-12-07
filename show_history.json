@@ -2732,7 +2732,8 @@
         "2026-11-25",
         "2026-12-02",
         "2026-12-03",
-        "2026-12-04"
+        "2026-12-04",
+        "2026-12-07"
       ]
     },
     "HouseSeats|frank laspina presents: whitney houston - the stage biography": {
@@ -3347,11 +3348,19 @@
       "name": "Jabbawockeez at MGM Grand",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-07"
       ]
     },
     "HouseSeats|starship ft. mickey thomas at primm valley resorts (primm)": {
       "name": "Starship Ft. Mickey Thomas at PRIMM VALLEY RESORTS (PRIMM)",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-07"
+      ]
+    },
+    "HouseSeats|jimmy kimmel\u2019s comedy club presents: steve byrne": {
+      "name": "Jimmy Kimmel\u2019s Comedy Club Presents: Steve Byrne",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-07"
