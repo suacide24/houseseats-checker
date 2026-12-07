@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-06T17:29:26 PT",
-  "last_successful_run": "2026-12-06T17:29:26 PT",
+  "last_updated": "2026-12-06T18:05:33 PT",
+  "last_successful_run": "2026-12-06T18:05:33 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Tape Face at MGM Grand",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
-      "date": "December 6th",
-      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
-      "rare": false,
-      "date_iso": "2026-12-06",
-      "weekday": "Sun",
-      "first_seen": "2026-12-06T15:05:33 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Steve Falcon's Comedy Hypnosis Hour",
@@ -85,12 +73,12 @@
       "source": "HouseSeats",
       "name": "Mike Hammer Comedy Magic Show",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
-      "date": "December 9th",
+      "date": "December 10th",
       "image": "https://lv.houseseats.com/resources/media/9382.jpg",
       "rare": false,
-      "date_iso": "2026-12-09",
-      "weekday": "Wed",
-      "first_seen": "2026-12-06T16:35:38 PT",
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": "2026-12-06T18:05:32 PT",
       "watchlist": false
     },
     {
