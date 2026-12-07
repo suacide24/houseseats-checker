@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-06T16:05:30 PT",
-  "last_successful_run": "2026-12-06T16:05:30 PT",
+  "last_updated": "2026-12-06T16:35:39 PT",
+  "last_successful_run": "2026-12-06T16:35:39 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -59,6 +59,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Hex Appeal",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9585",
+      "date": "December 8th",
+      "image": "https://lv.houseseats.com/resources/media/9585.jpg",
+      "rare": true,
+      "date_iso": "2026-12-08",
+      "weekday": "Tue",
+      "first_seen": "2026-12-06T16:35:38 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Beyond featuring Mark Bautista",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
       "date": "December 8th",
@@ -71,14 +83,14 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "name": "Mike Hammer Comedy Magic Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
       "date": "December 9th",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "image": "https://lv.houseseats.com/resources/media/9382.jpg",
       "rare": false,
       "date_iso": "2026-12-09",
       "weekday": "Wed",
-      "first_seen": null,
+      "first_seen": "2026-12-06T16:35:38 PT",
       "watchlist": false
     },
     {
