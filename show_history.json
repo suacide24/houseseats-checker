@@ -487,7 +487,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-08"
       ]
     },
     "HouseSeats|lewis belt at wiseguys las vegas (town square)": {
@@ -1801,7 +1802,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-05",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-08"
       ]
     },
     "HouseSeats|murder mystery speakeasy": {
@@ -3090,7 +3092,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-04",
-        "2026-12-05"
+        "2026-12-05",
+        "2026-12-08"
       ]
     },
     "HouseSeats|scene stealers": {
@@ -3392,7 +3395,15 @@
       "name": "Jimmy Kimmel\u2019s Comedy Club Presents: Steve Byrne",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-08"
+      ]
+    },
+    "HouseSeats|a father-daughter christmas": {
+      "name": "A Father-Daughter Christmas",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-08"
       ]
     }
   }
