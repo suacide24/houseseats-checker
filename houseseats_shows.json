@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-08T10:05:34 PT",
-  "last_successful_run": "2026-12-08T10:05:34 PT",
+  "last_updated": "2026-12-08T10:35:31 PT",
+  "last_successful_run": "2026-12-08T10:35:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -19,6 +19,18 @@
       "date_iso": "2026-12-08",
       "weekday": "Tue",
       "first_seen": "2026-12-06T16:35:38 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Chippendales at Planet Hollywood",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=8958",
+      "date": "December 8th",
+      "image": "https://lv.houseseats.com/resources/media/8958.jpg",
+      "rare": false,
+      "date_iso": "2026-12-08",
+      "weekday": "Tue",
+      "first_seen": "2026-12-08T10:35:29 PT",
       "watchlist": false
     },
     {
@@ -91,18 +103,6 @@
       "date_iso": "2026-12-10",
       "weekday": "Thu",
       "first_seen": "2026-12-04T13:05:30 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Rock With You - An Interactive Nightlife Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9529",
-      "date": "December 11th",
-      "image": "https://lv.houseseats.com/resources/media/9529.jpg",
-      "rare": false,
-      "date_iso": "2026-12-11",
-      "weekday": "Fri",
-      "first_seen": "2026-12-07T13:05:30 PT",
       "watchlist": false
     }
   ]
