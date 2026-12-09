@@ -2660,7 +2660,8 @@
         "2026-11-19",
         "2026-11-20",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-09"
       ]
     },
     "HouseSeats|faaabulous! - the ultimate drag brunch show": {
@@ -3431,6 +3432,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-08",
+        "2026-12-09"
+      ]
+    },
+    "HouseSeats|a cheeky little christmas with sarah hester ross": {
+      "name": "A Cheeky Little Christmas with Sarah Hester Ross",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-09"
       ]
     }
