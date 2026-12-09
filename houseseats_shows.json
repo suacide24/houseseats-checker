@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-09T15:05:31 PT",
-  "last_successful_run": "2026-12-09T15:05:31 PT",
+  "last_updated": "2026-12-09T15:35:31 PT",
+  "last_successful_run": "2026-12-09T15:35:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -95,6 +95,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "HACKED",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9589",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/9589.jpg",
+      "rare": true,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-09T15:35:30 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Fernando Velasco",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
       "date": "December 12th",
@@ -103,18 +115,6 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-08T13:05:46 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "A Cheeky Little Christmas with Sarah Hester Ross",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9587",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/9587.jpg",
-      "rare": true,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-09T13:05:30 PT",
       "watchlist": false
     },
     {

@@ -3442,6 +3442,13 @@
       "appearances": [
         "2026-12-09"
       ]
+    },
+    "HouseSeats|hacked": {
+      "name": "HACKED",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-09"
+      ]
     }
   }
 }
