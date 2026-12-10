@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T14:35:31 PT",
-  "last_successful_run": "2026-12-10T14:35:31 PT",
+  "last_updated": "2026-12-10T15:05:35 PT",
+  "last_successful_run": "2026-12-10T15:05:35 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,30 +9,6 @@
   "alert_channel": "telegram",
   "count": 13,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Blue Man Group",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
-      "date": "December 10th",
-      "image": "https://lv.houseseats.com/resources/media/58.jpg",
-      "rare": false,
-      "date_iso": "2026-12-10",
-      "weekday": "Thu",
-      "first_seen": "2026-12-10T10:35:35 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Mike Hammer Comedy Magic Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
-      "date": "December 10th",
-      "image": "https://lv.houseseats.com/resources/media/9382.jpg",
-      "rare": false,
-      "date_iso": "2026-12-10",
-      "weekday": "Thu",
-      "first_seen": "2026-12-06T18:05:32 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Tape Face at MGM Grand",
@@ -43,6 +19,18 @@
       "date_iso": "2026-12-10",
       "weekday": "Thu",
       "first_seen": "2026-12-10T14:35:29 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Blue Man Group",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
+      "date": "December 10th",
+      "image": "https://lv.houseseats.com/resources/media/58.jpg",
+      "rare": false,
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": "2026-12-10T10:35:35 PT",
       "watchlist": false
     },
     {
@@ -139,6 +127,18 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-08T13:05:46 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Mike Hammer Comedy Magic Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/9382.jpg",
+      "rare": false,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-10T15:05:34 PT",
       "watchlist": false
     },
     {
