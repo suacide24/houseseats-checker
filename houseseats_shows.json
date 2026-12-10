@@ -1,14 +1,26 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T10:05:32 PT",
-  "last_successful_run": "2026-12-10T10:05:32 PT",
+  "last_updated": "2026-12-10T10:35:36 PT",
+  "last_successful_run": "2026-12-10T10:35:36 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 9,
   "shows": [
+    {
+      "source": "HouseSeats",
+      "name": "Blue Man Group",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
+      "date": "December 10th",
+      "image": "https://lv.houseseats.com/resources/media/58.jpg",
+      "rare": false,
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": "2026-12-10T10:35:35 PT",
+      "watchlist": false
+    },
     {
       "source": "HouseSeats",
       "name": "Mike Hammer Comedy Magic Show",
