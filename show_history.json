@@ -123,7 +123,8 @@
         "2026-11-30",
         "2026-12-01",
         "2026-12-03",
-        "2026-12-06"
+        "2026-12-06",
+        "2026-12-10"
       ]
     },
     "HouseSeats|von clap back family singers": {
@@ -211,7 +212,8 @@
         "2026-10-18",
         "2026-10-21",
         "2026-10-22",
-        "2026-11-01"
+        "2026-11-01",
+        "2026-12-10"
       ]
     },
     "HouseSeats|the conjurors secret wonders": {
@@ -2698,7 +2700,8 @@
         "2026-11-25",
         "2026-11-26",
         "2026-11-27",
-        "2026-11-28"
+        "2026-11-28",
+        "2026-12-10"
       ]
     },
     "HouseSeats|haunted brunch": {
@@ -3461,6 +3464,27 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-09"
+      ]
+    },
+    "HouseSeats|comedysportz: minor league": {
+      "name": "ComedySportz: Minor League",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-10"
+      ]
+    },
+    "HouseSeats|comedysportz las vegas - holiday hijinks": {
+      "name": "ComedySportz Las Vegas - Holiday Hijinks",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-10"
+      ]
+    },
+    "HouseSeats|improv is blind": {
+      "name": "Improv is Blind",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-10"
       ]
     }
   }

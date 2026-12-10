@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T14:05:34 PT",
-  "last_successful_run": "2026-12-10T14:05:34 PT",
+  "last_updated": "2026-12-10T14:35:31 PT",
+  "last_successful_run": "2026-12-10T14:35:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 11,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -35,6 +35,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Tape Face at MGM Grand",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
+      "date": "December 10th",
+      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
+      "rare": false,
+      "date_iso": "2026-12-10",
+      "weekday": "Thu",
+      "first_seen": "2026-12-10T14:35:29 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Steve Falcon's Comedy Hypnosis Hour",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9392",
       "date": "December 10th",
@@ -55,6 +67,18 @@
       "date_iso": "2026-12-10",
       "weekday": "Thu",
       "first_seen": "2026-12-04T13:05:30 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Paranormal - The Show Starring Mentalist Frederic Da Silva",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=2280",
+      "date": "December 11th",
+      "image": "https://lv.houseseats.com/resources/media/2280.jpg",
+      "rare": true,
+      "date_iso": "2026-12-11",
+      "weekday": "Fri",
+      "first_seen": "2026-12-10T14:35:29 PT",
       "watchlist": false
     },
     {
