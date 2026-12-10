@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T13:05:34 PT",
-  "last_successful_run": "2026-12-10T13:05:34 PT",
+  "last_updated": "2026-12-10T13:35:33 PT",
+  "last_successful_run": "2026-12-10T13:35:33 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 12,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -139,18 +139,6 @@
       "date_iso": "2026-12-13",
       "weekday": "Sun",
       "first_seen": "2026-12-08T13:05:46 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Ikons of Rock",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9398",
-      "date": "December 15th",
-      "image": "https://lv.houseseats.com/resources/media/9398.jpg",
-      "rare": false,
-      "date_iso": "2026-12-15",
-      "weekday": "Tue",
-      "first_seen": "2026-12-10T13:05:33 PT",
       "watchlist": false
     }
   ]
