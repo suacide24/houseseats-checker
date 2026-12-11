@@ -3509,6 +3509,13 @@
         "2026-12-10",
         "2026-12-11"
       ]
+    },
+    "HouseSeats|sexxy the show": {
+      "name": "Sexxy The Show",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-11"
+      ]
     }
   }
 }
