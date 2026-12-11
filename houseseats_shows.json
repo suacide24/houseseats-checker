@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-11T09:05:36 PT",
-  "last_successful_run": "2026-12-11T09:05:36 PT",
+  "last_updated": "2026-12-11T09:35:30 PT",
+  "last_successful_run": "2026-12-11T09:35:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 12,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -103,18 +103,6 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T21:05:32 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "X Country",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/3644.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-10T17:35:28 PT",
       "watchlist": false
     },
     {
