@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T17:05:32 PT",
-  "last_successful_run": "2026-12-10T17:05:32 PT",
+  "last_updated": "2026-12-10T17:35:30 PT",
+  "last_successful_run": "2026-12-10T17:35:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 13,
+  "count": 14,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Tape Face at MGM Grand",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=7918",
-      "date": "December 10th",
-      "image": "https://lv.houseseats.com/resources/media/7918.jpg",
-      "rare": false,
-      "date_iso": "2026-12-10",
-      "weekday": "Thu",
-      "first_seen": "2026-12-10T14:35:29 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Blue Man Group",
@@ -151,6 +139,30 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T11:05:29 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "X Country",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/3644.jpg",
+      "rare": false,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-10T17:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Cali Tucker",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9590",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/9590.jpg",
+      "rare": true,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-10T17:35:28 PT",
       "watchlist": false
     },
     {

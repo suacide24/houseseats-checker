@@ -35,7 +35,8 @@
         "2026-11-29",
         "2026-11-30",
         "2026-12-02",
-        "2026-12-03"
+        "2026-12-03",
+        "2026-12-10"
       ]
     },
     "HouseSeats|chippendales at planet hollywood": {
@@ -3484,6 +3485,13 @@
     },
     "HouseSeats|improv is blind": {
       "name": "Improv is Blind",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-10"
+      ]
+    },
+    "HouseSeats|cali tucker": {
+      "name": "Cali Tucker",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-10"
