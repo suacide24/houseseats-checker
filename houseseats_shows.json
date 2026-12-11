@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-10T17:35:30 PT",
-  "last_successful_run": "2026-12-10T17:35:30 PT",
+  "last_updated": "2026-12-10T18:05:37 PT",
+  "last_successful_run": "2026-12-10T18:05:37 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 14,
+  "count": 12,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Blue Man Group",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
-      "date": "December 10th",
-      "image": "https://lv.houseseats.com/resources/media/58.jpg",
-      "rare": false,
-      "date_iso": "2026-12-10",
-      "weekday": "Thu",
-      "first_seen": "2026-12-10T10:35:35 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Steve Falcon's Comedy Hypnosis Hour",
@@ -31,18 +19,6 @@
       "date_iso": "2026-12-10",
       "weekday": "Thu",
       "first_seen": "2026-12-09T18:05:28 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Vegas McGraw - A Tribute to Tim McGraw",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9545",
-      "date": "December 10th",
-      "image": "https://lv.houseseats.com/resources/media/9545.jpg",
-      "rare": false,
-      "date_iso": "2026-12-10",
-      "weekday": "Thu",
-      "first_seen": "2026-12-04T13:05:30 PT",
       "watchlist": false
     },
     {
