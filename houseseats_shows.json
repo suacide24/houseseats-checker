@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T08:35:29 PT",
-  "last_successful_run": "2026-12-12T08:35:29 PT",
+  "last_updated": "2026-12-12T09:05:36 PT",
+  "last_successful_run": "2026-12-12T09:05:36 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "The Spanish Magician - Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/9389.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-08T13:05:46 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Fernando Velasco",
