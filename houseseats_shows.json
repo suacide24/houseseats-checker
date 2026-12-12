@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T14:35:33 PT",
-  "last_successful_run": "2026-12-12T14:35:33 PT",
+  "last_updated": "2026-12-12T15:05:26 PT",
+  "last_successful_run": "2026-12-12T15:05:26 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 12,
+  "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Chippendales at Planet Hollywood",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=8958",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/8958.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-11T18:35:26 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Dreams by Enrique De Leon",
