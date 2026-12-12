@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T06:35:34 PT",
-  "last_successful_run": "2026-12-12T06:35:34 PT",
+  "last_updated": "2026-12-12T07:05:30 PT",
+  "last_successful_run": "2026-12-12T07:05:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 10,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Punk Rock Brunch",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9445",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/9445.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-10T11:05:29 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "The Spanish Magician - Enrique De Leon",
@@ -91,6 +79,18 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T17:35:28 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Punk Rock Brunch",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9445",
+      "date": "December 13th",
+      "image": "https://lv.houseseats.com/resources/media/9445.jpg",
+      "rare": false,
+      "date_iso": "2026-12-13",
+      "weekday": "Sun",
+      "first_seen": "2026-12-12T07:05:29 PT",
       "watchlist": false
     },
     {
