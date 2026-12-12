@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-11T15:35:28 PT",
-  "last_successful_run": "2026-12-11T15:35:28 PT",
+  "last_updated": "2026-12-11T16:05:35 PT",
+  "last_successful_run": "2026-12-11T16:05:35 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Sexxy The Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
-      "date": "December 11th",
-      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
-      "rare": true,
-      "date_iso": "2026-12-11",
-      "weekday": "Fri",
-      "first_seen": "2026-12-11T12:35:27 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Aussie Heat",
@@ -91,6 +79,18 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T15:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Sexxy The Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
+      "rare": true,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-11T16:05:34 PT",
       "watchlist": false
     },
     {
