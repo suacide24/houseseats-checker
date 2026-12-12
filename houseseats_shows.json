@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-11T16:35:41 PT",
-  "last_successful_run": "2026-12-11T16:35:41 PT",
+  "last_updated": "2026-12-11T17:05:29 PT",
+  "last_successful_run": "2026-12-11T17:05:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Aussie Heat",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
-      "date": "December 11th",
-      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
-      "rare": false,
-      "date_iso": "2026-12-11",
-      "weekday": "Fri",
-      "first_seen": "2026-12-10T11:05:29 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Steve Falcon's Comedy Hypnosis Hour",
@@ -103,6 +91,18 @@
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T21:05:32 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Aussie Heat",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
+      "date": "December 12th",
+      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
+      "rare": false,
+      "date_iso": "2026-12-12",
+      "weekday": "Sat",
+      "first_seen": "2026-12-11T17:05:28 PT",
       "watchlist": false
     },
     {
