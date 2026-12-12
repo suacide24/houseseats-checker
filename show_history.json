@@ -2240,7 +2240,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-12"
       ]
     },
     "HouseSeats|all tina & whitney": {
@@ -3249,7 +3250,8 @@
         "2026-12-05",
         "2026-12-06",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-12"
       ]
     },
     "HouseSeats|sammy hagar & tom petty tribute": {
@@ -3446,7 +3448,8 @@
         "2026-12-06",
         "2026-12-07",
         "2026-12-08",
-        "2026-12-09"
+        "2026-12-09",
+        "2026-12-12"
       ]
     },
     "HouseSeats|the morgan wallen & ella langley experience - morgan & ella tribute": {
@@ -3557,6 +3560,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-11",
+        "2026-12-12"
+      ]
+    },
+    "HouseSeats|justin young holiday classics show": {
+      "name": "Justin Young Holiday Classics Show",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-12"
       ]
     }
