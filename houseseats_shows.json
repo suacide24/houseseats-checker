@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-11T23:35:31 PT",
-  "last_successful_run": "2026-12-11T23:35:31 PT",
+  "last_updated": "2026-12-12T00:05:33 PT",
+  "last_successful_run": "2026-12-12T00:05:33 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -99,7 +99,7 @@
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9590",
       "date": "December 12th",
       "image": "https://lv.houseseats.com/resources/media/9590.jpg",
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-12",
       "weekday": "Sat",
       "first_seen": "2026-12-10T17:35:28 PT",
