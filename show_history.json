@@ -3587,6 +3587,13 @@
         "2026-12-12",
         "2026-12-13"
       ]
+    },
+    "HouseSeats|market macabre": {
+      "name": "Market Macabre",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-13"
+      ]
     }
   }
 }
