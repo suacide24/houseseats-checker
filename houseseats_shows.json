@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T17:35:31 PT",
-  "last_successful_run": "2026-12-12T17:35:31 PT",
+  "last_updated": "2026-12-12T18:05:32 PT",
+  "last_successful_run": "2026-12-12T18:05:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Cali Tucker",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9590",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/9590.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-10T17:35:28 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Punk Rock Brunch",
