@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T16:35:38 PT",
-  "last_successful_run": "2026-12-12T16:35:38 PT",
+  "last_updated": "2026-12-12T17:05:30 PT",
+  "last_successful_run": "2026-12-12T17:05:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 10,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Aussie Heat",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
-      "date": "December 12th",
-      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
-      "rare": false,
-      "date_iso": "2026-12-12",
-      "weekday": "Sat",
-      "first_seen": "2026-12-11T17:05:28 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Cali Tucker",
@@ -115,6 +103,18 @@
       "date_iso": "2026-12-15",
       "weekday": "Tue",
       "first_seen": "2026-12-12T10:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Aussie Heat",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
+      "date": "December 17th",
+      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
+      "rare": false,
+      "date_iso": "2026-12-17",
+      "weekday": "Thu",
+      "first_seen": "2026-12-12T17:05:29 PT",
       "watchlist": false
     },
     {
