@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-12T21:35:33 PT",
-  "last_successful_run": "2026-12-12T21:35:33 PT",
+  "last_updated": "2026-12-12T22:05:28 PT",
+  "last_successful_run": "2026-12-12T22:05:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 8,
   "shows": [
     {
       "source": "HouseSeats",
@@ -91,18 +91,6 @@
       "date_iso": "2026-12-15",
       "weekday": "Tue",
       "first_seen": "2026-12-12T10:05:34 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Aussie Heat",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9486",
-      "date": "December 17th",
-      "image": "https://lv.houseseats.com/resources/media/9486.jpg",
-      "rare": false,
-      "date_iso": "2026-12-17",
-      "weekday": "Thu",
-      "first_seen": "2026-12-12T17:05:29 PT",
       "watchlist": false
     },
     {
