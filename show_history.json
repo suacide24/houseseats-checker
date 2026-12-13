@@ -198,7 +198,8 @@
         "2026-10-19",
         "2026-10-20",
         "2026-11-01",
-        "2026-11-02"
+        "2026-11-02",
+        "2026-12-13"
       ]
     },
     "HouseSeats|paranormal - the show starring mentalist frederic da silva": {
@@ -3590,6 +3591,13 @@
     },
     "HouseSeats|market macabre": {
       "name": "Market Macabre",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-13"
+      ]
+    },
+    "HouseSeats|pauly shore at laugh factory las vegas": {
+      "name": "Pauly Shore at Laugh Factory Las Vegas",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-13"
