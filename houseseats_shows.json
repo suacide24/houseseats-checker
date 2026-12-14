@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-14T13:05:32 PT",
-  "last_successful_run": "2026-12-14T13:05:32 PT",
+  "last_updated": "2026-12-14T13:35:45 PT",
+  "last_successful_run": "2026-12-14T13:35:45 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 9,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
-      "date": "December 14th",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
-      "rare": false,
-      "date_iso": "2026-12-14",
-      "weekday": "Mon",
-      "first_seen": "2026-12-14T12:35:30 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Finding Wonder",
@@ -31,6 +19,18 @@
       "date_iso": "2026-12-14",
       "weekday": "Mon",
       "first_seen": "2026-12-12T10:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 15th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": false,
+      "date_iso": "2026-12-15",
+      "weekday": "Tue",
+      "first_seen": "2026-12-14T13:35:44 PT",
       "watchlist": false
     },
     {
