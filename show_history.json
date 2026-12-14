@@ -3643,6 +3643,13 @@
       "appearances": [
         "2026-12-14"
       ]
+    },
+    "HouseSeats|evw28 las vegas": {
+      "name": "EVW28 Las Vegas",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-14"
+      ]
     }
   }
 }
