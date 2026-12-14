@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-14T11:35:31 PT",
-  "last_successful_run": "2026-12-14T11:35:31 PT",
+  "last_updated": "2026-12-14T12:05:31 PT",
+  "last_successful_run": "2026-12-14T12:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 6,
+  "count": 5,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,18 +43,6 @@
       "date_iso": "2026-12-17",
       "weekday": "Thu",
       "first_seen": "2026-12-13T09:05:33 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Sexxy The Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
-      "date": "December 17th",
-      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
-      "rare": false,
-      "date_iso": "2026-12-17",
-      "weekday": "Thu",
-      "first_seen": null,
       "watchlist": false
     },
     {
