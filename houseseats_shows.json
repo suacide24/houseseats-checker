@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-14T14:05:38 PT",
-  "last_successful_run": "2026-12-14T14:05:38 PT",
+  "last_updated": "2026-12-14T14:35:28 PT",
+  "last_successful_run": "2026-12-14T14:35:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -13,12 +13,12 @@
       "source": "HouseSeats",
       "name": "Finding Wonder",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9516",
-      "date": "December 14th",
+      "date": "December 15th",
       "image": "https://lv.houseseats.com/resources/media/9516.jpg",
       "rare": false,
-      "date_iso": "2026-12-14",
-      "weekday": "Mon",
-      "first_seen": "2026-12-12T10:05:34 PT",
+      "date_iso": "2026-12-15",
+      "weekday": "Tue",
+      "first_seen": "2026-12-14T14:35:27 PT",
       "watchlist": false
     },
     {
