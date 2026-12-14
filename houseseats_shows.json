@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-14T14:35:28 PT",
-  "last_successful_run": "2026-12-14T14:35:28 PT",
+  "last_updated": "2026-12-14T15:05:34 PT",
+  "last_successful_run": "2026-12-14T15:05:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -23,18 +23,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
-      "date": "December 15th",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
-      "rare": false,
-      "date_iso": "2026-12-15",
-      "weekday": "Tue",
-      "first_seen": "2026-12-14T13:35:44 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "Beyond featuring Mark Bautista",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
       "date": "December 15th",
@@ -43,6 +31,18 @@
       "date_iso": "2026-12-15",
       "weekday": "Tue",
       "first_seen": "2026-12-12T10:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 16th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": false,
+      "date_iso": "2026-12-16",
+      "weekday": "Wed",
+      "first_seen": "2026-12-14T15:05:33 PT",
       "watchlist": false
     },
     {
