@@ -2598,7 +2598,8 @@
         "2026-12-08",
         "2026-12-09",
         "2026-12-10",
-        "2026-12-11"
+        "2026-12-11",
+        "2026-12-14"
       ]
     },
     "HouseSeats|spirit of the king: the ultimate elvis show": {
@@ -2673,7 +2674,8 @@
         "2026-11-17",
         "2026-11-18",
         "2026-11-19",
-        "2026-11-20"
+        "2026-11-20",
+        "2026-12-14"
       ]
     },
     "HouseSeats|ernesto solano y su banda maguey at primm valley resorts (primm)": {
@@ -2818,7 +2820,8 @@
         "2026-12-03",
         "2026-12-04",
         "2026-12-07",
-        "2026-12-08"
+        "2026-12-08",
+        "2026-12-14"
       ]
     },
     "HouseSeats|frank laspina presents: whitney houston - the stage biography": {
@@ -3648,6 +3651,20 @@
     },
     "HouseSeats|evw28 las vegas": {
       "name": "EVW28 Las Vegas",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-14"
+      ]
+    },
+    "HouseSeats|jessimae peluso at jimmy kimmel\u2019s comedy club": {
+      "name": "Jessimae Peluso at Jimmy Kimmel\u2019s Comedy Club",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-14"
+      ]
+    },
+    "HouseSeats|dwayne anderson's grand showcase - christmas edition": {
+      "name": "Dwayne Anderson's Grand Showcase - Christmas Edition",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-14"
