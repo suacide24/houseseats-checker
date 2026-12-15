@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-15T13:35:37 PT",
-  "last_successful_run": "2026-12-15T13:35:37 PT",
+  "last_updated": "2026-12-15T14:05:25 PT",
+  "last_successful_run": "2026-12-15T14:05:25 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 14,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -67,18 +67,6 @@
       "date_iso": "2026-12-18",
       "weekday": "Fri",
       "first_seen": "2026-12-15T13:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Debbie Gibson - Winterlicious",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9597",
-      "date": "December 18th",
-      "image": "https://lv.houseseats.com/resources/media/9597.jpg",
-      "rare": true,
-      "date_iso": "2026-12-18",
-      "weekday": "Fri",
-      "first_seen": "2026-12-15T13:35:36 PT",
       "watchlist": false
     },
     {
