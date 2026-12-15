@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-15T12:35:41 PT",
-  "last_successful_run": "2026-12-15T12:35:41 PT",
+  "last_updated": "2026-12-15T13:05:27 PT",
+  "last_successful_run": "2026-12-15T13:05:27 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 13,
   "shows": [
     {
       "source": "HouseSeats",
@@ -59,6 +59,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Tony n\u2019 Tina\u2019s Wedding",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9419",
+      "date": "December 18th",
+      "image": "https://lv.houseseats.com/resources/media/9419.jpg",
+      "rare": false,
+      "date_iso": "2026-12-18",
+      "weekday": "Fri",
+      "first_seen": "2026-12-15T13:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "Rock With You - An Interactive Nightlife Experience",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9529",
       "date": "December 18th",
@@ -71,6 +83,18 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Punk Rock Brunch",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9445",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9445.jpg",
+      "rare": false,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-15T13:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
       "name": "The Spanish Magician - Enrique De Leon",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
       "date": "December 19th",
@@ -79,6 +103,18 @@
       "date_iso": "2026-12-19",
       "weekday": "Sat",
       "first_seen": "2026-12-15T11:05:23 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "GROW UP! - The Disney Adults Musical",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9588",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9588.jpg",
+      "rare": true,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-15T13:05:26 PT",
       "watchlist": false
     },
     {
@@ -103,6 +139,30 @@
       "date_iso": "2026-12-19",
       "weekday": "Sat",
       "first_seen": "2026-12-15T12:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Sexxy The Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
+      "rare": false,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-15T13:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Laffs Vegas",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9483",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9483.jpg",
+      "rare": false,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-15T13:05:26 PT",
       "watchlist": false
     }
   ]
