@@ -3243,7 +3243,8 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-14"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: michael yo": {
@@ -3665,6 +3666,13 @@
     },
     "HouseSeats|dwayne anderson's grand showcase - christmas edition": {
       "name": "Dwayne Anderson's Grand Showcase - Christmas Edition",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-14"
+      ]
+    },
+    "HouseSeats|the mac king comedy magic show": {
+      "name": "The Mac King Comedy Magic Show",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-14"
