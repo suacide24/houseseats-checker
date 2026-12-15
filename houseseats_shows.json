@@ -1,14 +1,26 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-15T11:05:24 PT",
-  "last_successful_run": "2026-12-15T11:05:24 PT",
+  "last_updated": "2026-12-15T11:35:29 PT",
+  "last_successful_run": "2026-12-15T11:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 6,
+  "count": 7,
   "shows": [
+    {
+      "source": "HouseSeats",
+      "name": "Blue Man Group",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
+      "date": "December 15th",
+      "image": "https://lv.houseseats.com/resources/media/58.jpg",
+      "rare": false,
+      "date_iso": "2026-12-15",
+      "weekday": "Tue",
+      "first_seen": "2026-12-15T11:35:25 PT",
+      "watchlist": false
+    },
     {
       "source": "HouseSeats",
       "name": "Finding Wonder",
