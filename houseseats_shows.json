@@ -1,14 +1,26 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-16T11:35:22 PT",
-  "last_successful_run": "2026-12-16T11:35:22 PT",
+  "last_updated": "2026-12-16T11:58:18 PT",
+  "last_successful_run": "2026-12-16T11:58:18 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 11,
   "shows": [
+    {
+      "source": "HouseSeats",
+      "name": "Blue Man Group",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
+      "date": "December 16th",
+      "image": "https://lv.houseseats.com/resources/media/58.jpg",
+      "rare": false,
+      "date_iso": "2026-12-16",
+      "weekday": "Wed",
+      "first_seen": "2026-12-16T11:58:17 PT",
+      "watchlist": false
+    },
     {
       "source": "HouseSeats",
       "name": "Beyond featuring Mark Bautista",
@@ -19,6 +31,18 @@
       "date_iso": "2026-12-16",
       "weekday": "Wed",
       "first_seen": "2026-12-15T16:35:22 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "X Country",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
+      "date": "December 16th",
+      "image": "https://lv.houseseats.com/resources/media/3644.jpg",
+      "rare": false,
+      "date_iso": "2026-12-16",
+      "weekday": "Wed",
+      "first_seen": "2026-12-16T11:58:17 PT",
       "watchlist": false
     },
     {
