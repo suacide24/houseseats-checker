@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-15T23:35:30 PT",
-  "last_successful_run": "2026-12-15T23:35:30 PT",
+  "last_updated": "2026-12-16T00:05:28 PT",
+  "last_successful_run": "2026-12-16T00:05:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -87,7 +87,7 @@
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9595",
       "date": "December 19th",
       "image": "https://lv.houseseats.com/resources/media/9595.jpg",
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-19",
       "weekday": "Sat",
       "first_seen": "2026-12-14T13:05:31 PT",
