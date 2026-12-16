@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-15T17:35:27 PT",
-  "last_successful_run": "2026-12-15T17:35:27 PT",
+  "last_updated": "2026-12-15T18:05:26 PT",
+  "last_successful_run": "2026-12-15T18:05:26 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -9,18 +9,6 @@
   "alert_channel": "telegram",
   "count": 11,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Blue Man Group",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=58",
-      "date": "December 15th",
-      "image": "https://lv.houseseats.com/resources/media/58.jpg",
-      "rare": false,
-      "date_iso": "2026-12-15",
-      "weekday": "Tue",
-      "first_seen": "2026-12-15T11:35:25 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Beyond featuring Mark Bautista",
@@ -115,6 +103,18 @@
       "date_iso": "2026-12-19",
       "weekday": "Sat",
       "first_seen": "2026-12-15T12:05:34 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Debbie Gibson - Winterlicious",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9597",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9597.jpg",
+      "rare": true,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-15T18:05:25 PT",
       "watchlist": false
     },
     {
