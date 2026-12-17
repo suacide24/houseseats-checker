@@ -329,7 +329,8 @@
         "2026-10-23",
         "2026-10-30",
         "2026-11-05",
-        "2026-11-26"
+        "2026-11-26",
+        "2026-12-17"
       ]
     },
     "HouseSeats|mike hammer comedy magic show": {
@@ -3502,7 +3503,8 @@
         "2026-12-06",
         "2026-12-10",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-17"
       ]
     },
     "HouseSeats|live pro wrestling: big valley wrestling's unstoppable": {
@@ -3790,6 +3792,13 @@
       "appearances": [
         "2026-12-15",
         "2026-12-16"
+      ]
+    },
+    "HouseSeats|strike a pose entertainment presents \u2013 elle mansfield madonna tribute": {
+      "name": "Strike A Pose Entertainment Presents \u2013 Elle Mansfield Madonna Tribute",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-17"
       ]
     }
   }
