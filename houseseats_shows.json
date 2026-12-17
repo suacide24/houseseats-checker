@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-16T16:05:28 PT",
-  "last_successful_run": "2026-12-16T16:05:28 PT",
+  "last_updated": "2026-12-16T16:35:24 PT",
+  "last_successful_run": "2026-12-16T16:35:24 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,18 +19,6 @@
       "date_iso": "2026-12-16",
       "weekday": "Wed",
       "first_seen": "2026-12-16T11:58:17 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Beyond featuring Mark Bautista",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
-      "date": "December 16th",
-      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
-      "rare": false,
-      "date_iso": "2026-12-16",
-      "weekday": "Wed",
-      "first_seen": "2026-12-15T16:35:22 PT",
       "watchlist": false
     },
     {
