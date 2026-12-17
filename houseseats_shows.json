@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-17T14:05:24 PT",
-  "last_successful_run": "2026-12-17T14:05:24 PT",
+  "last_updated": "2026-12-17T14:35:25 PT",
+  "last_successful_run": "2026-12-17T14:35:25 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 10,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,18 +19,6 @@
       "date_iso": "2026-12-17",
       "weekday": "Thu",
       "first_seen": "2026-12-17T10:35:28 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "X Country",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=3644",
-      "date": "December 17th",
-      "image": "https://lv.houseseats.com/resources/media/3644.jpg",
-      "rare": false,
-      "date_iso": "2026-12-17",
-      "weekday": "Thu",
-      "first_seen": "2026-12-16T20:05:22 PT",
       "watchlist": false
     },
     {
