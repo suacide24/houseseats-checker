@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-18T11:05:31 PT",
-  "last_successful_run": "2026-12-18T11:05:31 PT",
+  "last_updated": "2026-12-18T11:35:29 PT",
+  "last_successful_run": "2026-12-18T11:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 8,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,6 +43,18 @@
       "date_iso": "2026-12-18",
       "weekday": "Fri",
       "first_seen": "2026-12-17T11:05:44 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Game of Groans: Variety Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9233",
+      "date": "December 18th",
+      "image": "https://lv.houseseats.com/resources/media/9233.jpg",
+      "rare": true,
+      "date_iso": "2026-12-18",
+      "weekday": "Fri",
+      "first_seen": "2026-12-18T11:35:28 PT",
       "watchlist": false
     },
     {
