@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-18T15:05:26 PT",
-  "last_successful_run": "2026-12-18T15:05:26 PT",
+  "last_updated": "2026-12-18T15:35:29 PT",
+  "last_successful_run": "2026-12-18T15:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -19,18 +19,6 @@
       "date_iso": "2026-12-18",
       "weekday": "Fri",
       "first_seen": "2026-12-15T13:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Strike A Pose Entertainment Presents \u2013 Elle Mansfield Madonna Tribute",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9599",
-      "date": "December 18th",
-      "image": "https://lv.houseseats.com/resources/media/9599.jpg",
-      "rare": true,
-      "date_iso": "2026-12-18",
-      "weekday": "Fri",
-      "first_seen": "2026-12-17T11:05:44 PT",
       "watchlist": false
     },
     {
@@ -91,6 +79,18 @@
       "date_iso": "2026-12-19",
       "weekday": "Sat",
       "first_seen": "2026-12-15T11:05:23 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
+      "date": "December 19th",
+      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
+      "rare": false,
+      "date_iso": "2026-12-19",
+      "weekday": "Sat",
+      "first_seen": "2026-12-18T15:35:29 PT",
       "watchlist": false
     },
     {
