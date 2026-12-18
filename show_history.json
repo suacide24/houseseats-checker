@@ -3819,6 +3819,13 @@
         "2026-12-17",
         "2026-12-18"
       ]
+    },
+    "HouseSeats|filter with local h": {
+      "name": "FILTER WITH LOCAL H",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-18"
+      ]
     }
   }
 }
