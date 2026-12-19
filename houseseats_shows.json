@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-19T08:35:26 PT",
-  "last_successful_run": "2026-12-19T08:35:26 PT",
+  "last_updated": "2026-12-19T09:05:34 PT",
+  "last_successful_run": "2026-12-19T09:05:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 6,
+  "count": 5,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "The Spanish Magician - Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
-      "date": "December 19th",
-      "image": "https://lv.houseseats.com/resources/media/9389.jpg",
-      "rare": false,
-      "date_iso": "2026-12-19",
-      "weekday": "Sat",
-      "first_seen": "2026-12-15T11:05:23 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "FILTER WITH LOCAL H",
