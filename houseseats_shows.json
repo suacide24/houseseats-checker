@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-19T06:35:45 PT",
-  "last_successful_run": "2026-12-19T06:35:45 PT",
+  "last_updated": "2026-12-19T07:05:27 PT",
+  "last_successful_run": "2026-12-19T07:05:27 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 7,
+  "count": 6,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Punk Rock Brunch",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9445",
-      "date": "December 19th",
-      "image": "https://lv.houseseats.com/resources/media/9445.jpg",
-      "rare": false,
-      "date_iso": "2026-12-19",
-      "weekday": "Sat",
-      "first_seen": "2026-12-15T13:05:26 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "The Spanish Magician - Enrique De Leon",
