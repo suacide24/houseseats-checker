@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-18T17:35:32 PT",
-  "last_successful_run": "2026-12-18T17:35:32 PT",
+  "last_updated": "2026-12-18T18:05:31 PT",
+  "last_successful_run": "2026-12-18T18:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 9,
+  "count": 7,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Chippendales at Planet Hollywood",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=8958",
-      "date": "December 18th",
-      "image": "https://lv.houseseats.com/resources/media/8958.jpg",
-      "rare": false,
-      "date_iso": "2026-12-18",
-      "weekday": "Fri",
-      "first_seen": "2026-12-18T11:05:30 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Punk Rock Brunch",
@@ -91,18 +79,6 @@
       "date_iso": "2026-12-20",
       "weekday": "Sun",
       "first_seen": "2026-12-18T17:35:30 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Enfold LSV - Immersive Light, Sound & Vibration Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9580",
-      "date": "December 21st",
-      "image": "https://lv.houseseats.com/resources/media/9580.jpg",
-      "rare": false,
-      "date_iso": "2026-12-21",
-      "weekday": "Mon",
-      "first_seen": "2026-12-18T17:05:25 PT",
       "watchlist": false
     },
     {
