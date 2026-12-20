@@ -3097,7 +3097,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-16",
-        "2026-12-17"
+        "2026-12-17",
+        "2026-12-20"
       ]
     },
     "HouseSeats|rich little at laugh factory las vegas": {
@@ -3837,6 +3838,13 @@
       "appearances": [
         "2026-12-18",
         "2026-12-19"
+      ]
+    },
+    "HouseSeats|feeling good vegas: holiday classics": {
+      "name": "Feeling Good Vegas: Holiday Classics",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-20"
       ]
     }
   }
