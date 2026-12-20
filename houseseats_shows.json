@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-19T18:35:25 PT",
-  "last_successful_run": "2026-12-19T18:35:25 PT",
+  "last_updated": "2026-12-19T19:05:26 PT",
+  "last_successful_run": "2026-12-19T19:05:26 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -47,18 +47,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Mike Hammer Comedy Magic Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
-      "date": "December 22nd",
-      "image": "https://lv.houseseats.com/resources/media/9382.jpg",
-      "rare": false,
-      "date_iso": "2026-12-22",
-      "weekday": "Tue",
-      "first_seen": "2026-12-18T13:05:29 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "Beyond featuring Mark Bautista",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
       "date": "December 22nd",
@@ -67,6 +55,18 @@
       "date_iso": "2026-12-22",
       "weekday": "Tue",
       "first_seen": "2026-12-19T10:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Mike Hammer Comedy Magic Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9382",
+      "date": "December 24th",
+      "image": "https://lv.houseseats.com/resources/media/9382.jpg",
+      "rare": false,
+      "date_iso": "2026-12-24",
+      "weekday": "Thu",
+      "first_seen": "2026-12-19T19:05:25 PT",
       "watchlist": false
     }
   ]
