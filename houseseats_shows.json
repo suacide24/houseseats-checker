@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-22T13:05:27 PT",
-  "last_successful_run": "2026-12-22T13:05:27 PT",
+  "last_updated": "2026-12-22T13:35:27 PT",
+  "last_successful_run": "2026-12-22T13:35:27 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 7,
+  "count": 5,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,18 +19,6 @@
       "date_iso": "2026-12-22",
       "weekday": "Tue",
       "first_seen": "2026-12-19T10:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Teller & Friends",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9600",
-      "date": "December 25th",
-      "image": "https://lv.houseseats.com/resources/media/9600.jpg",
-      "rare": true,
-      "date_iso": "2026-12-25",
-      "weekday": "Fri",
-      "first_seen": "2026-12-22T13:05:26 PT",
       "watchlist": false
     },
     {
@@ -75,18 +63,6 @@
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
       "date": "December 26th",
       "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "rare": false,
-      "date_iso": "2026-12-26",
-      "weekday": "Sat",
-      "first_seen": "2026-12-22T13:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Sexxy The Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
-      "date": "December 26th",
-      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
       "rare": false,
       "date_iso": "2026-12-26",
       "weekday": "Sat",
