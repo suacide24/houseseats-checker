@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-22T10:05:30 PT",
-  "last_successful_run": "2026-12-22T10:05:30 PT",
+  "last_updated": "2026-12-22T10:35:29 PT",
+  "last_successful_run": "2026-12-22T10:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 2,
+  "count": 3,
   "shows": [
     {
       "source": "HouseSeats",
@@ -19,6 +19,18 @@
       "date_iso": "2026-12-22",
       "weekday": "Tue",
       "first_seen": "2026-12-19T10:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Feeling Good Vegas: Holiday Classics",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9602",
+      "date": "December 23rd",
+      "image": "https://lv.houseseats.com/resources/media/9602.jpg",
+      "rare": true,
+      "date_iso": "2026-12-23",
+      "weekday": "Wed",
+      "first_seen": "2026-12-22T10:35:28 PT",
       "watchlist": false
     },
     {
