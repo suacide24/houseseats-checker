@@ -35,7 +35,6 @@ Checks **lv.houseseats.com** (Las Vegas HouseSeats) for free show tickets and:
 | `notified_shows.json` | `source|name|YYYY-MM-DD` keys already emailed (pruned after 400 days) |
 | `show_history.json` | Appearance history for RARE detection |
 | `health_state.json` | Whether a "down" alert is currently outstanding |
-| `venues.json` | Cached venue per show id |
 | `watchlist.txt` | Keywords for shows you especially want |
 | `subscribers.json` | Per-friend show list and notified keys (no addresses) |
 | `subscribers.example.json` | Template for the git-ignored `subscribers.local.json` |
@@ -219,9 +218,17 @@ In Actions, "Run workflow" on Check Shows has a **dry run** checkbox.
   to shows by show id + date and published as `time` / `time_24`; a listing
   without a match simply has no time. Never fold the time into `date`: the
   notification keys are built from it.
-- The venue is only on each show's own page (`/member/tickets/view/?showid=N`),
-  first line of the "Location" panel. It is looked up once per show id and
-  cached in `venues.json` for 30 days; a failed lookup never fails the scrape.
+- The list has only each show's next date. All bookable dates (table rows with a
+  ticket picker) and the venue (first line of the "Location" panel) come from
+  the show's own page, `/member/tickets/view/?showid=N`. Each check reads the
+  page of every show not on the owner's denylist (of every show when friends
+  are configured). If a page can't be read, that show falls back to its next
+  date and last known venue. Never request the `rsvp` links on those pages:
+  they start a booking.
+- `shows` has one entry per date and time. `all_dates: true` at the top level
+  means the switch to all dates was baselined, so existing shows' extra dates
+  did not all alert at once. A second showing on an already-notified day does
+  not alert, because keys are per show and day.
 
 ---
 

@@ -92,7 +92,6 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git add houseseats_shows.json firsttix_shows.json notified_shows.json show_history.json
           if [ -f subscribers.json ]; then git add subscribers.json; fi
-          if [ -f venues.json ]; then git add venues.json; fi
           if git diff --staged --quiet; then
             echo "No data changes to commit"
             exit 0

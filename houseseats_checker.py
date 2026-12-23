@@ -167,10 +167,6 @@ NOTIFIED_FILE = SCRIPT_DIR / "notified_shows.json"
 HISTORY_FILE = SCRIPT_DIR / "show_history.json"
 WATCHLIST_FILE = SCRIPT_DIR / "watchlist.txt"
 SUBSCRIBERS_FILE = SCRIPT_DIR / "subscribers.json"
-# Venue per show id, looked up once on the show's own page (see add_venues).
-VENUES_FILE = SCRIPT_DIR / "venues.json"
-VENUE_MAX_AGE_DAYS = 30  # look again after this long, in case a show moved
-VENUE_LOOKUPS_PER_RUN = 60
 # Shows hidden with the one-click "Hide this show" link: one file per person
 # (owner.txt, <subscriber id>.txt), written by the hide-show workflow and
 # combined with that person's own denylist.
@@ -690,11 +686,11 @@ def enrich_shows(shows: list, previous_shows: list, watchlist: set, now: datetim
 
 
 def dedupe_shows(shows: list) -> list:
-    """Drop exact duplicates (same show, date and link), keeping the first.
+    """Drop exact duplicates (same show, date, time and link), keeping the first.
     Two listings for the same day with different links are both kept."""
     seen, unique = set(), []
     for show in shows:
-        key = (get_show_key(show), show.get("link", ""))
+        key = (get_show_key(show), show.get("time_24", ""), show.get("link", ""))
         if key not in seen:
             seen.add(key)
             unique.append(show)
@@ -814,7 +810,9 @@ def build_email_subject(grouped_shows: list) -> str:
     first = grouped_shows[0]
     subject = f"{prefix}: {_one_line(first['name'])}"
     if first["time_slots"]:
-        subject += f" ({first['time_slots'][0]['label']})"
+        more = len(first["time_slots"]) - 1
+        extra = f" +{more} more date{'s' if more > 1 else ''}" if more else ""
+        subject += f" ({first['time_slots'][0]['label']}{extra})"
     if len(grouped_shows) == 1 and first["venue"]:
         subject += f" @ {_one_line(first['venue'])}"
     if len(grouped_shows) > 1:
@@ -954,6 +952,7 @@ def build_email_bodies(
 # ---------------------------------------------------------------------------
 
 TELEGRAM_MAX_CHARS = 4000  # Telegram's hard limit is 4096
+TELEGRAM_MAX_SLOTS = 12  # dates listed per show; the rest are one tap away
 
 
 def _tg_call(method: str, payload: dict):
@@ -1033,7 +1032,11 @@ def build_telegram_message(grouped_shows: list, hide_id: str = OWNER_ID) -> tupl
     shown = 0
     for show in grouped_shows:
         badges = (" ⭐" if show["watchlist"] else "") + (" 🔥 rare" if show["rare"] else "")
-        slots = " · ".join(_tg_link(slot["link"], slot["label"]) for slot in show["time_slots"])
+        slots = " · ".join(
+            _tg_link(slot["link"], slot["label"]) for slot in show["time_slots"][:TELEGRAM_MAX_SLOTS]
+        )
+        if len(show["time_slots"]) > TELEGRAM_MAX_SLOTS:
+            slots += f" · +{len(show['time_slots']) - TELEGRAM_MAX_SLOTS} more"
         venue = f"📍 {_tg(show['venue'])}\n" if show["venue"] else ""
         block = (
             f"\n<b>{_tg(show['name'])}</b>{badges}\n"
@@ -1435,51 +1438,80 @@ def parse_venue(page_html: str) -> str | None:
     return None
 
 
-def load_venues() -> dict:
-    """{show id: {"venue": ..., "checked": "YYYY-MM-DD"}}. Only a cache, so an
-    unreadable file just means looking the venues up again."""
-    try:
-        data = json.loads(VENUES_FILE.read_text())["venues"]
-        return {k: v for k, v in data.items() if isinstance(v, dict)}
-    except (OSError, ValueError, KeyError, TypeError, AttributeError):
-        return {}
-
-
-def add_venues(session: requests.Session, shows: list) -> None:
-    """Set show["venue"], reading the show's page only when the venue is not
-    cached. The venue is a nice-to-have: nothing here may fail the scrape."""
-    venues = load_venues()
-    now = get_pacific_time()
-    today = now.strftime("%Y-%m-%d")
-    refresh_before = (now - timedelta(days=VENUE_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
-    lookups = failures = 0
-    for show in shows:
-        match = _SHOWID_RE.search(show.get("link", ""))
-        if not match:
+def parse_bookable_dates(page_html: str) -> list:
+    """Every date on a show's page that offers tickets, as [{"date", "time",
+    "time_24"}]. Each row pairs a date box with a ticket picker; a row without
+    a picker can't be booked, so it is left out."""
+    soup = BeautifulSoup(page_html, "html.parser")
+    dates = []
+    for footer in soup.find_all("div", class_="panel-footer"):
+        clock = parse_clock(footer.get_text(" ", strip=True))
+        box = footer.find_parent("div", class_="panel")
+        row = box.find_parent("tr") if box else None
+        day = box.find("h4") if box else None
+        if not (clock and row and day):
             continue
-        cached = venues.get(match.group(1)) or {}
-        if cached.get("checked", "") < refresh_before and lookups < VENUE_LOOKUPS_PER_RUN and failures < 3:
-            lookups += 1
+        if not any("tickets=" in option.get("value", "") for option in row.find_all("option")):
+            continue
+        slot = {"date": day.get_text(" ", strip=True), "time": clock[0], "time_24": clock[1]}
+        if slot not in dates:
+            dates.append(slot)
+    return dates
+
+
+def add_details(session: requests.Session, shows: list, wanted=None) -> list:
+    """Expand each listing into all its bookable dates and add the venue, both
+    read from the show's own page (the list only has the next date). Returns
+    a new list with one entry per date; entries whose page was read carry
+    "all_dates": True.
+
+    ``wanted(name)`` says which shows are worth a page read; others are passed
+    through. If a page can't be read the listing is kept as it was, with the
+    venue published last time - this step may never cost us a good scrape."""
+    known_venues = {
+        s.get("link"): s["venue"]
+        for s in load_source_output("HouseSeats").get("shows") or []
+        if s.get("venue")
+    }
+    result, read, failures = [], 0, 0
+    for show in shows:
+        if not show.get("link") or (wanted and not wanted(show.get("name", ""))):
+            result.append(show)
+            continue
+        dates, venue = [], None
+        if failures < 3:  # the site is struggling: stop asking, retry next run
             try:
                 response = session.get(show["link"])
                 response.raise_for_status()
-                venue = parse_venue(response.text)
+                dates, venue = parse_bookable_dates(response.text), parse_venue(response.text)
             except Exception as e:  # noqa: BLE001
-                log_message(f"[HouseSeats] Venue lookup failed: {type(e).__name__}")
-                venue = None
-            if venue:
-                cached = venues[match.group(1)] = {"venue": venue, "checked": today}
-            else:
-                failures += 1  # stop asking after a few; retried next run
-        if cached.get("venue"):
-            show["venue"] = cached["venue"]
+                log_message(f"[HouseSeats] Show page failed: {type(e).__name__}")
+            read, failures = read + bool(dates), failures + (not dates)
+        venue = venue or known_venues.get(show["link"])
+        if venue:
+            show["venue"] = venue
+        if dates:
+            result.extend({**show, **slot, "all_dates": True} for slot in dates)
+        else:
+            result.append(show)
+    log_message(
+        f"[HouseSeats] Read {read} show page(s), {failures} without dates: "
+        f"{len(result)} show dates in total"
+    )
+    return result
 
-    if lookups:
-        log_message(f"[HouseSeats] Looked up {lookups} venue(s), {failures} without a result")
-    if lookups > failures and not args.dry_run:
-        cutoff = (now - timedelta(days=400)).strftime("%Y-%m-%d")
-        kept = {k: v for k, v in sorted(venues.items()) if v.get("checked", "") >= cutoff}
-        write_json_atomic(VENUES_FILE, {"venues": kept})
+
+def baseline_dates(shows: list, notified: set) -> set:
+    """Keys to mark as seen, silently, the first time all dates are read: the
+    extra dates of shows the person already heard about. Without this, the
+    first run would alert on every one of them. Shows with no notified date
+    are left alone, so a genuinely new show still alerts."""
+    by_name = {}
+    for show in shows:
+        by_name.setdefault((show.get("source"), show.get("name")), set()).add(get_show_key(show))
+    return {
+        key for keys in by_name.values() if keys & notified for key in keys - notified
+    }
 
 
 def fetch_houseseats_shows(session: requests.Session) -> list | None:
@@ -1512,10 +1544,6 @@ def fetch_houseseats_shows(session: requests.Session) -> list | None:
 
     timed = sum(1 for show in shows if show.get("time"))
     log_message(f"[HouseSeats] Found {len(shows)} shows ({timed} with a start time)")
-    try:
-        add_venues(session, shows)
-    except Exception as e:  # noqa: BLE001 - never lose a good scrape over venues
-        log_message(f"[HouseSeats] Could not add venues: {type(e).__name__}")
     return shows
 
 
@@ -1763,6 +1791,9 @@ def build_source_output(
         "last_error": last_error,
         "email_enabled": EMAIL_ENABLED,
         "alert_channel": "telegram" if uses_telegram() else "email",
+        # Once true, extra dates have been baselined (see baseline_dates).
+        "all_dates": bool(previous.get("all_dates"))
+        or (scrape_successful and all(s.get("all_dates") for s in published)),
         "count": len(published),
         "shows": published,
     }
@@ -2046,6 +2077,8 @@ def process_subscriber(subscriber: dict, all_shows: list, previous: dict, now: d
 
     # Work on copies: watchlist/first_seen differ per person.
     shows = [dict(s) for s in all_shows if not matches_any(s.get("name", ""), denylist)]
+    if not previous.get("all_dates"):
+        notified |= baseline_dates(shows, notified)
     shows = enrich_shows(shows, previous.get("shows") or [], subscriber["watchlist"], now, notified)
     new_shows = find_new_shows(shows, notified)
     log_message(
@@ -2075,6 +2108,7 @@ def process_subscriber(subscriber: dict, all_shows: list, previous: dict, now: d
             "last_error": None,
             "denylist": sorted(denylist),
             "notified": sorted(notified),
+            "all_dates": bool(previous.get("all_dates")) or all(s.get("all_dates") for s in shows),
             "count": len(shows),
             "shows": shows,
         }
@@ -2175,6 +2209,22 @@ def main(argv=None) -> int:
     # Random initial delay
     random_delay(1.0, 5.0)
 
+    # Read show pages only for shows someone might see. Friends have their own
+    # denylists, so with any friend configured every page is read.
+    everyone = bool(os.environ.get("SUBSCRIBERS", "").strip().strip("[]").strip())
+
+    def fetch_with_details(session):
+        shows = fetch_houseseats_shows(session)
+        if not shows:
+            return shows
+        try:
+            return add_details(
+                session, shows, None if everyone else lambda name: not matches_any(name, denylist)
+            )
+        except Exception as e:  # noqa: BLE001 - never lose a good scrape over details
+            log_message(f"[HouseSeats] Could not read show pages: {type(e).__name__}")
+            return shows
+
     # source -> (shows or None, error or None)
     results = {}
 
@@ -2183,7 +2233,7 @@ def main(argv=None) -> int:
     else:
         log_message("--- Checking HouseSeats ---")
         results["HouseSeats"] = scrape_with_retries(
-            "HouseSeats", login_houseseats, fetch_houseseats_shows
+            "HouseSeats", login_houseseats, fetch_with_details
         )
 
     if args.no_firsttix:
@@ -2222,6 +2272,13 @@ def main(argv=None) -> int:
         for source in results
         for show in (load_source_output(source).get("shows") or [])
     ]
+    if filtered_shows and not load_source_output("HouseSeats").get("all_dates"):
+        seen = baseline_dates(filtered_shows, notified_shows)
+        if seen:
+            notified_shows |= seen
+            log_message(f"First run with all dates: marked {len(seen)} extra date(s) as seen")
+            if not args.dry_run:
+                save_notified_shows(notified_shows)
     filtered_shows = enrich_shows(filtered_shows, previous_shows, watchlist, now, notified_shows)
     watch_count = sum(1 for s in filtered_shows if s.get("watchlist"))
     if watch_count:

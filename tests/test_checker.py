@@ -217,7 +217,7 @@ class ShowTimeTests(unittest.TestCase):
                          ["Mon, Nov 16, 11:00 AM", "Mon, Nov 16, 8:30 PM"])
         self.assertIn("Mon, Nov 16, 8:30 PM", hc.build_telegram_message(groups)[0])
         self.assertIn("Mon, Nov 16, 8:30 PM", hc.build_email_bodies(groups, 2)[1])
-        self.assertIn("(Mon, Nov 16, 11:00 AM)", hc.build_email_subject(groups))
+        self.assertIn("(Mon, Nov 16, 11:00 AM +1 more date)", hc.build_email_subject(groups))
 
 
 DETAIL = """<div class="panel panel-default"><div class="panel-heading"><h4>About</h4></div>
@@ -227,52 +227,81 @@ DETAIL = """<div class="panel panel-default"><div class="panel-heading"><h4>Abou
  at Excalibur</p><p>3850 Las Vegas Blvd. South</p><p>Las Vegas, Nevada 89101</p></div></div>"""
 
 
-class VenueTests(unittest.TestCase):
+def date_row(day, date, time, tickets=4):
+    options = "".join(f'<option value="/member/tickets/view/rsvp/?showid=1&amp;showEventid=9&amp;tickets={n}">{n}</option>'
+                      for n in range(1, tickets + 1))
+    return f"""<tr><td><div class="panel panel-default text-center"><div class="panel-heading">{day}</div>
+<div class="panel-body"><h4>{date}</h4></div><div class="panel-footer">{time} PST </div></div></td>
+<td><form><select><option value="">Get tickets...</option>{options}</select>
+<select><option value="">#</option>{options}</select></form></td></tr>"""
+
+
+SHOW_PAGE = DETAIL + "<table>" + date_row("Monday", "Nov 16th", "6:00pm") + date_row("Friday", "Nov 20th", "8:00pm") \
+    + date_row("Friday", "Nov 20th", "10:00pm", 1) + date_row("Saturday", "Nov 21st", "8:00pm", 0) + "</table>"
+
+
+class ShowPageTests(unittest.TestCase):
     def setUp(self):
-        self.tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.tmp.cleanup)
-        self.file = Path(self.tmp.name) / "venues.json"
-        for p in (mock.patch.object(hc, "VENUES_FILE", self.file), mock.patch("builtins.print"),
-                  mock.patch.object(hc, "LOG_FILE", Path(self.tmp.name) / "log"),
-                  mock.patch.object(hc, "args", hc.build_arg_parser().parse_args([]))):
+        self.previous = {}
+        for p in (mock.patch.object(hc, "load_source_output", side_effect=lambda s: self.previous),
+                  mock.patch.object(hc, "log_message"),
+                  mock.patch.object(hc, "get_pacific_time", return_value=NOW)):
             p.start()
             self.addCleanup(p.stop)
 
-    def add(self, response, shows=None, now=NOW):
-        shows = shows or [show(link="https://x/?showid=1")]
-        session = mock.Mock()
-        session.get.side_effect = response if isinstance(response, Exception) else lambda url: response
-        with mock.patch.object(hc, "get_pacific_time", return_value=now):
-            hc.add_venues(session, shows)
-        return shows, session.get.call_count
+    def details(self, response, shows=None, wanted=None):
+        self.session = mock.Mock()
+        self.session.get.side_effect = response if isinstance(response, Exception) else lambda url: response
+        return hc.add_details(self.session, shows or [show(time="6:00 PM", time_24="18:00")], wanted)
 
     def test_parse_venue(self):
         self.assertEqual(hc.parse_venue(DETAIL), "Thunderland Showroom at Excalibur")
         self.assertIsNone(hc.parse_venue("<html>login</html>"))
 
-    def test_looked_up_once_then_cached_then_refreshed(self):
-        shows, calls = self.add(FakeResponse(DETAIL))
-        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 1))
-        shows, calls = self.add(FakeResponse(DETAIL))
-        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 0))
-        # refresh is due but the page fails: keep the known venue
-        shows, calls = self.add(OSError("down"), now=datetime(2027, 1, 16))
-        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 1))
+    def test_only_bookable_dates_are_listed(self):
+        self.assertEqual([(d["date"], d["time"]) for d in hc.parse_bookable_dates(SHOW_PAGE)],
+                         [("Nov 16th", "6:00 PM"), ("Nov 20th", "8:00 PM"), ("Nov 20th", "10:00 PM")])
+        self.assertEqual(hc.parse_bookable_dates("<html>login</html>"), [])
 
-    def test_failures_stop_early_and_do_not_raise(self):
-        shows, calls = self.add(OSError("down"), [show(link=f"https://x/?showid={i}") for i in range(10)])
-        self.assertEqual(calls, 3)
-        self.assertNotIn("venue", shows[0])
-        self.assertFalse(self.file.exists())
+    def test_one_entry_per_date_with_venue_and_unchanged_key(self):
+        out = self.details(FakeResponse(SHOW_PAGE))
+        self.assertEqual(len(out), 3)
+        self.assertTrue(all(s["venue"] == "Thunderland Showroom at Excalibur" and s["all_dates"] for s in out))
+        # "Nov 16th" on the page and "November 16th" in the list are one key
+        self.assertEqual(hc.get_show_key(out[0]), hc.get_show_key(show()))
+        self.assertEqual(len(hc.dedupe_shows(out)), 3)  # both Friday showings kept
+        for call in self.session.get.call_args_list:
+            self.assertNotIn("rsvp", call.args[0])
 
-    def test_corrupt_cache_is_ignored(self):
-        self.file.write_text("{broken")
-        self.assertEqual(self.add(FakeResponse(DETAIL))[0][0]["venue"], "Thunderland Showroom at Excalibur")
+    def test_failed_page_keeps_the_listing_and_last_venue(self):
+        self.previous = {"shows": [show(venue="Known Room")]}
+        for bad in (OSError("down"), FakeResponse("<html>login</html>"), FakeResponse("", 500)):
+            out = self.details(bad)
+            self.assertEqual([(s["date"], s["time"], s["venue"]) for s in out], [("November 16th", "6:00 PM", "Known Room")])
+            self.assertNotIn("all_dates", out[0])
 
-    def test_dry_run_does_not_write_the_cache(self):
-        with mock.patch.object(hc, "args", hc.build_arg_parser().parse_args(["--dry-run"])):
-            self.add(FakeResponse(DETAIL))
-        self.assertFalse(self.file.exists())
+    def test_stops_asking_after_three_failures(self):
+        out = self.details(OSError("down"), [show(name=f"S{i}") for i in range(10)])
+        self.assertEqual((len(out), self.session.get.call_count), (10, 3))
+
+    def test_unwanted_shows_are_passed_through_unread(self):
+        out = self.details(FakeResponse(SHOW_PAGE), wanted=lambda name: False)
+        self.assertEqual((len(out), self.session.get.call_count), (1, 0))
+
+    def test_headline_counts_the_other_dates(self):
+        groups = hc.group_shows_by_name(hc.enrich_shows(self.details(FakeResponse(SHOW_PAGE)), [], set(), NOW))
+        self.assertIn("(Mon, Nov 16, 6:00 PM +2 more dates) @ Thunderland", hc.build_email_subject(groups))
+        text, _ = hc.build_telegram_message(groups)
+        self.assertIn("Fri, Nov 20, 10:00 PM", text)
+
+    def test_very_long_runs_still_fit_in_telegram(self):
+        shows = [show(date=f"November {d}th", time="8:00 PM", time_24="20:00", link="https://x/" + "y" * 80)
+                 for d in range(16, 31)] * 4
+        groups = hc.group_shows_by_name(hc.enrich_shows([dict(s) for s in shows], [], set(), NOW))
+        text, _ = hc.build_telegram_message(groups)
+        self.assertLess(len(text), 4000)
+        self.assertIn("+48 more", text)
+        self.assertIn("Hide", text)
 
     def test_venue_reaches_every_alert_escaped(self):
         with mock.patch.object(hc, "get_pacific_time", return_value=NOW):
@@ -468,7 +497,6 @@ class MainFlowTests(unittest.TestCase):
             DENYLIST_FILE=d / "denylist.txt",
             SUBSCRIBERS_FILE=d / "subscribers.json",
             HIDDEN_DIR=d / "denylists",
-            VENUES_FILE=d / "venues.json",
         )
         self.sent = []
         self.email_ok = True
@@ -495,6 +523,7 @@ class MainFlowTests(unittest.TestCase):
             mock.patch.object(hc, "load_denylist", return_value={"denied show"}),
             mock.patch.object(hc, "login_houseseats", side_effect=lambda s: self.login_ok),
             mock.patch.object(hc, "fetch_houseseats_shows", side_effect=lambda s: self.fetch_result),
+            mock.patch.object(hc, "add_details", side_effect=lambda s, shows, wanted=None: self.expand(shows)),
             mock.patch.object(hc, "smtp_send", side_effect=fake_send),
             mock.patch.object(hc, "notify_user"),
             mock.patch.object(hc, "fetch_keyword_list", side_effect=lambda url: self.friend_lists.get(url)),
@@ -506,6 +535,41 @@ class MainFlowTests(unittest.TestCase):
         for p in patches:
             p.start()
             self.addCleanup(p.stop)
+
+    def expand(self, shows):
+        """What add_details does; tests override it to add dates."""
+        return shows
+
+    def all_dates(self, *dates):
+        self.expand = lambda shows: [
+            {**s, "date": d, "all_dates": True} for s in shows for d in (s["date"], *dates)
+        ]
+
+    def test_first_all_dates_run_is_quiet_then_new_dates_alert(self):
+        self.run_main()  # before the change: only next dates known
+        before = len(self.sent)
+        self.all_dates("November 25th", "November 26th")
+        self.fetch_result = self.fetch_result + [show(name="Truly New", date="November 19th", link="https://x/9")]
+        self.run_main()
+        self.assertEqual(len(self.sent), before + 1)
+        self.assertIn("Truly New", self.sent[-1])
+        self.assertNotIn("Finding Wonder", self.sent[-1])
+        out = self.read("HOUSESEATS_OUTPUT_FILE")
+        self.assertTrue(out["all_dates"])
+        self.assertEqual({s["first_seen"] for s in out["shows"] if s["name"] == "Finding Wonder" and s["date"] != "November 16th"}, {None})
+        self.run_main()
+        self.assertEqual(len(self.sent), before + 1)
+        self.all_dates("November 25th", "November 26th", "November 28th")
+        self.run_main()
+        self.assertEqual(len(self.sent), before + 2)
+
+    def test_show_page_crash_never_loses_the_scrape(self):
+        def boom(shows):
+            raise RuntimeError("layout changed")
+        self.expand = boom
+        self.assertEqual(self.run_main(), 0)
+        self.assertEqual(len(self.sent), 1)
+        self.assertEqual(self.read("HOUSESEATS_OUTPUT_FILE")["status"], "ok")
 
     def run_main(self, *extra):
         return hc.main(["--fast", "--no-firsttix", *extra])
