@@ -3390,7 +3390,8 @@
         "2026-12-12",
         "2026-12-13",
         "2026-12-19",
-        "2026-12-20"
+        "2026-12-20",
+        "2026-12-23"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: bret ernst": {
@@ -3898,6 +3899,20 @@
     },
     "HouseSeats|italian american comedy show": {
       "name": "Italian American Comedy Show",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-23"
+      ]
+    },
+    "HouseSeats|ohh me so hungry! an interactive variety show": {
+      "name": "Ohh Me So Hungry! An Interactive Variety Show",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-23"
+      ]
+    },
+    "HouseSeats|meatball mafia comedy show - we put the carbs in carbonara": {
+      "name": "Meatball Mafia Comedy Show - We Put the Carbs in Carbonara",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-23"

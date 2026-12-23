@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-23T10:35:26 PT",
-  "last_successful_run": "2026-12-23T10:35:26 PT",
+  "last_updated": "2026-12-23T11:05:28 PT",
+  "last_successful_run": "2026-12-23T11:05:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 5,
+  "count": 6,
   "shows": [
     {
       "source": "HouseSeats",
@@ -67,6 +67,18 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-22T13:05:26 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Ohh Me So Hungry! An Interactive Variety Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9606",
+      "date": "December 26th",
+      "image": "https://lv.houseseats.com/resources/media/9606.jpg",
+      "rare": true,
+      "date_iso": "2026-12-26",
+      "weekday": "Sat",
+      "first_seen": "2026-12-23T11:05:27 PT",
       "watchlist": false
     }
   ]
