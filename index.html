@@ -126,6 +126,7 @@
         .time-slots {
             margin-bottom: 15px;
         }
+        .show-venue { color: #b8c0cc; font-size: 0.9rem; margin: -4px 0 12px; }
         .time-slots-label {
             color: #f39c12;
             font-size: 0.85rem;
@@ -279,7 +280,7 @@
         </header>
         <div class="banner" id="statusBanner" role="status" hidden></div>
         <div class="toolbar">
-            <input type="search" id="searchBox" placeholder="Filter shows…" aria-label="Filter shows by name" autocomplete="off">
+            <input type="search" id="searchBox" placeholder="Filter by show or venue…" aria-label="Filter by show or venue" autocomplete="off">
             <select id="sortSelect" aria-label="Sort shows">
                 <option value="soonest">Soonest first</option>
                 <option value="newest">Recently added</option>
@@ -490,7 +491,7 @@
                     grouped[key] = {
                         name: show.name || 'Unknown', source: show.source || '',
                         image: show.image, rare: false, watchlist: false, isNew: false,
-                        soonest: '9999-12-31', newest: 0, timeSlots: [],
+                        soonest: '9999-12-31', newest: 0, venues: [], timeSlots: [],
                     };
                 }
                 const group = grouped[key];
@@ -498,6 +499,7 @@
                 const isNew = age !== null && age < NEW_HOURS;
                 group.timeSlots.push({label: slotLabel(show, iso), iso: iso || '9999-12-31', time24: show.time_24 || '', link: show.link, isNew});
                 if (!group.image && show.image) group.image = show.image;
+                if (show.venue && !group.venues.includes(show.venue)) group.venues.push(show.venue);
                 if (show.rare) group.rare = true;
                 if (show.watchlist) group.watchlist = true;
                 if (isNew) group.isNew = true;
@@ -580,7 +582,7 @@
             const query = document.getElementById('searchBox').value.trim().toLowerCase();
             const allGroups = groupShows(currentData.shows);
             const groups = sortGroups(
-                allGroups.filter(g => !query || g.name.toLowerCase().includes(query)),
+                allGroups.filter(g => !query || [g.name, ...g.venues].join(' ').toLowerCase().includes(query)),
                 document.getElementById('sortSelect').value);
 
             document.getElementById('showCount').textContent = groups.length;
@@ -619,6 +621,7 @@
                         <div class="show-content">
                             <span class="source-badge ${sourceClass}">${esc(show.source)}</span>${badges}
                             <h2 class="show-name">${esc(show.name)}</h2>
+                            ${show.venues.length ? `<div class="show-venue">📍 ${esc(show.venues.join(' / '))}</div>` : ''}
                             <div class="time-slots">
                                 <div class="time-slots-label">Available Times (${show.timeSlots.length})</div>
                                 <div class="time-slot-list">${timeSlotsHTML}</div>

@@ -35,6 +35,7 @@ Checks **lv.houseseats.com** (Las Vegas HouseSeats) for free show tickets and:
 | `notified_shows.json` | `source|name|YYYY-MM-DD` keys already emailed (pruned after 400 days) |
 | `show_history.json` | Appearance history for RARE detection |
 | `health_state.json` | Whether a "down" alert is currently outstanding |
+| `venues.json` | Cached venue per show id |
 | `watchlist.txt` | Keywords for shows you especially want |
 | `subscribers.json` | Per-friend show list and notified keys (no addresses) |
 | `subscribers.example.json` | Template for the git-ignored `subscribers.local.json` |
@@ -117,7 +118,8 @@ check only calls the checker stale after 24 hours.
   "email_enabled": true,
   "count": 5,
   "shows": [{"name": "...", "date": "November 20th", "date_iso": "2026-11-20",
-             "weekday": "Fri", "time": "7:30 PM", "time_24": "19:30", "link": "...", "image": "...", "rare": false,
+             "weekday": "Fri", "time": "7:30 PM", "time_24": "19:30",
+             "venue": "Thunderland Showroom at Excalibur", "link": "...", "image": "...", "rare": false,
              "watchlist": false, "first_seen": "2026-11-13T08:58:01 PT"}]
 }
 ```
@@ -217,6 +219,9 @@ In Actions, "Run workflow" on Check Shows has a **dry run** checkbox.
   to shows by show id + date and published as `time` / `time_24`; a listing
   without a match simply has no time. Never fold the time into `date`: the
   notification keys are built from it.
+- The venue is only on each show's own page (`/member/tickets/view/?showid=N`),
+  first line of the "Location" panel. It is looked up once per show id and
+  cached in `venues.json` for 30 days; a failed lookup never fails the scrape.
 
 ---
 

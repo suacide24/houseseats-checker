@@ -220,6 +220,70 @@ class ShowTimeTests(unittest.TestCase):
         self.assertIn("(Mon, Nov 16, 11:00 AM)", hc.build_email_subject(groups))
 
 
+DETAIL = """<div class="panel panel-default"><div class="panel-heading"><h4>About</h4></div>
+<div class="panel-body"><p>THE VENUE CANNOT GUARANTEE SEATS</p></div></div>
+<div class="panel panel-default"><div class="panel-heading"> <h4>Location</h4> </div>
+<div class="panel-body"><p>Thunderland Showroom
+ at Excalibur</p><p>3850 Las Vegas Blvd. South</p><p>Las Vegas, Nevada 89101</p></div></div>"""
+
+
+class VenueTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.file = Path(self.tmp.name) / "venues.json"
+        for p in (mock.patch.object(hc, "VENUES_FILE", self.file), mock.patch("builtins.print"),
+                  mock.patch.object(hc, "LOG_FILE", Path(self.tmp.name) / "log"),
+                  mock.patch.object(hc, "args", hc.build_arg_parser().parse_args([]))):
+            p.start()
+            self.addCleanup(p.stop)
+
+    def add(self, response, shows=None, now=NOW):
+        shows = shows or [show(link="https://x/?showid=1")]
+        session = mock.Mock()
+        session.get.side_effect = response if isinstance(response, Exception) else lambda url: response
+        with mock.patch.object(hc, "get_pacific_time", return_value=now):
+            hc.add_venues(session, shows)
+        return shows, session.get.call_count
+
+    def test_parse_venue(self):
+        self.assertEqual(hc.parse_venue(DETAIL), "Thunderland Showroom at Excalibur")
+        self.assertIsNone(hc.parse_venue("<html>login</html>"))
+
+    def test_looked_up_once_then_cached_then_refreshed(self):
+        shows, calls = self.add(FakeResponse(DETAIL))
+        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 1))
+        shows, calls = self.add(FakeResponse(DETAIL))
+        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 0))
+        # refresh is due but the page fails: keep the known venue
+        shows, calls = self.add(OSError("down"), now=datetime(2027, 1, 16))
+        self.assertEqual((shows[0]["venue"], calls), ("Thunderland Showroom at Excalibur", 1))
+
+    def test_failures_stop_early_and_do_not_raise(self):
+        shows, calls = self.add(OSError("down"), [show(link=f"https://x/?showid={i}") for i in range(10)])
+        self.assertEqual(calls, 3)
+        self.assertNotIn("venue", shows[0])
+        self.assertFalse(self.file.exists())
+
+    def test_corrupt_cache_is_ignored(self):
+        self.file.write_text("{broken")
+        self.assertEqual(self.add(FakeResponse(DETAIL))[0][0]["venue"], "Thunderland Showroom at Excalibur")
+
+    def test_dry_run_does_not_write_the_cache(self):
+        with mock.patch.object(hc, "args", hc.build_arg_parser().parse_args(["--dry-run"])):
+            self.add(FakeResponse(DETAIL))
+        self.assertFalse(self.file.exists())
+
+    def test_venue_reaches_every_alert_escaped(self):
+        with mock.patch.object(hc, "get_pacific_time", return_value=NOW):
+            groups = hc.group_shows_by_name(hc.enrich_shows([show(venue="Rio <b>Hotel</b> & Casino")], [], set(), NOW))
+        self.assertIn("@ Rio <b>Hotel</b> & Casino", hc.build_email_subject(groups))
+        self.assertIn("📍 Rio &lt;b&gt;Hotel&lt;/b&gt; &amp; Casino", hc.build_telegram_message(groups)[0])
+        text, html_body = hc.build_email_bodies(groups, 1)
+        self.assertIn("📍 Rio <b>Hotel</b> & Casino", text)
+        self.assertIn("📍 Rio &lt;b&gt;Hotel&lt;/b&gt; &amp; Casino", html_body)
+
+
 class ScrapeRetryTests(unittest.TestCase):
     def setUp(self):
         patcher = mock.patch.object(hc.time, "sleep")
@@ -404,6 +468,7 @@ class MainFlowTests(unittest.TestCase):
             DENYLIST_FILE=d / "denylist.txt",
             SUBSCRIBERS_FILE=d / "subscribers.json",
             HIDDEN_DIR=d / "denylists",
+            VENUES_FILE=d / "venues.json",
         )
         self.sent = []
         self.email_ok = True

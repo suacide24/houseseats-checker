@@ -167,6 +167,10 @@ NOTIFIED_FILE = SCRIPT_DIR / "notified_shows.json"
 HISTORY_FILE = SCRIPT_DIR / "show_history.json"
 WATCHLIST_FILE = SCRIPT_DIR / "watchlist.txt"
 SUBSCRIBERS_FILE = SCRIPT_DIR / "subscribers.json"
+# Venue per show id, looked up once on the show's own page (see add_venues).
+VENUES_FILE = SCRIPT_DIR / "venues.json"
+VENUE_MAX_AGE_DAYS = 30  # look again after this long, in case a show moved
+VENUE_LOOKUPS_PER_RUN = 60
 # Shows hidden with the one-click "Hide this show" link: one file per person
 # (owner.txt, <subscriber id>.txt), written by the hide-show workflow and
 # combined with that person's own denylist.
@@ -756,6 +760,7 @@ def group_shows_by_name(shows: list) -> list:
                 "image": show.get("image"),
                 "rare": False,
                 "watchlist": False,
+                "venue": "",
                 "time_slots": [],
             }
 
@@ -774,6 +779,9 @@ def group_shows_by_name(shows: list) -> list:
             grouped[key]["rare"] = True
         if show.get("watchlist"):
             grouped[key]["watchlist"] = True
+        venue = show.get("venue")
+        if venue and venue not in grouped[key]["venue"].split(" / "):
+            grouped[key]["venue"] = " / ".join(filter(None, [grouped[key]["venue"], venue]))
         if not grouped[key]["image"] and show.get("image"):
             grouped[key]["image"] = show["image"]
 
@@ -807,6 +815,8 @@ def build_email_subject(grouped_shows: list) -> str:
     subject = f"{prefix}: {_one_line(first['name'])}"
     if first["time_slots"]:
         subject += f" ({first['time_slots'][0]['label']})"
+    if len(grouped_shows) == 1 and first["venue"]:
+        subject += f" @ {_one_line(first['venue'])}"
     if len(grouped_shows) > 1:
         subject += f", {_one_line(grouped_shows[1]['name'], 30)}"
     if len(grouped_shows) > 2:
@@ -872,6 +882,7 @@ def build_email_bodies(
                 {badges}
             </div>
             <h2 style="margin: 0 0 12px 0; color: #333; font-size: 18px;">{esc(show["name"])}</h2>
+            {f'<div style="color: #555; font-size: 14px; margin-bottom: 12px;">📍 {esc(show["venue"])}</div>' if show["venue"] else ""}
             <div style="margin-bottom: 12px;">
                 <div style="color: #e67e22; font-size: 13px; font-weight: 500; margin-bottom: 8px;">📅 Available Times ({len(time_slots)})</div>
                 <div>
@@ -917,6 +928,8 @@ def build_email_bodies(
             " 🔥 RARE" if show["rare"] else ""
         )
         text_body += f"[{show['source']}] {show['name']}{flags}\n"
+        if show["venue"]:
+            text_body += f"  📍 {show['venue']}\n"
         text_body += f"  📅 {len(show['time_slots'])} time slot(s):\n"
         for slot in show["time_slots"]:
             text_body += f"    • {slot['label']}"
@@ -1021,8 +1034,10 @@ def build_telegram_message(grouped_shows: list, hide_id: str = OWNER_ID) -> tupl
     for show in grouped_shows:
         badges = (" ⭐" if show["watchlist"] else "") + (" 🔥 rare" if show["rare"] else "")
         slots = " · ".join(_tg_link(slot["link"], slot["label"]) for slot in show["time_slots"])
+        venue = f"📍 {_tg(show['venue'])}\n" if show["venue"] else ""
         block = (
             f"\n<b>{_tg(show['name'])}</b>{badges}\n"
+            f"{venue}"
             f"🎟️ {slots}\n"
             f"{_tg_link(get_chatgpt_link(show), 'Ask AI')} · {_tg_link(get_hide_link(show['name'], hide_id), 'Hide')}"
         )
@@ -1405,6 +1420,68 @@ def parse_houseseats_shows(page_html: str) -> list:
     return shows
 
 
+def parse_venue(page_html: str) -> str | None:
+    """The first line of the "Location" box on a show's page: the venue name
+    (or the street address for the odd listing that has no name)."""
+    soup = BeautifulSoup(page_html, "html.parser")
+    for heading in soup.find_all("div", class_="panel-heading"):
+        if heading.get_text(strip=True).lower() != "location":
+            continue
+        panel = heading.find_parent("div", class_="panel")
+        body = panel.find("div", class_="panel-body") if panel else None
+        first = next(body.stripped_strings, None) if body else None
+        if first:
+            return " ".join(first.split())[:120]
+    return None
+
+
+def load_venues() -> dict:
+    """{show id: {"venue": ..., "checked": "YYYY-MM-DD"}}. Only a cache, so an
+    unreadable file just means looking the venues up again."""
+    try:
+        data = json.loads(VENUES_FILE.read_text())["venues"]
+        return {k: v for k, v in data.items() if isinstance(v, dict)}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return {}
+
+
+def add_venues(session: requests.Session, shows: list) -> None:
+    """Set show["venue"], reading the show's page only when the venue is not
+    cached. The venue is a nice-to-have: nothing here may fail the scrape."""
+    venues = load_venues()
+    now = get_pacific_time()
+    today = now.strftime("%Y-%m-%d")
+    refresh_before = (now - timedelta(days=VENUE_MAX_AGE_DAYS)).strftime("%Y-%m-%d")
+    lookups = failures = 0
+    for show in shows:
+        match = _SHOWID_RE.search(show.get("link", ""))
+        if not match:
+            continue
+        cached = venues.get(match.group(1)) or {}
+        if cached.get("checked", "") < refresh_before and lookups < VENUE_LOOKUPS_PER_RUN and failures < 3:
+            lookups += 1
+            try:
+                response = session.get(show["link"])
+                response.raise_for_status()
+                venue = parse_venue(response.text)
+            except Exception as e:  # noqa: BLE001
+                log_message(f"[HouseSeats] Venue lookup failed: {type(e).__name__}")
+                venue = None
+            if venue:
+                cached = venues[match.group(1)] = {"venue": venue, "checked": today}
+            else:
+                failures += 1  # stop asking after a few; retried next run
+        if cached.get("venue"):
+            show["venue"] = cached["venue"]
+
+    if lookups:
+        log_message(f"[HouseSeats] Looked up {lookups} venue(s), {failures} without a result")
+    if lookups > failures and not args.dry_run:
+        cutoff = (now - timedelta(days=400)).strftime("%Y-%m-%d")
+        kept = {k: v for k, v in sorted(venues.items()) if v.get("checked", "") >= cutoff}
+        write_json_atomic(VENUES_FILE, {"venues": kept})
+
+
 def fetch_houseseats_shows(session: requests.Session) -> list | None:
     """Fetch available shows from the HouseSeats AJAX endpoint.
 
@@ -1435,6 +1512,10 @@ def fetch_houseseats_shows(session: requests.Session) -> list | None:
 
     timed = sum(1 for show in shows if show.get("time"))
     log_message(f"[HouseSeats] Found {len(shows)} shows ({timed} with a start time)")
+    try:
+        add_venues(session, shows)
+    except Exception as e:  # noqa: BLE001 - never lose a good scrape over venues
+        log_message(f"[HouseSeats] Could not add venues: {type(e).__name__}")
     return shows
 
 
