@@ -94,7 +94,7 @@ class DateResolutionTests(unittest.TestCase):
         self.assertEqual(hc.format_show_date({"date": "November 16th", "date_iso": "2026-11-16"}), "Mon, Nov 16")
         self.assertEqual(
             hc.format_show_date({"date": "Fri, 13 Feb '26 10:30 PM", "date_iso": "2026-02-13"}),
-            "Fri, Feb 13 10:30 PM",
+            "Fri, Feb 13, 10:30 PM",
         )
         self.assertEqual(hc.format_show_date({"date": "TBD"}), "TBD")
 
@@ -170,6 +170,54 @@ class ParsingTests(unittest.TestCase):
         self.assertTrue(hc.matches_any("Cirque du Soleil: O", {"cirque"}))
         self.assertFalse(hc.matches_any("ROUGE", {"cirque"}))
         self.assertFalse(hc.matches_any("ROUGE", set()))
+
+
+def list_row(showid, day, date, time):
+    """A row of the list view, which repeats each show with its start time."""
+    month, dom = date.split()
+    return f"""
+<div class="row show-row"><div class="col"><a href="./tickets/view/?showid={showid}">Details</a></div>
+<div class="col"><div class="panel panel-default"><div class="panel-heading"> Next Show: </div>
+<div class="panel-body"><p>{day}</p><h4>{month}<br/>{dom}</h4></div>
+<div class="panel-footer"> {time} </div></div></div></div>"""
+
+
+class ShowTimeTests(unittest.TestCase):
+    def test_times_are_matched_by_show_id_not_position(self):
+        rows = list_row(2, "Tuesday", "November 17th", "8:30PM") + list_row(1, "Monday", "November 16th", "6:00PM")
+        a, b = hc.parse_houseseats_shows(page(SHOW_A, SHOW_B) + f"<div>{rows}</div>")
+        self.assertEqual((a["time"], a["time_24"]), ("6:00 PM", "18:00"))
+        self.assertEqual((b["time"], b["time_24"]), ("8:30 PM", "20:30"))
+        self.assertEqual(a["date"], "November 16th")  # keys depend on this text
+
+    def test_time_does_not_change_the_notification_key(self):
+        with mock.patch.object(hc, "get_pacific_time", return_value=NOW):
+            self.assertEqual(hc.get_show_key(show()), hc.get_show_key(show(time="6:00 PM", time_24="18:00")))
+
+    def test_no_time_rather_than_a_wrong_one(self):
+        other_day = list_row(1, "Friday", "November 20th", "6:00PM")
+        self.assertNotIn("time", hc.parse_houseseats_shows(page(SHOW_A) + other_day)[0])
+        # a box whose nearest linked ancestor covers two shows is ambiguous
+        box = list_row(1, "Monday", "November 16th", "6:00PM").replace(
+            "Details</a>", 'Details</a><a href="./tickets/view/?showid=2">Other</a>')
+        self.assertNotIn("time", hc.parse_houseseats_shows(page(SHOW_A) + box)[0])
+
+    def test_parse_clock(self):
+        for text, want in [("6:00PM", ("6:00 PM", "18:00")), ("12:00PM", ("12:00 PM", "12:00")),
+                           ("12:15am", ("12:15 AM", "00:15")), ("7pm PST", ("7:00 PM", "19:00")),
+                           ("", None), ("Sold out", None)]:
+            self.assertEqual(hc.parse_clock(text), want, text)
+
+    def test_time_reaches_label_telegram_and_email_in_order(self):
+        shows = [show(time="8:30 PM", time_24="20:30", link="https://x/2"),
+                 show(time="11:00 AM", time_24="11:00", link="https://x/1")]
+        with mock.patch.object(hc, "get_pacific_time", return_value=NOW):
+            groups = hc.group_shows_by_name(hc.enrich_shows(shows, [], set(), NOW))
+        self.assertEqual([s["label"] for s in groups[0]["time_slots"]],
+                         ["Mon, Nov 16, 11:00 AM", "Mon, Nov 16, 8:30 PM"])
+        self.assertIn("Mon, Nov 16, 8:30 PM", hc.build_telegram_message(groups)[0])
+        self.assertIn("Mon, Nov 16, 8:30 PM", hc.build_email_bodies(groups, 2)[1])
+        self.assertIn("(Mon, Nov 16, 11:00 AM)", hc.build_email_subject(groups))
 
 
 class ScrapeRetryTests(unittest.TestCase):

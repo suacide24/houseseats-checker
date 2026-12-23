@@ -117,7 +117,7 @@ check only calls the checker stale after 24 hours.
   "email_enabled": true,
   "count": 5,
   "shows": [{"name": "...", "date": "November 20th", "date_iso": "2026-11-20",
-             "weekday": "Fri", "link": "...", "image": "...", "rare": false,
+             "weekday": "Fri", "time": "7:30 PM", "time_24": "19:30", "link": "...", "image": "...", "rare": false,
              "watchlist": false, "first_seen": "2026-11-13T08:58:01 PT"}]
 }
 ```
@@ -212,6 +212,11 @@ In Actions, "Run workflow" on Check Shows has a **dry run** checkbox.
 - Shows: `https://lv.houseseats.com/member/ajax/upcoming-shows.bv` returns HTML;
   each show is a `.panel-default` with name in `.panel-heading a`, date in
   `.grid-cal-date`, image in `.img-responsive`
+- The same response repeats every listing in a list view, whose "Next Show"
+  boxes hold the start time (`.panel-footer`, e.g. `6:00PM`). Times are matched
+  to shows by show id + date and published as `time` / `time_24`; a listing
+  without a match simply has no time. Never fold the time into `date`: the
+  notification keys are built from it.
 
 ---
 

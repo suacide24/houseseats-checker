@@ -393,10 +393,10 @@
         }
 
         function slotLabel(show, iso) {
-            if (!iso) return show.date || 'Date TBD';
+            if (!iso) return (show.date || 'Date TBD') + (show.time ? `, ${show.time}` : '');
             const d = new Date(iso + 'T00:00:00Z');
-            const time = /\d{1,2}:\d{2}\s*[AP]M/i.exec(show.date || '');
-            return `${WEEKDAYS[d.getUTCDay()]}, ${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}${time ? ' @ ' + time[0] : ''}`;
+            const time = show.time || (/\d{1,2}:\d{2}\s*[AP]M/i.exec(show.date || '') || [])[0];
+            return `${WEEKDAYS[d.getUTCDay()]}, ${MONTHS[d.getUTCMonth()]} ${d.getUTCDate()}${time ? ', ' + time : ''}`;
         }
 
         function getChatGPTLink(showName) {
@@ -496,7 +496,7 @@
                 const group = grouped[key];
                 const age = hoursSince(show.first_seen);
                 const isNew = age !== null && age < NEW_HOURS;
-                group.timeSlots.push({label: slotLabel(show, iso), iso: iso || '9999-12-31', link: show.link, isNew});
+                group.timeSlots.push({label: slotLabel(show, iso), iso: iso || '9999-12-31', time24: show.time_24 || '', link: show.link, isNew});
                 if (!group.image && show.image) group.image = show.image;
                 if (show.rare) group.rare = true;
                 if (show.watchlist) group.watchlist = true;
@@ -505,7 +505,7 @@
                 group.newest = Math.max(group.newest, parsePT(show.first_seen) || 0);
             });
 
-            Object.values(grouped).forEach(g => g.timeSlots.sort((a, b) => a.iso.localeCompare(b.iso)));
+            Object.values(grouped).forEach(g => g.timeSlots.sort((a, b) => (a.iso + a.time24).localeCompare(b.iso + b.time24)));
             return Object.values(grouped);
         }
 

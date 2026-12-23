@@ -616,19 +616,35 @@ def cleanup_old_notified(
     return kept, changed
 
 
+_CLOCK_RE = re.compile(r"\b(1[0-2]|0?[1-9])(?::([0-5]\d))?\s*([ap])\.?m\b", re.I)
+
+
+def parse_clock(text: str) -> tuple[str, str] | None:
+    """Find a clock time in text: '6:00PM' -> ('6:00 PM', '18:00'), the label
+    people read and a 24-hour form that sorts correctly. None if there is none."""
+    match = _CLOCK_RE.search(text or "")
+    if not match:
+        return None
+    hour, minute, half = int(match.group(1)), match.group(2) or "00", match.group(3).upper()
+    hour_24 = hour % 12 + (12 if half == "P" else 0)
+    return f"{hour}:{minute} {half}M", f"{hour_24:02d}:{minute}"
+
+
 def format_show_date(show: dict) -> str:
-    """Human-friendly date with the weekday, e.g. 'Sat, Nov 14'. Falls back
-    to the scraped text when the date could not be normalized."""
+    """Human-friendly date with weekday and, when known, start time, e.g.
+    'Sat, Nov 14, 7:30 PM'. Falls back to the scraped text when the date could
+    not be normalized."""
+    clock = show.get("time") or (parse_clock(show.get("date", "")) or ("",))[0]
     iso = show.get("date_iso")
     if iso:
         try:
             d = datetime.strptime(iso, "%Y-%m-%d")
             label = f"{d.strftime('%a')}, {d.strftime('%b')} {d.day}"
-            time_match = re.search(r"\d{1,2}:\d{2}\s*[AP]M", show.get("date", ""), re.I)
-            return f"{label} {time_match.group(0)}" if time_match else label
+            return f"{label}, {clock}" if clock else label
         except ValueError:
             pass
-    return show.get("date") or "Date TBD"
+    label = show.get("date") or "Date TBD"
+    return f"{label}, {show['time']}" if show.get("time") else label
 
 
 def enrich_shows(shows: list, previous_shows: list, watchlist: set, now: datetime,
@@ -748,6 +764,7 @@ def group_shows_by_name(shows: list) -> list:
                 "date": show.get("date", "N/A"),
                 "label": format_show_date(show),
                 "date_iso": show.get("date_iso") or "9999-12-31",
+                "time_24": show.get("time_24") or "",
                 "link": show.get("link", ""),
             }
         )
@@ -761,7 +778,7 @@ def group_shows_by_name(shows: list) -> list:
             grouped[key]["image"] = show["image"]
 
     for group in grouped.values():
-        group["time_slots"].sort(key=lambda slot: slot["date_iso"])
+        group["time_slots"].sort(key=lambda slot: (slot["date_iso"], slot["time_24"]))
 
     return sorted(
         grouped.values(),
@@ -1295,10 +1312,45 @@ def login_firsttix(session: requests.Session) -> bool:
         return False
 
 
+_SHOWID_RE = re.compile(r"[?&]showid=(\d+)")
+
+
+def _showids(node) -> set:
+    """The distinct show ids linked from inside an element."""
+    found = (_SHOWID_RE.search(a["href"]) for a in node.find_all("a", href=True))
+    return {match.group(1) for match in found if match}
+
+
+def parse_houseseats_times(soup) -> dict:
+    """{(show id, 'december 23rd'): (label, 24h)} from the page's list view.
+
+    The response holds every listing twice: a grid (what we read names, dates
+    and images from) and a list whose "Next Show" boxes also carry the start
+    time. A box has no link of its own, so walk up to the row around it - the
+    first ancestor linking to a show. If that ancestor links to several shows
+    the box can't be attributed, and no time is better than a wrong one."""
+    times = {}
+    for footer in soup.find_all("div", class_="panel-footer"):
+        clock = parse_clock(footer.get_text(" ", strip=True))
+        box = footer.find_parent("div", class_="panel-default")
+        day = box.find("h4") if box else None
+        if not (clock and day):
+            continue
+        for ancestor in box.parents:
+            ids = _showids(ancestor)
+            if ids:
+                if len(ids) == 1:
+                    date = " ".join(day.get_text(" ", strip=True).lower().split())
+                    times.setdefault((ids.pop(), date), clock)
+                break
+    return times
+
+
 def parse_houseseats_shows(page_html: str) -> list:
     """Parse the upcoming-shows AJAX response into show dicts."""
     soup = BeautifulSoup(page_html, "html.parser")
     shows = []
+    times = parse_houseseats_times(soup)
 
     # Find all show panels (each panel is a show)
     for panel in soup.find_all("div", class_="panel-default"):
@@ -1326,6 +1378,14 @@ def parse_houseseats_shows(page_html: str) -> list:
         date_elem = panel.find("div", class_="grid-cal-date")
         if date_elem:
             show_info["date"] = date_elem.get_text(strip=True)
+
+        # Start time, kept apart from "date": notification keys are built from
+        # the date text, so it must not change.
+        show_id = _SHOWID_RE.search(show_info.get("link", ""))
+        date_key = " ".join(show_info.get("date", "").lower().split())
+        clock = times.get((show_id.group(1), date_key)) if show_id else None
+        if clock:
+            show_info["time"], show_info["time_24"] = clock
 
         # Get image URL
         img = panel.find("img", class_="img-responsive")
@@ -1373,7 +1433,8 @@ def fetch_houseseats_shows(session: requests.Session) -> list | None:
         )
         return None
 
-    log_message(f"[HouseSeats] Found {len(shows)} shows")
+    timed = sum(1 for show in shows if show.get("time"))
+    log_message(f"[HouseSeats] Found {len(shows)} shows ({timed} with a start time)")
     return shows
 
 
