@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-23T15:05:48 PT",
-  "last_successful_run": "2026-12-23T15:05:48 PT",
+  "last_updated": "2026-12-23T15:35:36 PT",
+  "last_successful_run": "2026-12-23T15:35:36 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 10,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -168,6 +168,22 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-23T11:05:27 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Chippendales at Planet Hollywood",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=8958",
+      "date": "Dec 26th",
+      "time": "8:00 PM",
+      "time_24": "20:00",
+      "image": "https://lv.houseseats.com/resources/media/8958.jpg",
+      "venue": "Chippendales Theater at Planet Hollywood",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2026-12-26",
+      "weekday": "Sat",
+      "first_seen": "2026-12-23T15:35:33 PT",
       "watchlist": false
     }
   ]
