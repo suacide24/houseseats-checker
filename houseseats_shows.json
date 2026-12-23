@@ -1,26 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-23T12:05:31 PT",
-  "last_successful_run": "2026-12-23T12:05:31 PT",
+  "last_updated": "2026-12-23T12:35:34 PT",
+  "last_successful_run": "2026-12-23T12:35:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 5,
+  "count": 4,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Feeling Good Vegas: Holiday Classics",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9602",
-      "date": "December 24th",
-      "image": "https://lv.houseseats.com/resources/media/9602.jpg",
-      "rare": false,
-      "date_iso": "2026-12-24",
-      "weekday": "Thu",
-      "first_seen": "2026-12-23T10:35:25 PT",
-      "watchlist": false
-    },
     {
       "source": "HouseSeats",
       "name": "Rock With You - An Interactive Nightlife Experience",
