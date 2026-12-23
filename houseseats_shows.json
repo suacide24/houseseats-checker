@@ -1,13 +1,13 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-22T19:35:48 PT",
-  "last_successful_run": "2026-12-22T19:35:48 PT",
+  "last_updated": "2026-12-22T20:05:27 PT",
+  "last_successful_run": "2026-12-22T20:05:27 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
-  "count": 5,
+  "count": 4,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,18 +43,6 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-22T13:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Dwayne Anderson's Grand Showcase - Christmas Edition",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9595",
-      "date": "December 26th",
-      "image": "https://lv.houseseats.com/resources/media/9595.jpg",
-      "rare": false,
-      "date_iso": "2026-12-26",
-      "weekday": "Sat",
-      "first_seen": "2026-12-21T13:05:29 PT",
       "watchlist": false
     },
     {
