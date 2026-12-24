@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-24T12:35:31 PT",
-  "last_successful_run": "2026-12-24T12:35:31 PT",
+  "last_updated": "2026-12-24T13:05:42 PT",
+  "last_successful_run": "2026-12-24T13:05:42 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 7,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -60,6 +60,23 @@
       "first_seen": "2026-12-22T13:05:26 PT",
       "watchlist": false,
       "hide_id": "dbd94b3d77ea"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Feeling Good Vegas: Holiday Classics",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9602",
+      "date": "Dec 26th",
+      "time": "5:30 PM",
+      "time_24": "17:30",
+      "image": "https://lv.houseseats.com/resources/media/9602.jpg",
+      "venue": "Pegasus Showroom at Alexis Park All Suite Resort",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2026-12-26",
+      "weekday": "Sat",
+      "first_seen": "2026-12-24T13:05:39 PT",
+      "watchlist": false,
+      "hide_id": "809a4ea7f765"
     },
     {
       "source": "HouseSeats",
@@ -128,6 +145,22 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "ae1359608494"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Teller & Friends",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9600",
+      "date": "December 27th",
+      "time": "8:00 PM",
+      "time_24": "20:00",
+      "image": "https://lv.houseseats.com/resources/media/9600.jpg",
+      "venue": "Penn & Teller Theater at The Rio Hotel & Casino",
+      "rare": false,
+      "date_iso": "2026-12-27",
+      "weekday": "Sun",
+      "first_seen": "2026-12-24T13:05:39 PT",
+      "watchlist": false,
+      "hide_id": "0f9b493fb7f6"
     }
   ]
 }
