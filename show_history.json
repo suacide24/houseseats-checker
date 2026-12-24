@@ -14,7 +14,6 @@
       "name": "X Country",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-10-09",
         "2026-10-14",
         "2026-10-15",
@@ -62,7 +61,8 @@
         "2026-12-11",
         "2026-12-12",
         "2026-12-18",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|the rant!": {
@@ -163,7 +163,6 @@
       "name": "X ROCKS",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-28",
         "2026-09-29",
         "2026-10-01",
@@ -197,7 +196,6 @@
       "name": "Paranormal - The Show Starring Mentalist Frederic Da Silva",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-10-09",
         "2026-10-17",
         "2026-10-18",
@@ -309,7 +307,6 @@
       "name": "Mike Hammer Comedy Magic Show",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-28",
@@ -374,7 +371,6 @@
       "name": "The Spanish Magician - Enrique De Leon",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-27",
@@ -444,14 +440,14 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|lewis belt at wiseguys las vegas (town square)": {
       "name": "Lewis Belt at Wiseguys Las Vegas (Town Square)",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-10-29",
         "2026-11-25",
         "2026-12-17"
@@ -461,7 +457,6 @@
       "name": "Steve Falcon's Comedy Hypnosis Hour",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-27",
@@ -541,7 +536,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|clues & cocktails - a live murder mystery night": {
@@ -559,7 +555,6 @@
       "name": "Tony n\u2019 Tina\u2019s Wedding",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-10-01",
         "2026-10-02",
         "2026-10-03",
@@ -617,7 +612,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|murder at boca park - a scandal in high society": {
@@ -636,7 +632,6 @@
       "name": "Ikons of Rock",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-27",
@@ -715,7 +710,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|mj the evolution": {
@@ -762,7 +758,6 @@
       "name": "Punk Rock Brunch",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-27",
@@ -816,14 +811,14 @@
         "2026-12-17",
         "2026-12-18",
         "2026-12-19",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|notoriety comedy club": {
       "name": "Notoriety Comedy Club",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26",
         "2026-09-27",
@@ -916,7 +911,6 @@
       "name": "The World Series of Comedy Main Event",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26"
       ]
@@ -932,7 +926,6 @@
       "name": "When September Ends Emo Prom",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25"
       ]
     },
@@ -940,7 +933,6 @@
       "name": "Vegas' Dumbest Show Presents: Dumbest Dungeons and Dragons",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26"
       ]
@@ -949,7 +941,6 @@
       "name": "Vegas' Rising Music Icon",
       "source": "HouseSeats",
       "appearances": [
-        "2026-09-24",
         "2026-09-25",
         "2026-09-26"
       ]
@@ -1642,7 +1633,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|murder mystery speakeasy": {
@@ -1755,7 +1747,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|comedy in the wild - featuring timm michaels": {
@@ -1831,7 +1824,8 @@
         "2026-12-18",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|the australian bee gees show": {
@@ -1870,7 +1864,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|all shook up": {
@@ -1904,7 +1899,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|happy hour comedy variety show with julio gonzalez": {
@@ -1948,7 +1944,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|motown extreme": {
@@ -1992,7 +1989,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|sinatra live!": {
@@ -2031,7 +2029,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|l.a. comedy club": {
@@ -2075,7 +2074,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|late night magic at the magicians room": {
@@ -2113,7 +2113,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|merle norman cosmetic studio - makeup service (henderson)": {
@@ -2188,7 +2189,8 @@
         "2026-12-12",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|flyover las vegas": {
@@ -2324,7 +2326,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|twist & shout: the beatles tribute show": {
@@ -2368,7 +2371,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|improv ol\u00e9": {
@@ -2591,7 +2595,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|black girl magic & burlesque": {
@@ -2668,7 +2673,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|players era 8 men's tournament": {
@@ -2782,7 +2788,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-20",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|comedysportz las vegas": {
@@ -2887,7 +2894,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|frank laspina presents: whitney houston - the stage biography": {
@@ -2944,7 +2952,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|carrot top": {
@@ -3019,7 +3028,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|faith & freedom: the ultimate george michael tribute": {
@@ -3099,7 +3109,8 @@
         "2026-12-19",
         "2026-12-20",
         "2026-12-21",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: john caparulo": {
@@ -3130,7 +3141,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|rich little at laugh factory las vegas": {
@@ -3195,7 +3207,8 @@
         "2026-12-20",
         "2026-12-21",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|willie barcena at laugh factory las vegas": {
@@ -3334,7 +3347,8 @@
         "2026-12-18",
         "2026-12-19",
         "2026-12-22",
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|scene stealers": {
@@ -3908,21 +3922,24 @@
       "name": "Italian American Comedy Show",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|ohh me so hungry! an interactive variety show": {
       "name": "Ohh Me So Hungry! An Interactive Variety Show",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     },
     "HouseSeats|meatball mafia comedy show - we put the carbs in carbonara": {
       "name": "Meatball Mafia Comedy Show - We Put the Carbs in Carbonara",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-23"
+        "2026-12-23",
+        "2026-12-24"
       ]
     }
   }
