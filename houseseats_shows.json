@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-23T22:35:30 PT",
-  "last_successful_run": "2026-12-23T22:35:30 PT",
+  "last_updated": "2026-12-23T22:51:07 PT",
+  "last_successful_run": "2026-12-23T22:51:07 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -24,7 +24,8 @@
       "date_iso": "2026-12-25",
       "weekday": "Fri",
       "first_seen": "2026-12-23T13:05:29 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "ae1359608494"
     },
     {
       "source": "HouseSeats",
@@ -40,7 +41,8 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": null,
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "ae1359608494"
     },
     {
       "source": "HouseSeats",
@@ -56,7 +58,8 @@
       "date_iso": "2026-12-27",
       "weekday": "Sun",
       "first_seen": null,
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "ae1359608494"
     },
     {
       "source": "HouseSeats",
@@ -72,7 +75,8 @@
       "date_iso": "2026-12-25",
       "weekday": "Fri",
       "first_seen": "2026-12-22T12:05:28 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "fcce4a173250"
     },
     {
       "source": "HouseSeats",
@@ -88,7 +92,8 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-23T13:05:29 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "e196ce675e0d"
     },
     {
       "source": "HouseSeats",
@@ -104,7 +109,8 @@
       "date_iso": "2026-12-27",
       "weekday": "Sun",
       "first_seen": null,
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "e196ce675e0d"
     },
     {
       "source": "HouseSeats",
@@ -120,7 +126,8 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-22T13:05:26 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "dbd94b3d77ea"
     },
     {
       "source": "HouseSeats",
@@ -136,7 +143,8 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-23T11:05:27 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "d354b9fa1063"
     },
     {
       "source": "HouseSeats",
@@ -152,7 +160,8 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-23T15:35:33 PT",
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "431672b175fc"
     },
     {
       "source": "HouseSeats",
@@ -168,7 +177,8 @@
       "date_iso": "2026-12-27",
       "weekday": "Sun",
       "first_seen": null,
-      "watchlist": false
+      "watchlist": false,
+      "hide_id": "f3a0ada546b2"
     }
   ]
 }
