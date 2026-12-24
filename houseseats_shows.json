@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-23T20:35:30 PT",
-  "last_successful_run": "2026-12-23T20:35:30 PT",
+  "last_updated": "2026-12-23T21:05:30 PT",
+  "last_successful_run": "2026-12-23T21:05:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 11,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -124,38 +124,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Fernando Velasco",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
-      "date": "Dec 26th",
-      "time": "6:30 PM",
-      "time_24": "18:30",
-      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-26",
-      "weekday": "Sat",
-      "first_seen": "2026-12-22T13:05:26 PT",
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Fernando Velasco",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
-      "date": "Dec 27th",
-      "time": "6:30 PM",
-      "time_24": "18:30",
-      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-27",
-      "weekday": "Sun",
-      "first_seen": null,
-      "watchlist": false
-    },
-    {
-      "source": "HouseSeats",
       "name": "Ohh Me So Hungry! An Interactive Variety Show",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9606",
       "date": "Dec 26th",
@@ -184,6 +152,22 @@
       "date_iso": "2026-12-26",
       "weekday": "Sat",
       "first_seen": "2026-12-23T15:35:33 PT",
+      "watchlist": false
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Fernando Velasco",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
+      "date": "Dec 27th",
+      "time": "6:30 PM",
+      "time_24": "18:30",
+      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
+      "venue": "The Magicians Room - Linq Promenade",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2026-12-27",
+      "weekday": "Sun",
+      "first_seen": null,
       "watchlist": false
     }
   ]
