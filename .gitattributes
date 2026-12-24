@@ -1,0 +1,2 @@
+# Two hides at once both append a line: keep both instead of conflicting.
+denylists/*.txt merge=union

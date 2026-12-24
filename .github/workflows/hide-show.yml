@@ -6,10 +6,10 @@ on:
   issues:
     types: [opened]
 
-# Same group as the checker so pushes never race.
-concurrency:
-  group: houseseats-git
-  cancel-in-progress: false
+# Deliberately no concurrency group: GitHub keeps only one waiting run per
+# group and cancels the others, which would drop a hide when several are
+# submitted together. Simultaneous pushes are safe instead: the push below
+# retries, and .gitattributes merges denylists line by line.
 
 jobs:
   hide:
@@ -21,6 +21,9 @@ jobs:
       issues: write
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The latest list, not the one from when the issue was opened.
+          ref: ${{ github.event.repository.default_branch }}
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -50,7 +53,7 @@ jobs:
             fi
             echo "Push failed (attempt $attempt of 5) - syncing and retrying"
             sleep $((attempt * 5))
-            git pull --rebase origin "$GITHUB_REF_NAME" || git rebase --abort || true
+            git pull --rebase origin "$(git branch --show-current)" || git rebase --abort || true
           done
           echo "::error::Could not push the hidden list after 5 attempts"
           exit 1
