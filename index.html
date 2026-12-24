@@ -295,7 +295,7 @@
         </div>
         <div class="footer-links" id="ownerLinks">
             <a href="https://github.com/suacide24/houseseats-checker/actions/workflows/check-shows.yml" target="_blank" rel="noopener">▶️ Run a check now</a>
-            <a href="https://gist.github.com/suacide24/f1bf569e229cf1319137a4230d7db1b6/edit" target="_blank" rel="noopener">✏️ Edit denylist</a>
+            <a href="https://github.com/suacide24/houseseats-checker/blob/main/denylist.txt" target="_blank" rel="noopener">🙈 Hidden shows</a>
             <a href="https://github.com/suacide24/houseseats-checker/edit/main/watchlist.txt" target="_blank" rel="noopener">⭐ Edit watchlist</a>
             <a href="https://github.com/suacide24/houseseats-checker/settings/variables/actions" target="_blank" rel="noopener">⚙️ Settings</a>
         </div>
@@ -422,16 +422,6 @@
             return /^[a-z0-9][a-z0-9-]{0,30}$/.test(u) ? u : null;
         })();
 
-        // Opens a pre-filled GitHub issue; submitting it hides the show for
-        // whoever's list is on screen (see the Hide show workflow).
-        function getHideLink(showName) {
-            const who = (currentData && currentData.viewer && currentData.viewer.found) ? currentData.viewer.id : 'owner';
-            const title = `Hide for ${who}: ${String(showName || '').replace(/\s+/g, ' ').trim()}`;
-            const body = 'Press the green "Create" button below to hide this show. It disappears from your alerts and page at the next check.';
-            return 'https://github.com/suacide24/houseseats-checker/issues/new?title=' +
-                encodeURIComponent(title) + '&body=' + encodeURIComponent(body);
-        }
-
         async function loadShows() {
             const [hsRaw, ftData, subData] = await Promise.all([
                 fetchJson('houseseats_shows.json'),
@@ -491,7 +481,7 @@
                     grouped[key] = {
                         name: show.name || 'Unknown', source: show.source || '',
                         image: show.image, rare: false, watchlist: false, isNew: false,
-                        soonest: '9999-12-31', newest: 0, venues: [], timeSlots: [],
+                        soonest: '9999-12-31', newest: 0, venues: [], hideId: null, timeSlots: [],
                     };
                 }
                 const group = grouped[key];
@@ -499,6 +489,7 @@
                 const isNew = age !== null && age < NEW_HOURS;
                 group.timeSlots.push({label: slotLabel(show, iso), iso: iso || '9999-12-31', time24: show.time_24 || '', link: show.link, isNew});
                 if (!group.image && show.image) group.image = show.image;
+                if (/^[0-9a-f]{12}$/.test(show.hide_id || '')) group.hideId = show.hide_id;
                 if (show.venue && !group.venues.includes(show.venue)) group.venues.push(show.venue);
                 if (show.rare) group.rare = true;
                 if (show.watchlist) group.watchlist = true;
@@ -628,7 +619,7 @@
                             </div>
                             <div class="show-actions">
                                 <a href="${esc(getChatGPTLink(show.name))}" target="_blank" rel="noopener" class="btn btn-secondary">🤖 Ask AI about this show</a>
-                                <a href="${esc(getHideLink(show.name))}" target="_blank" rel="noopener" class="btn btn-secondary" title="Stop showing and alerting this show">🙈 Hide</a>
+                                ${show.hideId && !(currentData.viewer && currentData.viewer.found) ? `<a href="https://t.me/UltimateVibesBot?start=hs-h-${show.hideId}" target="_blank" rel="noopener" class="btn btn-secondary" title="Opens Telegram: press Start to stop showing and alerting this show">🙈 Hide</a>` : ''}
                             </div>
                         </div>
                     </div>`;

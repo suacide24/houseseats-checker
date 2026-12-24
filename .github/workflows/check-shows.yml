@@ -31,7 +31,7 @@ concurrency:
 jobs:
   check-shows:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 20
     permissions:
       contents: write
 
@@ -48,7 +48,15 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
+      - name: Apply Hide taps from Telegram
+        if: ${{ !inputs.dry_run && !inputs.telegram_test }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
+        run: python telegram_hides.py || echo "::warning::Could not apply Hide taps"
+
       - name: Run show checker
+        id: check
         env:
           HOUSESEATS_EMAIL: ${{ secrets.HOUSESEATS_EMAIL }}
           HOUSESEATS_PASSWORD: ${{ secrets.HOUSESEATS_PASSWORD }}
@@ -85,28 +93,20 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then flags="$flags --dry-run"; fi
           python houseseats_checker.py $flags
 
+      # Runs even if the check failed: hides are already applied at this point.
       - name: Commit and push if changed
-        if: ${{ !inputs.dry_run && !inputs.telegram_test }}
+        if: ${{ !cancelled() && !inputs.dry_run && !inputs.telegram_test }}
+        run: >
+          tools/commit_push.sh "Update shows" houseseats_shows.json firsttix_shows.json
+          notified_shows.json show_history.json subscribers.json denylist.txt
+
+      # You are most likely to tap Hide right after an alert, so answer taps
+      # live for 10 minutes. Later taps wait for the next check.
+      - name: Answer Hide taps after an alert
+        if: ${{ steps.check.outputs.telegram_alert == 'true' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ vars.TELEGRAM_CHAT_ID }}
         run: |
-          git config --local user.email "github-actions[bot]@users.noreply.github.com"
-          git config --local user.name "github-actions[bot]"
-          git add houseseats_shows.json firsttix_shows.json notified_shows.json show_history.json
-          if [ -f subscribers.json ]; then git add subscribers.json; fi
-          if git diff --staged --quiet; then
-            echo "No data changes to commit"
-            exit 0
-          fi
-          git commit -q -m "Update shows - $(date -u +'%Y-%m-%d %H:%M UTC')"
-          # The notified list is committed here, after the email went out. If
-          # this push is lost the next run emails the same shows again, so
-          # retry through transient GitHub errors and concurrent pushes.
-          for attempt in 1 2 3 4 5; do
-            if git push; then
-              exit 0
-            fi
-            echo "Push failed (attempt $attempt of 5) - syncing and retrying"
-            sleep $((attempt * 5))
-            git pull --rebase -X theirs origin "$GITHUB_REF_NAME" || git rebase --abort || true
-          done
-          echo "::error::Could not push updated show data after 5 attempts"
-          exit 1
+          python telegram_hides.py --listen 600
+          tools/commit_push.sh "Update hidden shows" denylist.txt houseseats_shows.json

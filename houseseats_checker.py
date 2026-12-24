@@ -9,6 +9,7 @@ Sends email notifications for new shows (only once per show+date).
 from __future__ import annotations
 
 import argparse
+import hashlib
 import html
 import json
 import os
@@ -25,7 +26,7 @@ from datetime import datetime, timedelta, timezone
 from email.mime.multipart import MIMEMultipart
 from email.mime.text import MIMEText
 from pathlib import Path
-from urllib.parse import quote, urlencode
+from urllib.parse import quote
 
 
 # Pacific Time offset (UTC-8 for PST, UTC-7 for PDT)
@@ -167,11 +168,6 @@ NOTIFIED_FILE = SCRIPT_DIR / "notified_shows.json"
 HISTORY_FILE = SCRIPT_DIR / "show_history.json"
 WATCHLIST_FILE = SCRIPT_DIR / "watchlist.txt"
 SUBSCRIBERS_FILE = SCRIPT_DIR / "subscribers.json"
-# Shows hidden with the one-click "Hide this show" link: one file per person
-# (owner.txt, <subscriber id>.txt), written by the hide-show workflow and
-# combined with that person's own denylist.
-HIDDEN_DIR = SCRIPT_DIR / "denylists"
-OWNER_ID = "owner"
 
 # Network behaviour. Every request gets a timeout so a stalled connection can
 # never hang the run; transient failures are retried.
@@ -193,19 +189,14 @@ class StateError(Exception):
 RARE_THRESHOLD_DAYS = 30  # Look back this many days
 RARE_THRESHOLD_COUNT = 3  # Show is "rare" if seen fewer than this many times
 
-# Denylist Gist configuration
-DENYLIST_GIST_RAW_URL = "https://gist.githubusercontent.com/suacide24/f1bf569e229cf1319137a4230d7db1b6/raw/denylist.txt"
-DENYLIST_GIST_EDIT_URL = (
-    "https://gist.github.com/suacide24/f1bf569e229cf1319137a4230d7db1b6/edit"
-)
+DENYLIST_EDIT_URL = "https://github.com/suacide24/houseseats-checker/edit/main/denylist.txt"
 WATCHLIST_EDIT_URL = (
     "https://github.com/suacide24/houseseats-checker/edit/main/watchlist.txt"
 )
 
 # Available shows GitHub Pages URL (update this after setting up GitHub Pages)
 AVAILABLE_SHOWS_URL = "https://suacide24.github.io/houseseats-checker/"
-HIDE_ISSUE_URL = "https://github.com/suacide24/houseseats-checker/issues/new"
-HIDE_TITLE_PREFIX = "Hide for"
+TELEGRAM_BOT_NAME = "UltimateVibesBot"
 # Every email this project sends starts with this, so one mail filter
 # ("subject:[HouseSeats]") catches them all. check_health.py uses the same.
 SUBJECT_PREFIX = "[HouseSeats]"
@@ -221,6 +212,13 @@ def log_message(message: str):
             f.write(log_entry + "\n")
     except OSError:
         pass  # logging must never break a run
+
+
+def write_text_atomic(path: Path, text: str) -> None:
+    """Replace a text file in one step, so a crash can't leave half of it."""
+    temp = path.with_name(path.name + ".tmp")
+    temp.write_text(text)
+    os.replace(temp, path)
 
 
 def write_json_atomic(path: Path, data) -> None:
@@ -318,30 +316,19 @@ def create_session_with_random_ua() -> requests.Session:
     return session
 
 
-def load_denylist() -> set:
-    """Load the denylist from GitHub Gist, falling back to local file."""
-    # Try to fetch from Gist first (a couple of attempts: a transient failure
-    # here would otherwise let denied shows through and trigger emails).
-    for attempt in range(1, 3):
-        try:
-            log_message("Fetching denylist from Gist...")
-            response = requests.get(DENYLIST_GIST_RAW_URL, timeout=10)
-            response.raise_for_status()
-            denylist = parse_list_lines(response.text)
-            if denylist:
-                log_message(f"Loaded {len(denylist)} shows from Gist denylist")
-                return denylist
-            log_message("Gist denylist came back empty - using local copy instead")
-            break
-        except requests.RequestException as e:
-            log_message(f"Failed to fetch Gist denylist (attempt {attempt}): {e}")
-            if attempt < 2:
-                time.sleep(2)
+def denylist_lines() -> list:
+    """The denylist's entries as written, without comments."""
+    lines = (line.strip() for line in DENYLIST_FILE.read_text().splitlines())
+    return [line for line in lines if line and not line.startswith("#")]
 
-    log_message("Falling back to local denylist file...")
-    denylist = load_list_file(DENYLIST_FILE)
-    log_message(f"Loaded {len(denylist)} shows from local denylist")
-    return denylist
+
+def load_denylist() -> set:
+    """Load the denylist. Raises StateError if it can't be read: carrying on
+    without it would alert on every show you have hidden."""
+    try:
+        return {line.lower() for line in denylist_lines()}
+    except OSError as e:
+        raise StateError(f"{DENYLIST_FILE.name} is unreadable: {type(e).__name__}") from e
 
 
 def parse_list_lines(text: str) -> set:
@@ -682,6 +669,7 @@ def enrich_shows(shows: list, previous_shows: list, watchlist: set, now: datetim
         else:
             show["first_seen"] = now_stamp
         show["watchlist"] = matches_any(show.get("name", ""), watchlist)
+        show["hide_id"] = hide_id(show.get("name", ""))  # for the site's Hide link
     return shows
 
 
@@ -711,23 +699,26 @@ def get_chatgpt_link(show: dict) -> str:
     return f"https://chat.openai.com/?q={encoded_prompt}"
 
 
-def load_hidden(person_id: str) -> set:
-    """Keywords this person hid with the one-click link."""
-    return load_list_file(HIDDEN_DIR / f"{person_id}.txt")
+def hide_id(show_name: str) -> str:
+    """Short, stable id of a show name for hide buttons: Telegram allows only
+    64 characters there, too few for some names."""
+    name = " ".join((show_name or "").split()).lower()
+    return hashlib.sha256(name.encode()).hexdigest()[:12]
 
 
-def get_hide_link(show_name: str, person_id: str) -> str:
-    """Link that opens a pre-filled GitHub issue; submitting it makes the
-    hide-show workflow add the show to this person's hidden list."""
-    name = " ".join((show_name or "").split())
-    query = urlencode(
-        {
-            "title": f"{HIDE_TITLE_PREFIX} {person_id}: {name}",
-            "body": "Press the green \"Create\" button below to hide this show. "
-            "It disappears from your alerts and page at the next check.",
-        }
-    )
-    return f"{HIDE_ISSUE_URL}?{query}"
+def get_hide_link(show_name: str) -> str:
+    """Link that opens a chat with the bot, where pressing Start hides the
+    show (see telegram_hides.py). For places without real buttons."""
+    return f"https://t.me/{TELEGRAM_BOT_NAME}?start=hs-h-{hide_id(show_name)}"
+
+
+def hide_button(show_name: str, undo: bool = False) -> dict:
+    """Telegram button that hides the show, or undoes that."""
+    action, label = ("u", "↩️ Hidden - undo:") if undo else ("h", "🙈 Hide")
+    return {
+        "text": f"{label} {_one_line(show_name, 40)}",
+        "callback_data": f"hs:{action}:{hide_id(show_name)}",
+    }
 
 
 def find_new_shows(shows: list, notified: set) -> list:
@@ -826,11 +817,11 @@ def build_email_bodies(
     grouped_shows: list,
     total_slots: int,
     view_url: str | None = None,
-    denylist_edit_url: str | None = DENYLIST_GIST_EDIT_URL,
+    denylist_edit_url: str | None = DENYLIST_EDIT_URL,
     watchlist_edit_url: str | None = WATCHLIST_EDIT_URL,
     welcome: bool = False,
     footer_note: str = "",
-    hide_id: str | None = OWNER_ID,
+    hide_links: bool = True,
 ) -> tuple[str, str]:
     """Return (plain_text, html) bodies. All scraped text is HTML-escaped.
     The footer links are per recipient; pass None to leave one out."""
@@ -898,7 +889,7 @@ def build_email_bodies(
             </div>
             <div>
                 <a href="{esc(get_chatgpt_link(show), quote=True)}" style="color: #666; font-size: 12px; text-decoration: none;">🤖 Ask AI about this show</a>
-                {f'<a href="{esc(get_hide_link(show["name"], hide_id), quote=True)}" style="color: #666; font-size: 12px; text-decoration: none; margin-left: 14px;">🙈 Hide this show</a>' if hide_id else ""}
+                {f'<a href="{esc(get_hide_link(show["name"]), quote=True)}" style="color: #666; font-size: 12px; text-decoration: none; margin-left: 14px;">🙈 Hide this show</a>' if hide_links else ""}
             </div>
         </div>
         """
@@ -935,8 +926,8 @@ def build_email_bodies(
                 text_body += f"\n      {slot['link']}"
             text_body += "\n"
         text_body += f"  🤖 Ask AI: {get_chatgpt_link(show)}\n"
-        if hide_id:
-            text_body += f"  🙈 Hide this show: {get_hide_link(show['name'], hide_id)}\n"
+        if hide_links:
+            text_body += f"  🙈 Hide this show: {get_hide_link(show['name'])}\n"
         text_body += "\n"
 
     text_body += footer_text
@@ -985,7 +976,7 @@ def uses_telegram() -> bool:
     return bool(TELEGRAM_BOT_TOKEN and TELEGRAM_CHAT_ID)
 
 
-def send_telegram(text: str, button: tuple | None = None):
+def send_telegram(text: str, button: tuple | None = None, more_rows: list | None = None):
     """Send an HTML message to the project's topic. Returns its message_id
     (usable with delete_telegram), or None if it could not be sent."""
     payload = {
@@ -998,7 +989,7 @@ def send_telegram(text: str, button: tuple | None = None):
         payload["message_thread_id"] = TELEGRAM_THREAD_ID
     if button:
         label, url = button
-        payload["reply_markup"] = {"inline_keyboard": [[{"text": label, "url": url}]]}
+        payload["reply_markup"] = {"inline_keyboard": [[{"text": label, "url": url}], *(more_rows or [])]}
     result = _tg_call("sendMessage", payload)
     if isinstance(result, dict) and result.get("message_id"):
         return result["message_id"]
@@ -1020,7 +1011,7 @@ def _tg_link(url: str, label: str) -> str:
     return f'<a href="{html.escape(url, quote=True)}">{_tg(label)}</a>'
 
 
-def build_telegram_message(grouped_shows: list, hide_id: str = OWNER_ID) -> tuple[str, tuple]:
+def build_telegram_message(grouped_shows: list) -> tuple[str, tuple]:
     """Return (html_text, (button_label, button_url)).
 
     The first line is the whole story - it is what the phone preview shows.
@@ -1042,7 +1033,7 @@ def build_telegram_message(grouped_shows: list, hide_id: str = OWNER_ID) -> tupl
             f"\n<b>{_tg(show['name'])}</b>{badges}\n"
             f"{venue}"
             f"🎟️ {slots}\n"
-            f"{_tg_link(get_chatgpt_link(show), 'Ask AI')} · {_tg_link(get_hide_link(show['name'], hide_id), 'Hide')}"
+            f"{_tg_link(get_chatgpt_link(show), 'Ask AI')}"
         )
         if size + len(block) > TELEGRAM_MAX_CHARS - 200:
             break
@@ -1070,8 +1061,14 @@ def deliver_owner_alert(new_shows: list) -> str:
         return "disabled"
     if uses_telegram():
         try:
-            text, button = build_telegram_message(group_shows_by_name(new_shows))
-            if send_telegram(text, button) is not None:
+            grouped = group_shows_by_name(new_shows)
+            text, button = build_telegram_message(grouped)
+            hide_rows = [[hide_button(show["name"])] for show in grouped[:20]]
+            if send_telegram(text, button, hide_rows) is not None:
+                # Tells the workflow to stay on and answer taps for a while.
+                if os.environ.get("GITHUB_OUTPUT"):
+                    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                        f.write("telegram_alert=true\n")
                 log_message(f"Telegram alert sent ({len(new_shows)} show date(s))")
                 return "sent"
         except Exception as e:  # noqa: BLE001
@@ -1123,7 +1120,7 @@ def send_email_notification(
     new_shows: list,
     recipient: str | None = None,
     view_url: str | None = None,
-    denylist_edit_url: str | None = DENYLIST_GIST_EDIT_URL,
+    denylist_edit_url: str | None = DENYLIST_EDIT_URL,
     watchlist_edit_url: str | None = WATCHLIST_EDIT_URL,
     welcome: bool = False,
     respect_global_mute: bool = True,
@@ -1165,7 +1162,7 @@ def send_email_notification(
             watchlist_edit_url=watchlist_edit_url,
             welcome=welcome,
             footer_note="Reply to this email if you want to stop getting these." if label else "",
-            hide_id=label or OWNER_ID,
+            hide_links=not label and uses_telegram(),  # the bot edits the owner's list
         )
 
         msg = MIMEMultipart("alternative")
@@ -2046,7 +2043,7 @@ def resolve_subscriber_denylist(subscriber: dict, previous: dict) -> set | None:
     If their list can't be fetched, fall back to the copy saved last run.
     Returns None when there is nothing safe to filter with - the caller then
     skips this subscriber rather than emailing them shows they opted out of."""
-    keywords = set(subscriber["denylist"]) | load_hidden(subscriber["id"])
+    keywords = set(subscriber["denylist"])
     if subscriber["denylist_url"]:
         fetched = fetch_keyword_list(subscriber["denylist_url"])
         if fetched is None:
@@ -2179,7 +2176,12 @@ def main(argv=None) -> int:
             )
             return 0
 
-    denylist = load_denylist() | load_hidden(OWNER_ID)
+    try:
+        denylist = load_denylist()
+    except StateError as e:
+        log_message(f"ERROR: {e} - stopping so hidden shows are not alerted")
+        return 2
+    log_message(f"Loaded {len(denylist)} hidden shows")
     watchlist = load_watchlist()
     if watchlist:
         log_message(f"Loaded {len(watchlist)} watchlist keyword(s)")

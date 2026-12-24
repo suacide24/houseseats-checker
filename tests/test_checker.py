@@ -301,7 +301,6 @@ class ShowPageTests(unittest.TestCase):
         text, _ = hc.build_telegram_message(groups)
         self.assertLess(len(text), 4000)
         self.assertIn("+48 more", text)
-        self.assertIn("Hide", text)
 
     def test_venue_reaches_every_alert_escaped(self):
         with mock.patch.object(hc, "get_pacific_time", return_value=NOW):
@@ -496,7 +495,6 @@ class MainFlowTests(unittest.TestCase):
             WATCHLIST_FILE=d / "watchlist.txt",
             DENYLIST_FILE=d / "denylist.txt",
             SUBSCRIBERS_FILE=d / "subscribers.json",
-            HIDDEN_DIR=d / "denylists",
         )
         self.sent = []
         self.email_ok = True
@@ -562,6 +560,11 @@ class MainFlowTests(unittest.TestCase):
         self.all_dates("November 25th", "November 26th", "November 28th")
         self.run_main()
         self.assertEqual(len(self.sent), before + 2)
+
+    def test_unreadable_denylist_stops_the_run(self):
+        with mock.patch.object(hc, "load_denylist", side_effect=hc.StateError("gone")):
+            self.assertEqual(self.run_main(), 2)
+        self.assertEqual(self.sent, [])
 
     def test_show_page_crash_never_loses_the_scrape(self):
         def boom(shows):
@@ -776,7 +779,7 @@ class SubscriberFlowTests(MainFlowTests):
         self.assertEqual(msg["To"], "alex@example.com")
         self.assertIn("?u=alex", body)
         self.assertIn(GIST + "/edit", body)
-        self.assertNotIn(hc.DENYLIST_GIST_EDIT_URL, body)
+        self.assertNotIn(hc.DENYLIST_EDIT_URL, body)
         self.assertNotIn("to@example.com", body)
 
     def test_later_new_show_sends_a_normal_alert(self):
@@ -854,87 +857,10 @@ class SubscriberFlowTests(MainFlowTests):
         self.assertEqual(len(self.sent), 1)
         self.assertEqual(self.files["SUBSCRIBERS_FILE"].read_text(), "{broken")
 
-    def test_hidden_lists_apply_per_person(self):
-        hidden = self.files["HIDDEN_DIR"]
-        hidden.mkdir()
-        (hidden / "owner.txt").write_text("Ikons of Rock\n")
-        (hidden / "alex.txt").write_text("Denied Show Live\n")
-        self.run_main()
-        self.assertEqual([s["name"] for s in self.read("HOUSESEATS_OUTPUT_FILE")["shows"]], ["Finding Wonder"])
-        self.assertEqual([s["name"] for s in self.state()["shows"]], ["Ikons of Rock"])
-
-    def test_hide_links_name_the_right_person(self):
-        self.run_main()
-        import email as email_lib
-        from urllib.parse import unquote_plus
-
-        def body(raw):
-            msg = email_lib.message_from_string(raw)
-            return unquote_plus("".join(p.get_payload(decode=True).decode() for p in msg.walk() if not p.is_multipart()))
-
-        self.assertIn("Hide for alex: Ikons of Rock", body(self.friend_mail()[0][2]))
-        owner = body(self.friend_mail("to@example.com")[0][2])
-        self.assertIn("Hide for owner: Ikons of Rock", owner)
-        self.assertNotIn("Hide for alex", owner)
-
     def test_dry_run_sends_and_writes_nothing_for_friends(self):
         self.run_main("--dry-run")
         self.assertEqual(self.sent_to, [])
         self.assertFalse(self.files["SUBSCRIBERS_FILE"].exists())
-
-
-class HideIssueTests(unittest.TestCase):
-    def setUp(self):
-        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "tools"))
-        import handle_hide_issue
-        self.h = handle_hide_issue
-        self.subs, _ = hc.parse_subscribers(json.dumps([
-            {"id": "alex", "email": "alex@example.com", "denylist_url": GIST},
-            {"id": "sam", "email": "sam@example.com", "denylist": ["x"]},
-        ]))
-        self.tmp = tempfile.TemporaryDirectory()
-        self.addCleanup(self.tmp.cleanup)
-        p = mock.patch.object(hc, "HIDDEN_DIR", Path(self.tmp.name) / "denylists")
-        p.start()
-        self.addCleanup(p.stop)
-
-    def decide(self, title, author):
-        return self.h.decide(title, author, "RepoOwner", self.subs)[:2]
-
-    def test_owner_can_hide_for_anyone(self):
-        self.assertEqual(self.decide("Hide for owner: Sinatra  Live!", "repoowner"), ("owner", "Sinatra Live!"))
-        self.assertEqual(self.decide("hide for ALEX: A Show", "RepoOwner"), ("alex", "A Show"))
-        self.assertEqual(self.decide("Hide for sam: A Show", "repoowner"), ("sam", "A Show"))
-
-    def test_friend_can_hide_only_for_their_own_list(self):
-        self.assertEqual(self.decide("Hide for alex: A Show", "AlexUser"), ("alex", "A Show"))
-        self.assertEqual(self.decide("Hide for owner: A Show", "alexuser"), (None, None))
-        self.assertEqual(self.decide("Hide for sam: A Show", "alexuser"), (None, None))
-
-    def test_strangers_and_bad_input_are_refused(self):
-        self.assertEqual(self.decide("Hide for alex: A Show", "stranger"), (None, None))
-        self.assertEqual(self.decide("Hide for alex: A Show", ""), (None, None))
-        self.assertEqual(self.decide("Hide for nobody: A Show", "repoowner"), (None, None))
-        self.assertEqual(self.decide("Hide for owner: " + "x" * 200, "repoowner"), (None, None))
-        self.assertEqual(self.decide("Hide for owner: # comment", "repoowner"), (None, None))
-        self.assertEqual(self.decide("Hide for ../etc: A Show", "repoowner"), (None, None))
-        self.assertEqual(self.decide("Something else", "repoowner"), (None, None))
-
-    def test_add_hidden_appends_once(self):
-        self.assertTrue(self.h.add_hidden("owner", "Sinatra Live!"))
-        self.assertFalse(self.h.add_hidden("owner", "sinatra live!"))
-        self.assertTrue(self.h.add_hidden("owner", "Other"))
-        self.assertEqual((hc.HIDDEN_DIR / "owner.txt").read_text(), "Sinatra Live!\nOther\n")
-        self.assertEqual(hc.load_hidden("owner"), {"sinatra live!", "other"})
-
-    def test_main_writes_outputs(self):
-        out = Path(self.tmp.name) / "out"
-        env = {"ISSUE_TITLE": "Hide for owner: A Show", "ISSUE_AUTHOR": "me", "REPO_OWNER": "me",
-               "SUBSCRIBERS": "", "GITHUB_OUTPUT": str(out)}
-        with mock.patch.dict(hc.os.environ, env), mock.patch("builtins.print"):
-            self.assertEqual(self.h.main(), 0)
-        self.assertIn("changed=true", out.read_text())
-        self.assertIn("A Show", out.read_text())
 
 
 class FakeTelegram:
@@ -1051,10 +977,10 @@ class TelegramRoutingTests(MainFlowTests):
         # the inherited tests look at self.sent for "an alert went out"
         real_send = hc.send_telegram
 
-        def recording_send(text, button=None):
+        def recording_send(text, button=None, more_rows=None):
             if not self.email_ok:  # inherited tests use this to mean "delivery is down"
                 return None
-            message_id = real_send(text, button)
+            message_id = real_send(text, button, more_rows)
             if message_id is not None:
                 self.sent.append("[HouseSeats] " + hc.html.unescape(text.splitlines()[0].replace("<b>", "").replace("</b>", "")))
             return message_id
@@ -1071,6 +997,17 @@ class TelegramRoutingTests(MainFlowTests):
         self.assertEqual(self.sent_to, [])  # no email at all
         self.assertEqual(len(self.read("NOTIFIED_FILE")["notified"]), 2)
         self.assertEqual(self.read("HOUSESEATS_OUTPUT_FILE")["alert_channel"], "telegram")
+
+    def test_alert_has_a_hide_button_per_show(self):
+        out = Path(self.tmp.name) / "out"
+        with mock.patch.dict(hc.os.environ, {"GITHUB_OUTPUT": str(out)}):
+            self.run_main()
+        rows = self.tg.payloads[0]["reply_markup"]["inline_keyboard"]
+        self.assertEqual([r[0]["text"] for r in rows[1:]], ["🙈 Hide Finding Wonder", "🙈 Hide Ikons of Rock"])
+        self.assertEqual(rows[1][0]["callback_data"], "hs:h:" + hc.hide_id("Finding Wonder"))
+        self.assertTrue(all(len(r[0]["callback_data"].encode()) <= 64 for r in rows[1:]))
+        self.assertIn("telegram_alert=true", out.read_text())  # keeps the listener on
+        self.assertNotIn("github.com", self.tg.payloads[0]["text"])
 
     def test_telegram_failure_falls_back_to_email(self):
         self.tg.fail = OSError("network down")

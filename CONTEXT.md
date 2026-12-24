@@ -19,7 +19,7 @@ Checks **lv.houseseats.com** (Las Vegas HouseSeats) for free show tickets and:
 | Link | Purpose |
 |------|---------|
 | [Available shows](https://suacide24.github.io/houseseats-checker/) | The site: search, sort, NEW / watchlist / RARE badges, status banner |
-| [Edit denylist](https://gist.github.com/suacide24/f1bf569e229cf1319137a4230d7db1b6/edit) | Shows to hide |
+| [Hidden shows](https://github.com/suacide24/houseseats-checker/blob/main/denylist.txt) | The list the Hide button edits |
 | [Edit watchlist](https://github.com/suacide24/houseseats-checker/edit/main/watchlist.txt) | Shows to star |
 | [Actions](https://github.com/suacide24/houseseats-checker/actions) | Runs, logs, "Run workflow" |
 | [Variables](https://github.com/suacide24/houseseats-checker/settings/variables/actions) | Email on/off and alert thresholds |
@@ -39,17 +39,16 @@ Checks **lv.houseseats.com** (Las Vegas HouseSeats) for free show tickets and:
 | `subscribers.json` | Per-friend show list and notified keys (no addresses) |
 | `subscribers.example.json` | Template for the git-ignored `subscribers.local.json` |
 | `FRIENDS.md` | How to add, pause and remove a friend |
-| `denylists/<id>.txt` | Shows hidden with the one-click link (`owner.txt` is yours) |
-| `tools/handle_hide_issue.py` | Validates a "Hide for <id>: <show>" issue and updates `denylists/` |
+| `telegram_hides.py` | Applies Hide / Undo taps from Telegram to `denylist.txt` |
+| `tools/commit_push.sh` | Commit-and-retry-push used by the workflow |
 | `TRIGGER.md` | How to set up the outside timer |
 | `tools/set_secret.py` | Stores one repo secret from hidden input (e.g. `TELEGRAM_BOT_TOKEN`) |
 | `tools/setup_timer.py` | Creates/updates the cron-job.org timer |
 | `tools/set_subscribers.py` | Uploads `subscribers.local.json` as the `SUBSCRIBERS` secret |
-| `denylist.txt` | Local fallback for the denylist gist |
+| `denylist.txt` | The only list of hidden shows (name contains an entry = hidden) |
 | `tests/` | Unit tests (`python -m unittest discover -s tests`) |
 | `.github/workflows/check-shows.yml` | Runs the checker |
 | `.github/workflows/health-check.yml` | Runs the health check every 3 hours |
-| `.github/workflows/hide-show.yml` | Runs when a "Hide this show" issue is submitted |
 | `.github/workflows/tests.yml` | Runs the tests on code changes |
 
 ## Friends (extra subscribers)
@@ -81,16 +80,26 @@ alerts on both channels. A show is marked notified once either channel
 delivered it. To test: Actions > Check Shows > Run workflow > "telegram_test",
 or `python houseseats_checker.py --telegram-test`.
 
-## One-click "Hide this show"
+## Hiding shows
 
-Every show in an alert email and on the site has a 🙈 link. It opens a
-pre-filled GitHub issue titled `Hide for <id>: <show name>`; pressing Create
-runs `hide-show.yml`, which appends the name to `denylists/<id>.txt`, replies
-and closes the issue. The checker combines that file with the person's own
-denylist. The repo owner may hide for anyone; a friend only for their own id
-(recognised because their GitHub name owns the gist configured for that id).
-The issue title is untrusted input: it reaches the script only as an
-environment variable and is validated there. To un-hide, delete the line.
+`denylist.txt` is the only list. (Until 2026-12-24 it was split between a gist
+and `denylists/owner.txt`; the gist is no longer read.) Ways to change it:
+
+- **Telegram:** each alert has a "🙈 Hide" button per show. After a tap it
+  becomes "↩️ Hidden - undo".
+- **Website / fallback email:** the Hide link opens the bot
+  (`t.me/UltimateVibesBot?start=hs-h-<id>`); pressing Start does the same.
+- **By hand:** edit the file.
+
+`telegram_hides.py` reads the taps with `getUpdates`: before every check, and
+live for 10 minutes after an alert. A tap at any other time waits for the next
+check (Telegram keeps them 24 hours). Buttons carry `hide_id`, a hash of the
+show name, looked up in `show_history.json`. Taps in the group are trusted;
+links are accepted only from members of the group (`getChatMember`).
+
+The bot is shared with cbva-monitor. Only one program may read its updates, and
+a webhook would switch `getUpdates` off, so neither may be added elsewhere.
+Friends' emails have no hide link; friends edit their own denylist.
 
 ## Scheduling (read this before "fixing" the cron)
 

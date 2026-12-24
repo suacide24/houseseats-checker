@@ -1,14 +1,8 @@
-# HouseSeats Denylist
-# Add show names (one per line) that you want to filter out
-# Lines starting with # are comments and will be ignored
-# Matching is case-insensitive and checks if the denylist entry is contained in the show name
-
-# Example entries (uncomment or add your own):
-# cirque du soleil
-# blue man group
-# thunder from down under
-# menopause the musical
-# fantasy
+# Shows you don't want to hear about - the only list there is.
+#
+# The Hide button on a Telegram alert adds a line here; its Undo button removes
+# it. You can also edit this file by hand. One entry per line: a show is hidden
+# when its name contains the entry (upper/lower case doesn't matter).
 
 menopause
 Jimmy Kimmel
@@ -48,3 +42,83 @@ Downtown Comedy Lounge
 the club of clubs
 Adam London
 spirit of the king
+delirious comedy
+House of magic
+Battlebots
+Ann Hampton
+Bob Marley
+Fil-Am Comedy
+Haunted brunch
+Foul play
+Improv o
+ComedySportz
+An improvised game show
+Red velvet
+AmIThe
+Elton John
+Babes and Blues
+Marc savard
+7 Minutes in Heaven
+silver knights
+desert dogs
+Tahoe Knight Monsters
+masters of magic
+jazz oasis
+david goldrake
+Wayne: Up Close & Personal
+improv is blind
+albert cummings
+Lioz
+Colin cloud
+Frank Marino
+Thunder from
+Body spa
+Knockout
+Osmond
+Laugh factory
+Secret secret
+Beetlejuice
+The Heist
+shark after dark
+80's
+90's
+Comedy Show
+Matt Donnelly
+Franky Perez
+The Palmer Squares
+Grieves – OUT COLD TOUR 4
+Nevada Ballet Theatre: Legends & Luminaries
+When Women Women: An improv show
+NCAA Men's Baseball
+NCAA Men's Basketball
+San diego padres
+Farrell Dillon
+Ivan Kane's
+PRIMM
+Ricky tenacious
+Frank LaSpina
+Zazu Comedy Nights
+HIT USA RADIO
+ClueX
+Sink or Swim
+The Taming of the Shrew
+80’s Night Tribute
+Yachtzilla
+The Beatles
+Softball
+Makeup Service
+San Diego Strike Force
+San Diego Wave FC
+Ultimate Drag
+Gaslamp
+Wastin
+TOBY
+soccer
+NCAA Football
+Players Era 16 Men’s Tournament at Mandalay Bay
+Notoriety Comedy Club
+Ikons of Rock
+Aussie Heat
+Dreams by Enrique De Leon
+The Jets 80’s & 90’s Experience at Treasure Island
+Steve Falcon's Comedy Hypnosis Hour
