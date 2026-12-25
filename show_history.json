@@ -2432,7 +2432,8 @@
         "2026-12-02",
         "2026-12-03",
         "2026-12-11",
-        "2026-12-12"
+        "2026-12-12",
+        "2026-12-25"
       ]
     },
     "HouseSeats|the magic of jen kramer": {
@@ -3947,6 +3948,13 @@
       "appearances": [
         "2026-12-23",
         "2026-12-24",
+        "2026-12-25"
+      ]
+    },
+    "HouseSeats|an evening with rita lim": {
+      "name": "An Evening with Rita Lim",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-25"
       ]
     }

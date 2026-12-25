@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-25T09:35:50 PT",
-  "last_successful_run": "2026-12-25T09:35:50 PT",
+  "last_updated": "2026-12-25T10:05:31 PT",
+  "last_successful_run": "2026-12-25T10:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 7,
+  "count": 8,
   "shows": [
     {
       "source": "HouseSeats",
@@ -128,6 +128,23 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "ae1359608494"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "An Evening with Rita Lim",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9394",
+      "date": "Dec 29th",
+      "time": "7:00 PM",
+      "time_24": "19:00",
+      "image": "https://lv.houseseats.com/resources/media/9394.jpg",
+      "venue": "Cantinetta's",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2026-12-29",
+      "weekday": "Tue",
+      "first_seen": "2026-12-25T10:05:28 PT",
+      "watchlist": false,
+      "hide_id": "f87d412b2d21"
     }
   ]
 }
