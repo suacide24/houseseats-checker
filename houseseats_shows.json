@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-25T14:05:34 PT",
-  "last_successful_run": "2026-12-25T14:05:34 PT",
+  "last_updated": "2026-12-25T14:35:33 PT",
+  "last_successful_run": "2026-12-25T14:35:33 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 8,
+  "count": 7,
   "shows": [
     {
       "source": "HouseSeats",
@@ -111,22 +111,6 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "ae1359608494"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Teller & Friends",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9600",
-      "date": "December 28th",
-      "time": "8:00 PM",
-      "time_24": "20:00",
-      "image": "https://lv.houseseats.com/resources/media/9600.jpg",
-      "venue": "Penn & Teller Theater at The Rio Hotel & Casino",
-      "rare": false,
-      "date_iso": "2026-12-28",
-      "weekday": "Mon",
-      "first_seen": "2026-12-25T13:05:29 PT",
-      "watchlist": false,
-      "hide_id": "0f9b493fb7f6"
     },
     {
       "source": "HouseSeats",
