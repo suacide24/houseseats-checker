@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-26T12:35:27 PT",
-  "last_successful_run": "2026-12-26T12:35:27 PT",
+  "last_updated": "2026-12-26T13:05:33 PT",
+  "last_successful_run": "2026-12-26T13:05:33 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -10,23 +10,6 @@
   "all_dates": true,
   "count": 5,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Ohh Me So Hungry! An Interactive Variety Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9606",
-      "date": "Dec 26th",
-      "time": "7:00 PM",
-      "time_24": "19:00",
-      "image": "https://lv.houseseats.com/resources/media/9606.jpg",
-      "venue": "Cantinetta",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-26",
-      "weekday": "Sat",
-      "first_seen": "2026-12-23T11:05:27 PT",
-      "watchlist": false,
-      "hide_id": "d354b9fa1063"
-    },
     {
       "source": "HouseSeats",
       "name": "Chippendales at Planet Hollywood",
@@ -94,6 +77,23 @@
       "first_seen": "2026-12-25T10:05:28 PT",
       "watchlist": false,
       "hide_id": "f87d412b2d21"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Club 90s Heated Rivalry Rave",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9598",
+      "date": "Dec 31st",
+      "time": "9:00 PM",
+      "time_24": "21:00",
+      "image": "https://lv.houseseats.com/resources/media/9598.jpg",
+      "venue": "House of Blues Las Vegas located in the Mandalay Bay Hotel & Casino",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2026-12-31",
+      "weekday": "Thu",
+      "first_seen": "2026-12-26T13:05:30 PT",
+      "watchlist": false,
+      "hide_id": "1cd32bf5546c"
     }
   ]
 }
