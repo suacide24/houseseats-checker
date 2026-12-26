@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-26T11:05:27 PT",
-  "last_successful_run": "2026-12-26T11:05:27 PT",
+  "last_updated": "2026-12-26T11:35:29 PT",
+  "last_successful_run": "2026-12-26T11:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 6,
+  "count": 5,
   "shows": [
     {
       "source": "HouseSeats",
@@ -77,23 +77,6 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "ae1359608494"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Feeling Good Vegas: Holiday Classics",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9602",
-      "date": "Dec 28th",
-      "time": "5:30 PM",
-      "time_24": "17:30",
-      "image": "https://lv.houseseats.com/resources/media/9602.jpg",
-      "venue": "Pegasus Showroom at Alexis Park All Suite Resort",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-28",
-      "weekday": "Mon",
-      "first_seen": "2026-12-26T11:05:24 PT",
-      "watchlist": false,
-      "hide_id": "809a4ea7f765"
     },
     {
       "source": "HouseSeats",
