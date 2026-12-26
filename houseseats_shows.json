@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-25T17:35:31 PT",
-  "last_successful_run": "2026-12-25T17:35:31 PT",
+  "last_updated": "2026-12-25T18:05:37 PT",
+  "last_successful_run": "2026-12-25T18:05:37 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 9,
+  "count": 8,
   "shows": [
     {
       "source": "HouseSeats",
@@ -111,23 +111,6 @@
       "first_seen": "2026-12-25T17:05:28 PT",
       "watchlist": false,
       "hide_id": "018f6f6e352c"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Feeling Good Vegas: Holiday Classics",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9602",
-      "date": "Dec 27th",
-      "time": "5:30 PM",
-      "time_24": "17:30",
-      "image": "https://lv.houseseats.com/resources/media/9602.jpg",
-      "venue": "Pegasus Showroom at Alexis Park All Suite Resort",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-27",
-      "weekday": "Sun",
-      "first_seen": "2026-12-25T17:05:28 PT",
-      "watchlist": false,
-      "hide_id": "809a4ea7f765"
     },
     {
       "source": "HouseSeats",
