@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-26T09:05:32 PT",
-  "last_successful_run": "2026-12-26T09:05:32 PT",
+  "last_updated": "2026-12-26T09:35:28 PT",
+  "last_successful_run": "2026-12-26T09:35:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 6,
+  "count": 5,
   "shows": [
     {
       "source": "HouseSeats",
@@ -60,23 +60,6 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "e196ce675e0d"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "America - The Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9364",
-      "date": "Dec 27th",
-      "time": "4:00 PM",
-      "time_24": "16:00",
-      "image": "https://lv.houseseats.com/resources/media/9364.jpg",
-      "venue": "Athena Showlounge at Alexis Park All Suite Resort",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-27",
-      "weekday": "Sun",
-      "first_seen": "2026-12-25T17:05:28 PT",
-      "watchlist": false,
-      "hide_id": "018f6f6e352c"
     },
     {
       "source": "HouseSeats",
