@@ -8,7 +8,7 @@
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 13,
+  "count": 12,
   "shows": [
     {
       "source": "HouseSeats",
@@ -195,23 +195,6 @@
       "first_seen": "2026-12-26T13:05:30 PT",
       "watchlist": false,
       "hide_id": "1cd32bf5546c"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Icons of Classic Rock",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9604",
-      "date": "Dec 31st",
-      "time": "9:00 PM",
-      "time_24": "21:00",
-      "image": "https://lv.houseseats.com/resources/media/9604.jpg",
-      "venue": "Treasure Island Ballroom - 2nd floor of the hotel tower",
-      "all_dates": true,
-      "rare": true,
-      "date_iso": "2026-12-31",
-      "weekday": "Thu",
-      "first_seen": "2026-12-26T15:05:27 PT",
-      "watchlist": false,
-      "hide_id": "17d8a9286eee"
     },
     {
       "source": "HouseSeats",
