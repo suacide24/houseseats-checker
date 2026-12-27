@@ -4006,6 +4006,13 @@
         "2026-12-26",
         "2026-12-27"
       ]
+    },
+    "HouseSeats|a new years evening at ahern hotel": {
+      "name": "A NEW YEARS EVENING at Ahern Hotel",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-27"
+      ]
     }
   }
 }
