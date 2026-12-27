@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-26T23:35:42 PT",
-  "last_successful_run": "2026-12-26T23:35:42 PT",
+  "last_updated": "2026-12-27T00:05:29 PT",
+  "last_successful_run": "2026-12-27T00:05:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -54,7 +54,7 @@
       "image": "https://lv.houseseats.com/resources/media/9394.jpg",
       "venue": "Cantinetta's",
       "all_dates": true,
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-29",
       "weekday": "Tue",
       "first_seen": "2026-12-25T10:05:28 PT",
