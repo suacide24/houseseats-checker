@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-28T09:05:30 PT",
-  "last_successful_run": "2026-12-28T09:05:30 PT",
+  "last_updated": "2026-12-28T09:35:29 PT",
+  "last_successful_run": "2026-12-28T09:35:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 8,
+  "count": 7,
   "shows": [
     {
       "source": "HouseSeats",
@@ -128,23 +128,6 @@
       "first_seen": "2026-12-26T13:05:30 PT",
       "watchlist": false,
       "hide_id": "1cd32bf5546c"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "A NEW YEARS EVENING at Ahern Hotel",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9605",
-      "date": "Dec 31st",
-      "time": "9:00 PM",
-      "time_24": "21:00",
-      "image": "https://lv.houseseats.com/resources/media/9605.jpg",
-      "venue": "Ahern Luxury Boutique Hotel - 2nd Floor Showroom",
-      "all_dates": true,
-      "rare": true,
-      "date_iso": "2026-12-31",
-      "weekday": "Thu",
-      "first_seen": "2026-12-27T12:05:31 PT",
-      "watchlist": false,
-      "hide_id": "c80f98133fee"
     }
   ]
 }
