@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-28T12:35:26 PT",
-  "last_successful_run": "2026-12-28T12:35:26 PT",
+  "last_updated": "2026-12-28T13:05:29 PT",
+  "last_successful_run": "2026-12-28T13:05:29 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 6,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -97,6 +97,23 @@
     },
     {
       "source": "HouseSeats",
+      "name": "Resolution New Years Eve Ball",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9609",
+      "date": "Dec 31st",
+      "time": "8:00 PM",
+      "time_24": "20:00",
+      "image": "https://lv.houseseats.com/resources/media/9609.jpg",
+      "venue": "24 Oxford inside the Virgin Hotel Las Vegas",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2026-12-31",
+      "weekday": "Thu",
+      "first_seen": "2026-12-28T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "d9a06063de98"
+    },
+    {
+      "source": "HouseSeats",
       "name": "Club 90s Heated Rivalry Rave",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9598",
       "date": "Dec 31st",
@@ -111,6 +128,40 @@
       "first_seen": "2026-12-26T13:05:30 PT",
       "watchlist": false,
       "hide_id": "1cd32bf5546c"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Rock With You - An Interactive Nightlife Experience",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9529",
+      "date": "Jan 1st",
+      "time": "9:00 PM",
+      "time_24": "21:00",
+      "image": "https://lv.houseseats.com/resources/media/9529.jpg",
+      "venue": "Rockhouse Las Vegas (Inside The Venetian)",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2027-01-01",
+      "weekday": "Fri",
+      "first_seen": "2026-12-28T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "fcce4a173250"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Sexxy The Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
+      "date": "Jan 1st",
+      "time": "9:00 PM",
+      "time_24": "21:00",
+      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
+      "venue": "Ivan Kane's Forty Deuce - Mandalay Bay Resort and Casino",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2027-01-01",
+      "weekday": "Fri",
+      "first_seen": "2026-12-28T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "dd97599993c9"
     }
   ]
 }

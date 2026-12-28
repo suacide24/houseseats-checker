@@ -2900,7 +2900,8 @@
         "2026-12-17",
         "2026-12-22",
         "2026-12-23",
-        "2026-12-24"
+        "2026-12-24",
+        "2026-12-28"
       ]
     },
     "HouseSeats|frank laspina presents: whitney houston - the stage biography": {
@@ -3811,7 +3812,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-22"
+        "2026-12-22",
+        "2026-12-28"
       ]
     },
     "HouseSeats|justin young holiday classics show": {
@@ -4024,6 +4026,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-27",
+        "2026-12-28"
+      ]
+    },
+    "HouseSeats|resolution new years eve ball": {
+      "name": "Resolution New Years Eve Ball",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-28"
       ]
     }
