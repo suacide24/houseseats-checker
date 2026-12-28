@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-27T23:59:30 PT",
-  "last_successful_run": "2026-12-27T23:59:30 PT",
+  "last_updated": "2026-12-28T00:35:27 PT",
+  "last_successful_run": "2026-12-28T00:35:27 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -122,7 +122,7 @@
       "image": "https://lv.houseseats.com/resources/media/9598.jpg",
       "venue": "House of Blues Las Vegas located in the Mandalay Bay Hotel & Casino",
       "all_dates": true,
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-31",
       "weekday": "Thu",
       "first_seen": "2026-12-26T13:05:30 PT",
