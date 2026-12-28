@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-28T13:35:27 PT",
-  "last_successful_run": "2026-12-28T13:35:27 PT",
+  "last_updated": "2026-12-28T14:05:31 PT",
+  "last_successful_run": "2026-12-28T14:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 9,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -94,6 +94,23 @@
       "first_seen": "2026-12-27T11:05:31 PT",
       "watchlist": false,
       "hide_id": "9dd5c6019d98"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Neon New Year\u2019s Eve",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9610",
+      "date": "Dec 31st",
+      "time": "7:00 PM",
+      "time_24": "19:00",
+      "image": "https://lv.houseseats.com/resources/media/9610.jpg",
+      "venue": "Sam's Town Live! at Sam's Town Hotel & Casino",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2026-12-31",
+      "weekday": "Thu",
+      "first_seen": "2026-12-28T14:05:29 PT",
+      "watchlist": false,
+      "hide_id": "1741a095fdd6"
     },
     {
       "source": "HouseSeats",
