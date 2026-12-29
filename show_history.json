@@ -430,7 +430,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-29"
       ]
     },
     "HouseSeats|lewis belt at wiseguys las vegas (town square)": {
@@ -3821,7 +3822,8 @@
         "2026-12-14",
         "2026-12-15",
         "2026-12-22",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-29"
       ]
     },
     "HouseSeats|justin young holiday classics show": {
@@ -3966,7 +3968,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-27"
+        "2026-12-27",
+        "2026-12-29"
       ]
     },
     "HouseSeats|italian american comedy show": {
@@ -4057,6 +4060,20 @@
     },
     "HouseSeats|nirvana mania: a tribute to nirvana": {
       "name": "Nirvana Mania: A Tribute To Nirvana",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-29"
+      ]
+    },
+    "HouseSeats|don barnhart's hypnomania comedy hypnosis show": {
+      "name": "Don Barnhart's Hypnomania Comedy Hypnosis Show",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-29"
+      ]
+    },
+    "HouseSeats|daun\u2019s hair studio - hair by joann": {
+      "name": "Daun\u2019s Hair Studio - Hair by Joann",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-29"
