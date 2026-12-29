@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T13:35:31 PT",
-  "last_successful_run": "2026-12-29T13:35:31 PT",
+  "last_updated": "2026-12-29T14:05:54 PT",
+  "last_successful_run": "2026-12-29T14:05:54 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 10,
+  "count": 8,
   "shows": [
     {
       "source": "HouseSeats",
@@ -26,23 +26,6 @@
       "first_seen": "2026-12-27T11:05:31 PT",
       "watchlist": false,
       "hide_id": "503d45839530"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "An Evening with Rita Lim",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9394",
-      "date": "Dec 29th",
-      "time": "7:00 PM",
-      "time_24": "19:00",
-      "image": "https://lv.houseseats.com/resources/media/9394.jpg",
-      "venue": "Cantinetta's",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-29",
-      "weekday": "Tue",
-      "first_seen": "2026-12-25T10:05:28 PT",
-      "watchlist": false,
-      "hide_id": "f87d412b2d21"
     },
     {
       "source": "HouseSeats",
@@ -111,22 +94,6 @@
       "first_seen": "2026-12-26T13:05:30 PT",
       "watchlist": false,
       "hide_id": "1cd32bf5546c"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Teller & Friends",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9600",
-      "date": "January 1st",
-      "time": "8:00 PM",
-      "time_24": "20:00",
-      "image": "https://lv.houseseats.com/resources/media/9600.jpg",
-      "venue": "Penn & Teller Theater at The Rio Hotel & Casino",
-      "rare": false,
-      "date_iso": "2027-01-01",
-      "weekday": "Fri",
-      "first_seen": "2026-12-29T13:05:33 PT",
-      "watchlist": false,
-      "hide_id": "0f9b493fb7f6"
     },
     {
       "source": "HouseSeats",
