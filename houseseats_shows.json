@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T13:05:37 PT",
-  "last_successful_run": "2026-12-29T13:05:37 PT",
+  "last_updated": "2026-12-29T13:35:31 PT",
+  "last_successful_run": "2026-12-29T13:35:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 11,
+  "count": 10,
   "shows": [
     {
       "source": "HouseSeats",
@@ -43,23 +43,6 @@
       "first_seen": "2026-12-25T10:05:28 PT",
       "watchlist": false,
       "hide_id": "f87d412b2d21"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Beyond featuring Mark Bautista",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
-      "date": "Dec 29th",
-      "time": "8:30 PM",
-      "time_24": "20:30",
-      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2026-12-29",
-      "weekday": "Tue",
-      "first_seen": "2026-12-27T11:05:31 PT",
-      "watchlist": false,
-      "hide_id": "9dd5c6019d98"
     },
     {
       "source": "HouseSeats",
