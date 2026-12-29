@@ -8,7 +8,7 @@
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 9,
+  "count": 7,
   "shows": [
     {
       "source": "HouseSeats",
@@ -128,40 +128,6 @@
       "first_seen": "2026-12-26T13:05:30 PT",
       "watchlist": false,
       "hide_id": "1cd32bf5546c"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Rock With You - An Interactive Nightlife Experience",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9529",
-      "date": "Jan 1st",
-      "time": "9:00 PM",
-      "time_24": "21:00",
-      "image": "https://lv.houseseats.com/resources/media/9529.jpg",
-      "venue": "Rockhouse Las Vegas (Inside The Venetian)",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2027-01-01",
-      "weekday": "Fri",
-      "first_seen": "2026-12-28T13:05:27 PT",
-      "watchlist": false,
-      "hide_id": "fcce4a173250"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Nirvana Mania: A Tribute To Nirvana",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=5034",
-      "date": "Jan 2nd",
-      "time": "7:00 PM",
-      "time_24": "19:00",
-      "image": "https://lv.houseseats.com/resources/media/5034.jpg",
-      "venue": "House of Blues Las Vegas located in the Mandalay Bay Hotel & Casino",
-      "all_dates": true,
-      "rare": true,
-      "date_iso": "2027-01-02",
-      "weekday": "Sat",
-      "first_seen": "2026-12-29T11:05:51 PT",
-      "watchlist": false,
-      "hide_id": "7c5201d17467"
     }
   ]
 }
