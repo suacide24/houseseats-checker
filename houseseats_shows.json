@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T10:35:29 PT",
-  "last_successful_run": "2026-12-29T10:35:29 PT",
+  "last_updated": "2026-12-29T11:05:53 PT",
+  "last_successful_run": "2026-12-29T11:05:53 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -114,23 +114,6 @@
     },
     {
       "source": "HouseSeats",
-      "name": "Resolution New Years Eve Ball",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9609",
-      "date": "Dec 31st",
-      "time": "8:00 PM",
-      "time_24": "20:00",
-      "image": "https://lv.houseseats.com/resources/media/9609.jpg",
-      "venue": "24 Oxford inside the Virgin Hotel Las Vegas",
-      "all_dates": true,
-      "rare": true,
-      "date_iso": "2026-12-31",
-      "weekday": "Thu",
-      "first_seen": null,
-      "watchlist": false,
-      "hide_id": "d9a06063de98"
-    },
-    {
-      "source": "HouseSeats",
       "name": "Club 90s Heated Rivalry Rave",
       "link": "https://lv.houseseats.com/member/tickets/view/?showid=9598",
       "date": "Dec 31st",
@@ -162,6 +145,23 @@
       "first_seen": "2026-12-28T13:05:27 PT",
       "watchlist": false,
       "hide_id": "fcce4a173250"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Nirvana Mania: A Tribute To Nirvana",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=5034",
+      "date": "Jan 2nd",
+      "time": "7:00 PM",
+      "time_24": "19:00",
+      "image": "https://lv.houseseats.com/resources/media/5034.jpg",
+      "venue": "House of Blues Las Vegas located in the Mandalay Bay Hotel & Casino",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2027-01-02",
+      "weekday": "Sat",
+      "first_seen": "2026-12-29T11:05:51 PT",
+      "watchlist": false,
+      "hide_id": "7c5201d17467"
     }
   ]
 }

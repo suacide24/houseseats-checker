@@ -4054,6 +4054,13 @@
         "2026-12-28",
         "2026-12-29"
       ]
+    },
+    "HouseSeats|nirvana mania: a tribute to nirvana": {
+      "name": "Nirvana Mania: A Tribute To Nirvana",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-29"
+      ]
     }
   }
 }
