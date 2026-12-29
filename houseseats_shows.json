@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T09:05:33 PT",
-  "last_successful_run": "2026-12-29T09:05:33 PT",
+  "last_updated": "2026-12-29T09:35:30 PT",
+  "last_successful_run": "2026-12-29T09:35:30 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 8,
+  "count": 9,
   "shows": [
     {
       "source": "HouseSeats",
@@ -111,6 +111,23 @@
       "first_seen": "2026-12-28T14:05:29 PT",
       "watchlist": false,
       "hide_id": "1741a095fdd6"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Resolution New Years Eve Ball",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9609",
+      "date": "Dec 31st",
+      "time": "8:00 PM",
+      "time_24": "20:00",
+      "image": "https://lv.houseseats.com/resources/media/9609.jpg",
+      "venue": "24 Oxford inside the Virgin Hotel Las Vegas",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2026-12-31",
+      "weekday": "Thu",
+      "first_seen": null,
+      "watchlist": false,
+      "hide_id": "d9a06063de98"
     },
     {
       "source": "HouseSeats",
