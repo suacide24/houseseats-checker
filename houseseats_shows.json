@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T15:35:28 PT",
-  "last_successful_run": "2026-12-29T15:35:28 PT",
+  "last_updated": "2026-12-29T16:05:51 PT",
+  "last_successful_run": "2026-12-29T16:05:51 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 7,
+  "count": 6,
   "shows": [
     {
       "source": "HouseSeats",
@@ -111,23 +111,6 @@
       "first_seen": "2026-12-29T13:05:33 PT",
       "watchlist": false,
       "hide_id": "dbd94b3d77ea"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Sexxy The Show",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9337",
-      "date": "Jan 2nd",
-      "time": "9:00 PM",
-      "time_24": "21:00",
-      "image": "https://lv.houseseats.com/resources/media/9337.jpg",
-      "venue": "Ivan Kane's Forty Deuce - Mandalay Bay Resort and Casino",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2027-01-02",
-      "weekday": "Sat",
-      "first_seen": "2026-12-29T13:05:33 PT",
-      "watchlist": false,
-      "hide_id": "dd97599993c9"
     }
   ]
 }
