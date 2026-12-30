@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-30T00:05:34 PT",
-  "last_successful_run": "2026-12-30T00:05:34 PT",
+  "last_updated": "2026-12-30T00:35:28 PT",
+  "last_successful_run": "2026-12-30T00:35:28 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 7,
+  "count": 6,
   "shows": [
     {
       "source": "HouseSeats",
@@ -111,23 +111,6 @@
       "first_seen": "2026-12-29T13:05:33 PT",
       "watchlist": false,
       "hide_id": "9a642b5b00f5"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "The Spanish Magician - Enrique De Leon",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9389",
-      "date": "Jan 2nd",
-      "time": "4:30 PM",
-      "time_24": "16:30",
-      "image": "https://lv.houseseats.com/resources/media/9389.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "all_dates": true,
-      "rare": false,
-      "date_iso": "2027-01-02",
-      "weekday": "Sat",
-      "first_seen": "2026-12-29T13:05:33 PT",
-      "watchlist": false,
-      "hide_id": "dbd94b3d77ea"
     }
   ]
 }
