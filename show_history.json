@@ -1483,7 +1483,8 @@
         "2026-12-16",
         "2026-12-17",
         "2026-12-18",
-        "2026-12-19"
+        "2026-12-19",
+        "2026-12-29"
       ]
     },
     "HouseSeats|scoot teasley at stoney's rockin' country (town square)": {
@@ -2707,7 +2708,8 @@
         "2026-11-16",
         "2026-11-17",
         "2026-12-01",
-        "2026-12-02"
+        "2026-12-02",
+        "2026-12-29"
       ]
     },
     "HouseSeats|knockout!": {
@@ -4074,6 +4076,13 @@
     },
     "HouseSeats|daun\u2019s hair studio - hair by joann": {
       "name": "Daun\u2019s Hair Studio - Hair by Joann",
+      "source": "HouseSeats",
+      "appearances": [
+        "2026-12-29"
+      ]
+    },
+    "HouseSeats|new year's eve with journey usa": {
+      "name": "New Year's Eve with Journey USA",
       "source": "HouseSeats",
       "appearances": [
         "2026-12-29"
