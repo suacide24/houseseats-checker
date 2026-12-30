@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-29T23:35:31 PT",
-  "last_successful_run": "2026-12-29T23:35:31 PT",
+  "last_updated": "2026-12-30T00:05:34 PT",
+  "last_successful_run": "2026-12-30T00:05:34 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -54,7 +54,7 @@
       "image": "https://lv.houseseats.com/resources/media/9610.jpg",
       "venue": "Sam's Town Live! at Sam's Town Hotel & Casino",
       "all_dates": true,
-      "rare": true,
+      "rare": false,
       "date_iso": "2026-12-31",
       "weekday": "Thu",
       "first_seen": "2026-12-28T14:05:29 PT",
