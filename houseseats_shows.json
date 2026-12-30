@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-30T12:35:28 PT",
-  "last_successful_run": "2026-12-30T12:35:28 PT",
+  "last_updated": "2026-12-30T13:05:31 PT",
+  "last_successful_run": "2026-12-30T13:05:31 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 7,
+  "count": 11,
   "shows": [
     {
       "source": "HouseSeats",
@@ -41,6 +41,23 @@
       "date_iso": "2026-12-31",
       "weekday": "Thu",
       "first_seen": "2026-12-27T11:05:31 PT",
+      "watchlist": false,
+      "hide_id": "9dd5c6019d98"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Beyond featuring Mark Bautista",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
+      "date": "Jan 3rd",
+      "time": "8:30 PM",
+      "time_24": "20:30",
+      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
+      "venue": "The Magicians Room - Linq Promenade",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2027-01-03",
+      "weekday": "Sun",
+      "first_seen": "2026-12-30T13:05:27 PT",
       "watchlist": false,
       "hide_id": "9dd5c6019d98"
     },
@@ -128,6 +145,56 @@
       "first_seen": "2026-12-29T13:05:33 PT",
       "watchlist": false,
       "hide_id": "9a642b5b00f5"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Don Barnhart's Hypnomania Comedy Hypnosis Show",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9603",
+      "date": "Jan 2nd",
+      "time": "9:00 PM",
+      "time_24": "21:00",
+      "image": "https://lv.houseseats.com/resources/media/9603.jpg",
+      "venue": "Silver Sevens Hotel & Casino",
+      "all_dates": true,
+      "rare": true,
+      "date_iso": "2027-01-02",
+      "weekday": "Sat",
+      "first_seen": "2026-12-30T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "9a642b5b00f5"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Teller & Friends",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9600",
+      "date": "January 2nd",
+      "time": "8:00 PM",
+      "time_24": "20:00",
+      "image": "https://lv.houseseats.com/resources/media/9600.jpg",
+      "venue": "Penn & Teller Theater at The Rio Hotel & Casino",
+      "rare": false,
+      "date_iso": "2027-01-02",
+      "weekday": "Sat",
+      "first_seen": "2026-12-30T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "0f9b493fb7f6"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Fernando Velasco",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
+      "date": "Jan 3rd",
+      "time": "6:30 PM",
+      "time_24": "18:30",
+      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
+      "venue": "The Magicians Room - Linq Promenade",
+      "all_dates": true,
+      "rare": false,
+      "date_iso": "2027-01-03",
+      "weekday": "Sun",
+      "first_seen": "2026-12-30T13:05:27 PT",
+      "watchlist": false,
+      "hide_id": "f3a0ada546b2"
     }
   ]
 }

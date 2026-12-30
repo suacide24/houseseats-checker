@@ -1565,7 +1565,8 @@
         "2026-12-22",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-30"
       ]
     },
     "HouseSeats|murder mystery speakeasy": {
@@ -3139,7 +3140,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-27",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: john caparulo": {
@@ -3979,7 +3981,8 @@
         "2026-12-24",
         "2026-12-25",
         "2026-12-27",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ]
     },
     "HouseSeats|italian american comedy show": {
@@ -4099,6 +4102,13 @@
       "source": "HouseSeats",
       "appearances": [
         "2026-12-29",
+        "2026-12-30"
+      ]
+    },
+    "HouseSeats|jimmy kimmel\u2019s comedy club presents: loni love": {
+      "name": "Jimmy Kimmel\u2019s Comedy Club Presents: Loni Love",
+      "source": "HouseSeats",
+      "appearances": [
         "2026-12-30"
       ]
     }
