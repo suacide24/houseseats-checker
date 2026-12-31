@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-30T23:05:48 PT",
-  "last_successful_run": "2026-12-30T23:05:48 PT",
+  "last_updated": "2026-12-30T23:35:24 PT",
+  "last_successful_run": "2026-12-30T23:35:24 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 6,
+  "count": 5,
   "shows": [
     {
       "source": "HouseSeats",
@@ -25,22 +25,6 @@
       "first_seen": "2026-12-28T14:05:29 PT",
       "watchlist": false,
       "hide_id": "1741a095fdd6"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "New Year's Eve with Journey USA",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9611",
-      "date": "December 31st",
-      "time": "7:00 PM",
-      "time_24": "19:00",
-      "image": "https://lv.houseseats.com/resources/media/9611.jpg",
-      "venue": "The Orleans Showroom at The Orleans Hotel & Casino",
-      "rare": true,
-      "date_iso": "2026-12-31",
-      "weekday": "Thu",
-      "first_seen": "2026-12-29T16:35:31 PT",
-      "watchlist": false,
-      "hide_id": "305a8a0083b3"
     },
     {
       "source": "HouseSeats",
