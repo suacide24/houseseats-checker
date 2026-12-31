@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-30T16:01:42 PT",
-  "last_successful_run": "2026-12-30T16:01:42 PT",
+  "last_updated": "2026-12-30T16:35:32 PT",
+  "last_successful_run": "2026-12-30T16:35:32 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -10,22 +10,6 @@
   "all_dates": true,
   "count": 7,
   "shows": [
-    {
-      "source": "HouseSeats",
-      "name": "Beyond featuring Mark Bautista",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
-      "date": "December 30th",
-      "time": "8:30 PM",
-      "time_24": "20:30",
-      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "rare": false,
-      "date_iso": "2026-12-30",
-      "weekday": "Wed",
-      "first_seen": "2026-12-27T11:05:31 PT",
-      "watchlist": false,
-      "hide_id": "9dd5c6019d98"
-    },
     {
       "source": "HouseSeats",
       "name": "Neon New Year\u2019s Eve",
@@ -121,6 +105,22 @@
       "first_seen": "2026-12-30T13:05:27 PT",
       "watchlist": false,
       "hide_id": "f3a0ada546b2"
+    },
+    {
+      "source": "HouseSeats",
+      "name": "Beyond featuring Mark Bautista",
+      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9518",
+      "date": "January 3rd",
+      "time": "8:30 PM",
+      "time_24": "20:30",
+      "image": "https://lv.houseseats.com/resources/media/9518.jpg",
+      "venue": "The Magicians Room - Linq Promenade",
+      "rare": false,
+      "date_iso": "2027-01-03",
+      "weekday": "Sun",
+      "first_seen": null,
+      "watchlist": false,
+      "hide_id": "9dd5c6019d98"
     }
   ]
 }
