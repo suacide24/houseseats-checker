@@ -1,7 +1,7 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2026-12-30T23:35:24 PT",
-  "last_successful_run": "2026-12-30T23:35:24 PT",
+  "last_updated": "2026-12-31T00:05:45 PT",
+  "last_successful_run": "2026-12-31T00:05:45 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
@@ -51,7 +51,7 @@
       "time_24": "21:00",
       "image": "https://lv.houseseats.com/resources/media/9603.jpg",
       "venue": "Silver Sevens Hotel & Casino",
-      "rare": true,
+      "rare": false,
       "date_iso": "2027-01-01",
       "weekday": "Fri",
       "first_seen": "2026-12-29T13:05:33 PT",
