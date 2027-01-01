@@ -1,14 +1,14 @@
 {
   "source": "HouseSeats",
-  "last_updated": "2027-01-01T14:35:25 PT",
-  "last_successful_run": "2027-01-01T14:35:25 PT",
+  "last_updated": "2027-01-01T14:56:25 PT",
+  "last_successful_run": "2027-01-01T14:56:25 PT",
   "status": "ok",
   "consecutive_failures": 0,
   "last_error": null,
   "email_enabled": true,
   "alert_channel": "telegram",
   "all_dates": true,
-  "count": 4,
+  "count": 3,
   "shows": [
     {
       "source": "HouseSeats",
@@ -25,22 +25,6 @@
       "first_seen": null,
       "watchlist": false,
       "hide_id": "9a642b5b00f5"
-    },
-    {
-      "source": "HouseSeats",
-      "name": "Fernando Velasco",
-      "link": "https://lv.houseseats.com/member/tickets/view/?showid=9519",
-      "date": "January 3rd",
-      "time": "6:30 PM",
-      "time_24": "18:30",
-      "image": "https://lv.houseseats.com/resources/media/9519.jpg",
-      "venue": "The Magicians Room - Linq Promenade",
-      "rare": false,
-      "date_iso": "2027-01-03",
-      "weekday": "Sun",
-      "first_seen": "2026-12-30T13:05:27 PT",
-      "watchlist": false,
-      "hide_id": "f3a0ada546b2"
     },
     {
       "source": "HouseSeats",
