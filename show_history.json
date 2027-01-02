@@ -3176,7 +3176,8 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2027-01-01"
       ]
     },
     "HouseSeats|rich little at laugh factory las vegas": {
@@ -3391,7 +3392,8 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-25",
-        "2026-12-26"
+        "2026-12-26",
+        "2027-01-01"
       ]
     },
     "HouseSeats|scene stealers": {
@@ -3459,7 +3461,8 @@
         "2026-12-28",
         "2026-12-29",
         "2026-12-30",
-        "2026-12-31"
+        "2026-12-31",
+        "2027-01-01"
       ]
     },
     "HouseSeats|jimmy kimmel\u2019s comedy club presents: bret ernst": {
@@ -3719,7 +3722,8 @@
         "2026-12-13",
         "2026-12-14",
         "2026-12-15",
-        "2026-12-27"
+        "2026-12-27",
+        "2027-01-01"
       ]
     },
     "HouseSeats|the morgan wallen & ella langley experience - morgan & ella tribute": {
@@ -4118,7 +4122,8 @@
       "name": "Jimmy Kimmel\u2019s Comedy Club Presents: Loni Love",
       "source": "HouseSeats",
       "appearances": [
-        "2026-12-30"
+        "2026-12-30",
+        "2027-01-01"
       ]
     },
     "HouseSeats|merle norman cosmetic studio - makeup service (las vegas)": {
@@ -4127,6 +4132,13 @@
       "appearances": [
         "2026-12-30",
         "2026-12-31",
+        "2027-01-01"
+      ]
+    },
+    "HouseSeats|jimmy kimmel\u2019s comedy club presents: taylor williamson": {
+      "name": "Jimmy Kimmel\u2019s Comedy Club Presents: Taylor Williamson",
+      "source": "HouseSeats",
+      "appearances": [
         "2027-01-01"
       ]
     }
